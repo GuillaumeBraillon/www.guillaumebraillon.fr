@@ -15,7 +15,7 @@ description: "Présentation de Pinnacle Studio 21.5, l'un des logiciels de monta
 >
 > _Voilà un exemple de clip vidéo que j'avais fait il y a déjà quelques années._
 >
-> <iframe width="560" height="315" src="https://www.youtube.com/embed/7vy0lPPCLPM" frameborder="0" allowfullscreen></iframe>
+> <iframe width="560" height="315" src="https://www.youtube.com/embed/1rLAZWx-fjM?si=LFnefAdjgUJ5jut-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ## Présentation de Pinnacle Studio 21.5
 
@@ -33,11 +33,9 @@ _Je ne peux pas vous présenter toutes les fonctionnalités tellement il y en a
 
 La version que **j'utilise** c'est Pinnacle Studio 21.5 Ultimate et je ferai les **articles** à partir de cette version mais en fonction de vos besoins il existe **plusieurs versions** du logiciel.
 
-Sachez qu'il est possible de les **essayer gratuitement pendant 30 jours** et qu'il y a en ce moment une **offre limitée** avec des réductions sur **toutes les versions**.
+Sachez qu'il est possible de les **essayer gratuitement pendant 30 jours**.
 
 ### Pinnacle studio 21.5 à 49,95 €
-
-**Prix normal : 59,95 € (Économisez 10 €)**
 
 **Comprend :**
 
