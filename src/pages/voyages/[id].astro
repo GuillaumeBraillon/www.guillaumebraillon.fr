@@ -2,6 +2,8 @@
 import { getCollection, render } from "astro:content";
 import Layout from "../../layouts/Layout.astro";
 import { VoyageStrictSchema } from "../../schema";
+import TravelMap from "../../components/TravelMap.astro";
+import { australiaItinerary } from "../../data/australiaItinerary";
 
 export async function getStaticPaths() {
   const voyages = await getCollection("voyages");
@@ -71,6 +73,13 @@ const { Content } = await render(voyage);
             )}
           </div>
         </header>
+        {/* 3. Affichage conditionnel de la carte de votre voyage */}
+        {voyage.id === "road-trip-en-australie-2005-2006" && (
+          <div class="my-6">
+            <h2 class="text-lg font-semibold text-[#1f2328] mb-3">Tracé de l'itinéraire</h2>
+            <TravelMap locations={australiaItinerary} />
+          </div>
+        )}
         <div class="prose prose-sm max-w-none markdown-body">
           <Content />
         </div>
