@@ -3,6 +3,7 @@ import RepoIcon from "../components/RepoIcon.astro";
 import SkillGroup from "../components/SkillGroup.astro";
 import Button from "../components/Button.astro";
 import Layout from "../layouts/Layout.astro";
+import ContactDialog from "../components/ContactDialog.astro";
 import { profile, skills, experiences, educations } from "../data/cv";
 import { contactLinks } from "../data/site";
 
@@ -79,6 +80,15 @@ const profileStatusHref =
               </a>
             ))
           }
+          <button
+            type="button"
+            data-contact-dialog-trigger="cv"
+            aria-haspopup="dialog"
+            aria-controls="contact-dialog-cv"
+            class="inline-flex items-center justify-center rounded-md border border-[#0969da] bg-[#0969da] px-3 py-2 text-center text-xs font-semibold text-white transition-colors hover:bg-[#0550ae] focus:outline-none focus:ring-2 focus:ring-[#0969da]/40"
+          >
+            Me contacter au sujet du CV
+          </button>
         </div>
         <div class="flex flex-wrap gap-2 border-t border-[#d0d7de] pt-3">
           <span
@@ -96,6 +106,7 @@ const profileStatusHref =
         </div>
       </div>
     </header>
+    <ContactDialog context="cv" />
 
     <div class="grid grid-cols-1 lg:grid-cols-[2fr_1fr] gap-6">
       <div class="space-y-6">

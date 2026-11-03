@@ -23,15 +23,10 @@ export const navItems = [
   { href: "/tablatures", label: "Tablatures" },
   { href: "/voyages", label: "Voyages" },
   { href: "/world-jam-project", label: "The World Jam Project" },
+  { href: "/contact", label: "Contact" },
 ] as const;
 
 export const contactLinks = [
-  {
-    label: "Email",
-    value: "contact@guillaumebraillon.fr",
-    href: "mailto:contact@guillaumebraillon.fr",
-    icon: "email",
-  },
   {
     label: "Site perso",
     value: site.website,

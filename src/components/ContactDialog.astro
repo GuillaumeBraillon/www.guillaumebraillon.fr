@@ -1,0 +1,70 @@
+---
+import ContactForm from "./ContactForm.astro";
+
+interface Props {
+  context?: "site" | "cv";
+}
+
+const { context = "site" } = Astro.props;
+const dialogId = `contact-dialog-${context}`;
+const titleId = `${dialogId}-title`;
+---
+
+<dialog
+  id={dialogId}
+  data-contact-dialog={context}
+  aria-labelledby={titleId}
+  aria-describedby={`${titleId}-description`}
+  class="contact-dialog m-auto max-h-[90vh] w-[calc(100%-2rem)] max-w-2xl overflow-y-auto rounded-xl border border-[#d0d7de] bg-white p-0 shadow-xl"
+>
+  <div class="relative p-5 sm:p-6">
+    <button
+      type="button"
+      data-contact-dialog-close="top"
+      class="mb-4 rounded-md px-2 py-1 text-xs font-medium text-[#57606a] hover:bg-[#f6f8fa] hover:text-[#1f2328] focus:outline-none focus:ring-2 focus:ring-[#0969da]/40"
+    >
+      Fermer
+    </button>
+    <ContactForm context={context} headingId={titleId} headingLevel={2} inDialog />
+  </div>
+</dialog>
+
+<script>
+  document.querySelectorAll<HTMLDialogElement>("dialog[data-contact-dialog]").forEach((dialog) => {
+    const context = dialog.dataset.contactDialog;
+    if (!context) return;
+
+    const trigger = document.querySelector<HTMLButtonElement>(
+      `[data-contact-dialog-trigger="${context}"]`
+    );
+    const closeButtons =
+      dialog.querySelectorAll<HTMLButtonElement>("[data-contact-dialog-close]");
+    if (!trigger || closeButtons.length === 0) return;
+
+    trigger.addEventListener("click", () => dialog.showModal());
+    closeButtons.forEach((closeButton) => {
+      closeButton.addEventListener("click", () => dialog.close());
+    });
+    dialog.addEventListener("contact:success", () => {
+      const topCloseButton = dialog.querySelector<HTMLButtonElement>(
+        '[data-contact-dialog-close="top"]'
+      );
+      if (topCloseButton) topCloseButton.hidden = true;
+    });
+    dialog.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") {
+        event.preventDefault();
+        dialog.close();
+      }
+    });
+    dialog.addEventListener("click", (event) => {
+      if (event.target === dialog) dialog.close();
+    });
+  });
+</script>
+
+<style>
+  .contact-dialog::backdrop {
+    background: rgb(31 35 40 / 55%);
+  }
+</style>

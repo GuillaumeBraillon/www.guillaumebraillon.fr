@@ -162,6 +162,22 @@ npm run dev
 
 Le serveur local s'initialise à l'adresse suivante : `http://localhost:4321/`
 
+### Formulaire de contact
+
+Le formulaire utilise [Formspree](https://formspree.io/) pour transmettre les messages. Créez un
+formulaire dans Formspree, configurez l'adresse de réception, puis définissez
+`PUBLIC_FORMSPREE_ENDPOINT` avec l'URL de ce formulaire (par exemple
+`https://formspree.io/f/xxxxxxxx`) dans un fichier `.env` en local et dans les variables
+d'environnement Vercel pour les environnements de déploiement. Cette URL est publique et ne doit
+pas contenir de clé secrète.
+
+Sans cette variable, la page `/contact` indique que le formulaire n'est pas encore configuré.
+Formspree fournit son propre filtrage anti-spam ; le champ piège du formulaire ajoute une protection
+simple. L'envoi utilise AJAX pour afficher la confirmation sans quitter la page : désactivez le
+CAPTCHA interstitiel dans Formspree, qui n'est pas compatible avec cet envoi. Cela ne filtre pas les
+e-mails envoyés directement à la boîte de réception. Le menu ouvre le formulaire général dans une
+modale ; le CV dispose également de son propre formulaire contextuel, sans quitter la page.
+
 ### Commandes de build
 
 ```bash
