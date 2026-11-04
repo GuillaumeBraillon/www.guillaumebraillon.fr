@@ -171,12 +171,21 @@ formulaire dans Formspree, configurez l'adresse de réception, puis définissez
 d'environnement Vercel pour les environnements de déploiement. Cette URL est publique et ne doit
 pas contenir de clé secrète.
 
-Sans cette variable, la page `/contact` indique que le formulaire n'est pas encore configuré.
-Formspree fournit son propre filtrage anti-spam ; le champ piège du formulaire ajoute une protection
-simple. L'envoi utilise AJAX pour afficher la confirmation sans quitter la page : désactivez le
-CAPTCHA interstitiel dans Formspree, qui n'est pas compatible avec cet envoi. Cela ne filtre pas les
-e-mails envoyés directement à la boîte de réception. Le menu ouvre le formulaire général dans une
-modale ; le CV dispose également de son propre formulaire contextuel, sans quitter la page.
+Pour ajouter Google reCAPTCHA v2, créez une clé de type case à cocher dans la [console
+reCAPTCHA](https://www.google.com/recaptcha/admin), en autorisant `localhost` et le domaine du
+site, puis définissez `PUBLIC_RECAPTCHA_SITE_KEY` avec la clé de site (publique) dans `.env` et
+dans Vercel. Dans les paramètres du formulaire Formspree, activez CAPTCHA, choisissez
+**Custom reCAPTCHA** et ajoutez la clé secrète Google. Ne mettez jamais la clé secrète dans le code,
+dans `.env` ou dans une variable `PUBLIC_*`. Pour une clé créée dans Google Cloud, le site charge
+le script `enterprise.js` correspondant à ce type de clé.
+
+Sans `PUBLIC_FORMSPREE_ENDPOINT`, les formulaires modaux indiquent que le contact n'est pas encore
+configuré. Formspree fournit son propre filtrage anti-spam ; le champ piège du formulaire ajoute une
+protection simple. L'envoi utilise AJAX pour afficher la confirmation sans quitter la page : le
+widget reCAPTCHA personnalisé transmet le jeton à Formspree au lieu d'utiliser son CAPTCHA
+interstitiel. Cela ne filtre pas les e-mails envoyés directement à la boîte de réception. Le menu
+ouvre le formulaire général dans une modale ; le CV dispose également de son propre formulaire
+contextuel, sans quitter la page.
 
 ### Commandes de build
 

@@ -14,11 +14,13 @@ const {
 } = Astro.props;
 const isCvContact = context === "cv";
 const formspreeEndpoint = import.meta.env.PUBLIC_FORMSPREE_ENDPOINT;
+const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
 const nameId = `${headingId}-name`;
 const emailId = `${headingId}-email`;
 const companyId = `${headingId}-company`;
 const messageId = `${headingId}-message`;
 const gotchaId = `${headingId}-gotcha`;
+const recaptchaLabelId = `${headingId}-recaptcha-label`;
 ---
 
 <section class="mx-auto max-w-2xl space-y-6">
@@ -44,7 +46,7 @@ const gotchaId = `${headingId}-gotcha`;
   </div>
 
   {
-    formspreeEndpoint ? (
+    formspreeEndpoint && recaptchaSiteKey ? (
       <div class="space-y-4">
         <form
           id={`${headingId}-form`}
@@ -124,6 +126,17 @@ const gotchaId = `${headingId}-gotcha`;
           <input id={gotchaId} name="_gotcha" type="text" tabindex="-1" autocomplete="off" />
         </div>
 
+        <div class="space-y-2">
+          <p id={recaptchaLabelId} class="text-sm font-medium text-[#1f2328]">
+            Vérification anti-spam
+          </p>
+          <div
+            class="g-recaptcha"
+            data-sitekey={recaptchaSiteKey}
+            aria-labelledby={recaptchaLabelId}
+          />
+        </div>
+
         <button
           type="submit"
           class="inline-flex items-center rounded-md border border-[#0969da] bg-[#0969da] px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-[#0550ae] focus:outline-none focus:ring-2 focus:ring-[#0969da]/40"
@@ -165,7 +178,11 @@ const gotchaId = `${headingId}-gotcha`;
         role="status"
         class="rounded-md border border-[#d0d7de] bg-[#f6f8fa] p-4 text-sm text-[#57606a]"
       >
-        Le formulaire de contact n’est pas encore configuré. Merci de réessayer ultérieurement.
+        {
+          formspreeEndpoint
+            ? "Le formulaire est temporairement indisponible : la protection reCAPTCHA n’est pas encore configurée."
+            : "Le formulaire de contact n’est pas encore configuré. Merci de réessayer ultérieurement."
+        }
       </p>
     )
   }
@@ -197,7 +214,7 @@ const gotchaId = `${headingId}-gotcha`;
 
         if (!response.ok || !response.headers.get("content-type")?.includes("application/json")) {
           statusMessage.textContent =
-            "L’envoi n’a pas pu être confirmé. Vérifie que le CAPTCHA interstitiel est désactivé dans Formspree, puis réessaie.";
+            "L’envoi a été refusé. Vérifie la case reCAPTCHA et la configuration de la clé personnalisée dans Formspree, puis réessaie.";
           return;
         }
 

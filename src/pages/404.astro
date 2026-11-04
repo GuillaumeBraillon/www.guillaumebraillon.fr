@@ -6,41 +6,96 @@ import { navItems } from "../data/site";
 
 <Layout
   title="Page introuvable - Guillaume Braillon"
-  description="Cette page n'existe pas ou plus."
+  description="Cette page est introuvable. Retrouvez les projets, articles et autres rubriques du site."
 >
-  <div class="flex flex-col items-center text-center py-10 px-4">
-    <span
-      class="font-mono text-[13px] px-2.5 py-1 rounded-full bg-[#f6f8fa] border border-[#d0d7de] text-[#636c76] mb-6"
+  <div class="mx-auto max-w-4xl space-y-10 py-6 sm:py-12">
+    <section
+      class="relative isolate overflow-hidden rounded-2xl border border-[#d0d7de] bg-linear-to-br from-[#f6f8fa] via-white to-[#ddf4ff] px-6 py-10 sm:px-10 sm:py-14"
+      aria-labelledby="not-found-title"
     >
-      Erreur 404
-    </span>
+      <div
+        class="pointer-events-none absolute -right-16 -top-20 -z-10 h-64 w-64 rounded-full bg-[#0969da]/10 blur-3xl"
+        aria-hidden="true"
+      >
+      </div>
+      <div class="grid items-center gap-8 sm:grid-cols-[1fr_auto] sm:gap-10">
+        <div class="max-w-xl">
+          <span
+            class="inline-flex items-center gap-2 rounded-full border border-[#d0d7de] bg-white/80 px-3 py-1 font-mono text-xs font-medium text-[#57606a]"
+          >
+            <span class="h-2 w-2 rounded-full bg-[#0969da]" aria-hidden="true"></span>
+            Erreur 404
+          </span>
+          <h1
+            id="not-found-title"
+            class="mt-5 text-3xl font-bold tracking-tight text-[#1f2328] sm:text-4xl"
+          >
+            Oups, cette page a pris un autre chemin.
+          </h1>
+          <p class="mt-4 max-w-lg text-sm leading-relaxed text-[#57606a] sm:text-base">
+            Le lien est peut-être ancien ou la page a été déplacée. Pas de panique, vous pouvez
+            repartir de l’accueil ou explorer les rubriques du site.
+          </p>
+          <div class="mt-7 flex flex-wrap gap-3">
+            <Button href="/" variant="primary">Retour à l’accueil</Button>
+            <Button href="/projects">Voir les projets</Button>
+          </div>
+        </div>
 
-    <h1 class="text-2xl sm:text-3xl font-bold text-[#1f2328] mb-3">Cette page n'existe pas</h1>
-
-    <p class="text-[#636c76] max-w-md mb-8 leading-relaxed">
-      Le lien que vous avez suivi est peut-être cassé, ou la page a été déplacée. Si vous venez
-      d'une ancienne URL du site, essayez de repartir depuis l'accueil ou l'une des sections
-      ci-dessous.
-    </p>
-
-    <div class="flex flex-wrap items-center justify-center gap-2 mb-10">
-      <Button href="/" variant="primary">Retour à l'accueil</Button>
-      <Button href="/articles">Articles</Button>
-    </div>
-
-    <nav class="flex flex-wrap items-center justify-center gap-2">
-      {
-        navItems
-          .filter((item) => item.href !== "/")
-          .map((item) => (
-            <a
-              href={item.href}
-              class="px-3 py-1.5 text-xs rounded-md border border-[#d0d7de] text-[#636c76] hover:text-[#0969da] hover:border-[#0969da] transition-colors"
+        <div class="flex justify-center sm:pr-2" aria-hidden="true">
+          <div class="relative flex h-40 w-40 items-center justify-center sm:h-48 sm:w-48">
+            <div class="absolute inset-0 rounded-full border border-[#0969da]/20"></div>
+            <div class="absolute inset-4 rounded-full border border-dashed border-[#0969da]/30">
+            </div>
+            <div
+              class="absolute h-3 w-3 rounded-full bg-[#0969da] shadow-[0_0_24px_8px_rgba(9,105,218,0.22)]"
             >
-              {item.label}
-            </a>
-          ))
-      }
+            </div>
+            <span class="relative font-mono text-5xl font-bold tracking-[-0.12em] text-[#0969da]">
+              404
+            </span>
+            <span class="absolute right-5 top-6 h-2 w-2 rounded-full bg-[#1f883d]"></span>
+            <span class="absolute bottom-7 left-4 h-1.5 w-1.5 rounded-full bg-[#bf8700]"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav aria-labelledby="explore-title">
+      <div class="mb-4">
+        <h2 id="explore-title" class="text-lg font-semibold tracking-tight text-[#1f2328]">
+          Où veux-tu aller ?
+        </h2>
+        <p class="mt-1 text-sm text-[#636c76]">Quelques chemins pour reprendre ta visite.</p>
+      </div>
+      <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {
+          navItems
+            .filter((item) => item.href !== "/")
+            .map((item) => (
+              <a
+                href={item.href}
+                class="group flex min-h-16 items-center justify-between gap-3 rounded-xl border border-[#d0d7de] bg-white px-4 py-3 transition-colors hover:border-[#0969da] hover:bg-[#f6f8fa] focus:outline-none focus:ring-2 focus:ring-[#0969da]/40"
+              >
+                <span class="text-sm font-medium text-[#1f2328]">{item.label}</span>
+                <svg
+                  class="h-4 w-4 shrink-0 text-[#636c76] transition-transform group-hover:translate-x-1 group-hover:text-[#0969da]"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M3.25 8h9.5m-4-4 4 4-4 4"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+            ))
+        }
+      </div>
     </nav>
   </div>
 </Layout>
