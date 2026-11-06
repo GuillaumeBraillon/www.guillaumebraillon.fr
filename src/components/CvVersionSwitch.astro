@@ -1,0 +1,33 @@
+---
+interface Props {
+  current: "classique" | "recit";
+}
+
+const { current } = Astro.props;
+
+const versions = [
+  { id: "classique", label: "Version classique", href: "/cv" },
+  { id: "recit", label: "Version récit", href: "/parcours" },
+] as const;
+---
+
+<nav aria-label="Version du CV" class="flex flex-wrap items-center gap-x-3 gap-y-2 print:hidden">
+  <div class="inline-flex rounded-md border border-[#d0d7de] bg-[#f6f8fa] p-0.5">
+    {
+      versions.map((version) => (
+        <a
+          href={version.href}
+          aria-current={version.id === current ? "page" : undefined}
+          class={`rounded px-3 py-1.5 text-xs transition-colors focus:outline-none focus:ring-2 focus:ring-[#0969da]/40 ${
+            version.id === current
+              ? "bg-white font-semibold text-[#1f2328] shadow-sm ring-1 ring-[#d0d7de]"
+              : "text-[#636c76] hover:bg-[#eaeef2] hover:text-[#1f2328]"
+          }`}
+        >
+          {version.label}
+        </a>
+      ))
+    }
+  </div>
+  <p class="text-xs gh-text-muted">Deux façons de lire le même parcours : en liste, ou en récit.</p>
+</nav>

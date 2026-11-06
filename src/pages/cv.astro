@@ -6,6 +6,7 @@ import Layout from "../layouts/Layout.astro";
 import ContactDialog from "../components/ContactDialog.astro";
 import { profile, skills, experiences, educations } from "../data/cv";
 import { contactLinks } from "../data/site";
+import CvVersionSwitch from "../components/CvVersionSwitch.astro";
 
 const profileStatusHref =
   profile.status === "En formation"
@@ -17,6 +18,7 @@ const profileStatusHref =
 
 <Layout title={`CV - ${profile.name}`}>
   <div class="space-y-6">
+    <CvVersionSwitch current="classique" />
     <header class="grid gap-4 md:grid-cols-[minmax(0,1fr)_16rem] md:items-stretch">
       <div
         class="gh-card border-l-4 border-l-[#0969da] bg-linear-to-br from-[#f6f8fa] to-white p-5 md:p-6"
