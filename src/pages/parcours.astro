@@ -8,7 +8,7 @@ import Layout from "../layouts/Layout.astro";
 import ContactDialog from "../components/ContactDialog.astro";
 import CvVersionSwitch from "../components/CvVersionSwitch.astro";
 import { profile, skills } from "../data/cv";
-import { chapitres, competences, recit } from "../data/cv-recit";
+import { chapitres, competences, recit } from "../data/parcours";
 import { contactLinks } from "../data/site";
 
 const chapitreParId = Object.fromEntries(chapitres.map((c) => [c.id, c]));
@@ -40,7 +40,7 @@ const profileStatusHref = profile.status === "En formation" ? "#le-wagon" : "#pa
         </p>
         <p class="mt-2 text-xs text-[#57606a] font-mono tracking-wide">{profile.subtitle}</p>
 
-        <p class="mt-5 text-[14px] leading-relaxed text-[#24292f]">{recit.accroche}</p>
+        <p class="mt-5 max-w-4xl text-[14px] leading-relaxed text-[#24292f]">{recit.accroche}</p>
 
         <div class="mt-4 rounded-md border border-[#d0d7de] bg-white p-3.5">
           <p class="text-[13px] font-semibold text-[#1f2328]">

@@ -1,19 +1,43 @@
-// src/data/cv-recit.ts
-// CV « récit » : chaque chapitre suit Contexte, Action, Résultat, et se termine par un pont
-// vers le suivant. Les compétences sont reliées aux chapitres où elles sont acquises puis réutilisées.
+// src/data/parcours.ts
+// SOURCE UNIQUE du parcours. Trois rendus en dérivent :
+// - la page récit (src/pages/parcours.astro) lit directement `chapitres`, `competences`, `recit` ;
+// - le CV classique et le PDF lisent `experiences` et `educations`, calculées dans ./cv.ts à partir
+//   de `chapitres` et `formations`. Une date ou un intitulé se corrige donc ici, une seule fois.
+//
+// Chaque chapitre suit Contexte, Action, Résultat, et se termine par un pont vers le suivant.
+// Les compétences sont reliées aux chapitres où elles sont acquises puis réutilisées.
 //
 // Règles :
 // - Les lignes marquées TODO attendent tes vrais chiffres. Ne publie rien d’inventé :
 //   si tu n’as pas le chiffre, laisse `chiffre` absent, le texte se suffit.
 // - Évite les caractères hors WinAnsi (flèches, ≈, etc.) dans ces textes : le PDF jsPDF
 //   utilise la police Helvetica intégrée, qui ne les gère pas.
-// - `profile` et `skills` restent dans ./cv.ts, inchangés.
+// - Les `actions` sont écrites à la forme nominale (« Migration de… », « Rédaction de… ») : elles
+//   se lisent aussi bien en puces dans le récit qu’en paragraphe dans le CV classique, qui les
+//   concatène telles quelles. Le « je » est réservé au contexte, aux ponts et à l’accroche.
+// - `classique: false` retire un chapitre du CV classique et du PDF ; `classique: { role, company }`
+//   y change seulement l’intitulé ou la structure affichés.
+// - `profile` et `skills` restent dans ./cv.ts.
+
+const bts = {
+  titre: "BTS Informatique de Gestion (IG) - Option Développeur",
+  institution: "Lycée B. de Laffemas, Valence",
+  annee: "2003",
+  details: "Algorithmique, programmation, option Développeur d’applications / Programmeur.",
+};
+
+const certificationsOpenEdge = [
+  { court: "PASOE", long: "PASOE (Progress Application Server for OpenEdge)" },
+  { court: "Corticon Studio", long: "Corticon Studio" },
+  { court: "OpenEdge Developer", long: "OpenEdge 11 Developer" },
+];
 
 export type Resultat = { texte: string; chiffre?: string };
 
 export type Chapitre = {
   id: string;
   court: string; // libellé court pour les liens internes
+  classique?: false | { role?: string; company?: string };
   type: "experience" | "formation" | "projet";
   periode: string;
   titre: string; // poste ou intitulé de la formation
@@ -54,15 +78,15 @@ export const chapitres: Chapitre[] = [
   {
     id: "irlande-hp",
     court: "Hewlett-Packard",
+    classique: false,
     type: "experience",
     periode: "2003 – 2006",
     titre: "Hotlineur puis Active Coach",
     structure: "Hewlett-Packard Dublin, pour la hotline de Total (via le cabinet CPL)",
-    contexte:
-      "BTS Informatique de Gestion en poche (2003), je pars en Irlande pour l’été afin de perfectionner mon anglais. J’y reste un an et demi. Après quelques petits emplois, le cabinet CPL me place chez Hewlett-Packard à Dublin, sur la hotline informatique de Total.",
+    contexte: `BTS Informatique de Gestion en poche (${bts.annee}), je pars en Irlande pour l’été afin de perfectionner mon anglais. J’y reste un an et demi. Après quelques petits emplois, le cabinet CPL me place chez Hewlett-Packard à Dublin, sur la hotline informatique de Total.`,
     actions: [
-      "J’assure l’assistance informatique des collaborateurs de Total, en anglais, comme hotlineur.",
-      "Je deviens « Active Coach » : je conçois des formations et des outils de travail pour les autres hotlineurs.",
+      "Assistance informatique des collaborateurs de Total, en anglais, comme hotlineur.",
+      "Création de formations et d’outils de travail pour les autres hotlineurs, comme « Active Coach ».",
     ],
     resultats: [
       { texte: "Passage de hotlineur à Active Coach", chiffre: "en 6 mois" },
@@ -84,6 +108,7 @@ export const chapitres: Chapitre[] = [
   {
     id: "cegid",
     court: "CEGID",
+    classique: false,
     type: "experience",
     periode: "Nov. 2006 – Oct. 2008",
     titre: "Technicien support progiciel",
@@ -91,8 +116,8 @@ export const chapitres: Chapitre[] = [
     contexte:
       "CEGID édite des logiciels de comptabilité et de paie pour les entreprises. Je rejoins son support technique à mon retour d’Australie.",
     actions: [
-      "J’aide les clients à utiliser les logiciels et je résous leurs incidents.",
-      "J’interviens directement sur les bases de données SQL pour débloquer les situations.",
+      "Accompagnement des clients dans l’utilisation des logiciels et résolution de leurs incidents.",
+      "Interventions directes sur les bases de données SQL pour débloquer les situations.",
     ],
     resultats: [
       {
@@ -106,6 +131,7 @@ export const chapitres: Chapitre[] = [
   {
     id: "free",
     court: "Free",
+    classique: false,
     type: "experience",
     periode: "Oct. 2008 – Mars 2018",
     titre: "Technicien itinérant, puis senior, puis expert",
@@ -113,9 +139,9 @@ export const chapitres: Chapitre[] = [
     contexte:
       "Free recrute aux grandes heures de l’ADSL et je veux faire partie de l’aventure. Après deux semaines de formation à Paris aux bases de la téléphonie, je suis affecté au secteur de la presqu’île de Lyon.",
     actions: [
-      "Je dépanne les abonnés Freebox à domicile.",
-      "Je réalise des expertises de lignes en collaboration avec France Télécom.",
-      "Je suis plusieurs formations internes, dont la fibre optique.",
+      "Dépannage des abonnés Freebox à leur domicile.",
+      "Expertises de lignes en collaboration avec France Télécom.",
+      "Formations internes, dont la fibre optique.",
     ],
     resultats: [
       {
@@ -135,6 +161,10 @@ export const chapitres: Chapitre[] = [
   {
     id: "domo-pratique",
     court: "La Domo Pratique",
+    classique: {
+      role: "Rédacteur Technique & Administrateur Web",
+      company: "La Domo Pratique, Lyon",
+    },
     type: "projet",
     periode: "Avril 2018 – Sept. 2019",
     titre: "Fondateur et rédacteur du site La Domo Pratique",
@@ -142,11 +172,12 @@ export const chapitres: Chapitre[] = [
     contexte:
       "Je construis depuis longtemps des automatisations pour ma maison et je publie mes premiers articles sur mon site perso, pendant que je travaille chez Free. Je veux en faire une vraie source de revenu : je crée La Domo Pratique, un site spécialisé en domotique, en parallèle de Free, puis je m’y consacre après mon départ.",
     actions: [
-      "Je crée et j’administre le site.",
-      "Je rédige des tutoriels sur Jeedom, MQTT, Raspberry Pi, Linux, NAS Synology et la virtualisation.",
-      "Je teste du matériel que des marques m’envoient (Gearbest, Dreame…).",
-      "J’accompagne la communauté dans ses intégrations et ses automatisations.",
-      "Je propose des services d’assistance domotique en ligne.",
+      "Création et administration d’un site spécialisé en domotique.",
+      "Rédaction de tutoriels sur Jeedom, MQTT, Raspberry Pi, Linux, NAS Synology et la virtualisation.",
+      "Tests de matériel envoyé par des marques (Gearbest, Dreame…).",
+      "Accompagnement de la communauté sur les objets connectés et les intégrations.",
+      "Mise en place d’environnements domotiques, d’intégrations matérielles et d’automatisations avancées.",
+      "Services d’assistance domotique en ligne.",
     ],
     resultats: [
       {
@@ -178,8 +209,8 @@ export const chapitres: Chapitre[] = [
     contexte:
       "Je développe en autodidacte depuis des années et je veux me professionnaliser dans le développement.",
     actions: [
-      "Je me forme à Java J2EE, Spring Boot et Hibernate.",
-      "J’apprends la modélisation UML et la conception de bases de données.",
+      "Formation à Java J2EE, Spring Boot et Hibernate.",
+      "Modélisation UML et conception de bases de données.",
     ],
     resultats: [{ texte: "Embauché comme développeur full stack à l’issue de la formation" }],
     competences: ["archi-back"],
@@ -195,9 +226,9 @@ export const chapitres: Chapitre[] = [
     contexte:
       "L’ESN est spécialisée dans Progress OpenEdge. Je suis placé chez différents clients, dont GL Events pour ma dernière mission. Les projets sont confidentiels, je ne peux donc pas les détailler.",
     actions: [
-      "Je développe des applications web et mobiles avec React, React Native, Node.js, Express et TypeScript.",
-      "Je conçois des API REST et j’interroge des bases MySQL et SQL Server.",
-      "Je maintiens des applications Progress OpenEdge, et je passe trois certifications en 2021 (PASOE, Corticon Studio, OpenEdge Developer).",
+      "Développement d’applications web et mobiles avec React, React Native, Node.js, Express et TypeScript, pour des clients et des projets internes.",
+      "Conception d’API REST et manipulation de bases de données MySQL et SQL Server.",
+      `Maintenance d’applications Progress OpenEdge et obtention de trois certifications en 2021 (${certificationsOpenEdge.map((c) => c.court).join(", ")}).`,
     ],
     resultats: [
       {
@@ -220,10 +251,11 @@ export const chapitres: Chapitre[] = [
     contexte:
       "J’arrive dans une entreprise d’une trentaine de personnes, qui monte à environ 80 puis se réduit à une dizaine. L’entreprise est placée en redressement judiciaire : licenciement économique des équipes techniques et d’autres services, puis rachat de l’actif par une autre entreprise. L’équipe technique, d’une quinzaine de personnes au plus haut, tombe à deux.",
     actions: [
-      "Je migre une application interne devenue obsolète (Angular et Node.js) vers du no-code, avec n8n et des applications tierces.",
-      "Je mets en place des outils internes pour améliorer les processus métiers.",
-      "Je structure la gestion du parc informatique Apple (ordinateurs et iPhone) de l’entreprise.",
-      "À chaque vague de départs, je reprends de nouvelles responsabilités : administration du système d’information, support de niveau 1 à 3.",
+      "Conception et développement d’applications web Full Stack (Angular, Node.js, TypeScript) en méthodologie Agile/Scrum, avec participation aux choix techniques et à l’évolution du système d’information.",
+      "Migration d’une application interne devenue obsolète (Angular, Node.js) vers du no-code, avec n8n et des applications tierces.",
+      "Conception de workflows d’automatisation avec n8n, intégration d’APIs et de solutions d’IA.",
+      "Mise en place d’outils internes pour améliorer les processus métiers.",
+      "Administration du système d’information, gestion du parc Apple (ordinateurs, iPhone, Apple Business Manager) et support technique de niveau 1 à 3, repris au fil des départs.",
     ],
     resultats: [
       {
@@ -246,6 +278,7 @@ export const chapitres: Chapitre[] = [
   {
     id: "le-wagon",
     court: "Le Wagon",
+    classique: { company: "Le Wagon, Lyon" },
     type: "formation",
     periode: "2026",
     titre: "AI Software : développement web full-stack et intégration d’IA",
@@ -254,12 +287,13 @@ export const chapitres: Chapitre[] = [
     contexte:
       "Après le licenciement économique, je mets à profit mon CSP pour passer du développement classique au développement assisté par l’IA et à l’intégration de LLM dans les applications.",
     actions: [
-      "J’apprends Ruby, la POO, SQL et Active Record, puis des applications full-stack avec Rails.",
-      "J’intègre des LLM et des agents IA dans des applications.",
-      "Je pratique la programmation assistée par Cursor, Git et le déploiement cloud.",
+      "Ruby et programmation orientée objet, SQL et Active Record.",
+      "Front-end et applications full-stack avec Rails.",
+      "Intégration de LLM et d’agents IA dans des applications.",
+      "Programmation assistée par Cursor, Git et déploiement cloud.",
     ],
     resultats: [
-      { texte: "Certification RNCP39261, niveau 6 (équivalent Bac+3/4)", chiffre: "niveau 6" },
+      { texte: "Certification RNCP39261 de niveau 6 (équivalent Bac+3/4)", chiffre: "niveau 6" },
       // TODO : ajouter le projet de fin de formation quand il existera (lien, ce que l’IA y fait)
     ],
     competences: ["ia", "automatisation", "polyvalence", "sql"],
@@ -328,4 +362,21 @@ export const competences: Competence[] = [
     plusValue:
       "Passer de l’IA branchée dans un workflow à l’IA intégrée dans le code d’une application.",
   },
+];
+
+export type Formation =
+  | { chapitre: string } // titre, établissement, année et détails dérivés du chapitre
+  | { titre: string; institution: string; annee: string; details: string }; // hors récit
+
+// Du plus récent au plus ancien, comme dans le CV classique.
+export const formations: Formation[] = [
+  { chapitre: "le-wagon" },
+  {
+    titre: "Certifications Progress OpenEdge",
+    institution: "Progress Software",
+    annee: "2021",
+    details: `${certificationsOpenEdge.map((c) => c.long).join(", ")}.`,
+  },
+  { chapitre: "poec" },
+  { titre: bts.titre, institution: bts.institution, annee: bts.annee, details: bts.details },
 ];

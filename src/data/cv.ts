@@ -1,4 +1,5 @@
 import { site, contactLinks } from "./site";
+import { chapitres, formations, type Chapitre } from "./parcours";
 
 export const profile = {
   name: site.name,
@@ -11,12 +12,9 @@ export const profile = {
   lang: "Anglais (professionnel)",
   details: [
     "**Développeur Full Stack JavaScript** avec plusieurs années d’expérience dans la conception et l’évolution d’applications web. Je travaille principalement avec **TypeScript, React, Angular et Node.js**, du frontend aux API et bases de données. Mon parcours couvre aussi bien le développement de nouvelles fonctionnalités que l’évolution d’applications existantes, au sein d’équipes Agile/Scrum.",
-
     "J’ai également développé une expertise en **automatisation et intégration de services**, notamment avec **n8n, les API, les webhooks et les systèmes connectés**. Je conçois des workflows qui relient les outils et les services pour simplifier les processus métiers.",
-
     "Depuis un an, j’approfondis la **programmation assistée par l’IA** et l’intégration de fonctionnalités d’IA dans les applications. J’explore notamment **Ruby et Rails**, la gem **ruby_llm**, les API de LLM et les agents IA, en complément de mon expérience en développement web.",
-
-    'Je partage mes réalisations personnelles sur **GitHub** et dans la rubrique <a href="/projects">Projets</a> de ce site, pour illustrer concrètement les technologies et les approches que j’expérimente.',
+    'Je partage mes réalisations personnelles sur **GitHub** et dans la rubrique <a href="/projects">Projets</a> de mon site, pour illustrer concrètement les technologies et les approches que j’expérimente.',
   ],
 };
 
@@ -30,55 +28,47 @@ export const skills = {
   aiDevTools: ["Codex", "Zoo (VS Code)", "Ollama", "GitHub Copilot", "Cursor"],
 };
 
-export const experiences = [
-  {
-    role: "Développeur Full Stack JavaScript / Expert Automatisations & IA",
-    company: "United Motion Idea, Lyon",
-    period: "Mai 2022 - Février 2026",
-    description:
-      "Conception et développement d'applications web Full Stack (Angular, Node.js, TypeScript) en méthodologie Agile/Scrum, avec participation aux choix techniques et à l'évolution du système d'information. Conception de workflows d'automatisation avec n8n, intégration d'APIs et de solutions d'IA. Administration du système d'information, gestion du parc Apple (Apple Business Manager), support technique de niveau 1 à 3 et mise en place d'outils internes pour améliorer les processus métiers.",
-  },
-  {
-    role: "Développeur Full Stack",
-    company: "Sistema-Strategy - ESN, Lyon",
-    period: "Janv. 2020 - Mars 2022",
-    description:
-      "Développement d'applications web et mobiles avec React, React Native, Node.js, Express et TypeScript pour des clients et des projets internes. Conception d'API REST, manipulation de bases de données MySQL et SQL Server, maintenance d'applications Progress OpenEdge et obtention des certifications PASOE, Corticon Studio et OpenEdge Developer.",
-  },
-  {
-    role: "Rédacteur Technique & Administrateur Web",
-    company: "La Domo Pratique, Lyon",
-    period: "Avril 2018 - Mai 2022",
-    description:
-      "Création et administration d'un site spécialisé en domotique. Rédaction de tutoriels techniques, tests de matériels et accompagnement de la communauté sur Jeedom, MQTT, Raspberry Pi, Linux, NAS Synology, virtualisation et objets connectés. Mise en place d'environnements domotiques, intégrations matérielles et automatisations avancées.",
-  },
-];
+// ---------------------------------------------------------------------------
+// `experiences` et `educations` NE SE MODIFIENT PAS ICI : elles sont calculées à partir de
+// ./parcours.ts (source unique), avec la même forme qu’avant pour le CV classique et le PDF.
+// ---------------------------------------------------------------------------
 
-export const educations = [
-  {
-    title: "AI Software : Développement web full-stack et intégration d’IA",
-    institution: "Le Wagon Lyon",
-    year: "2026",
-    details:
-      "Certification RNCP39261 de niveau 6 (équivalent Bac+3/4). Parcours AI Software : Ruby et POO, SQL et Active Record, front-end, applications full-stack avec Rails, intégration de LLM et d’agents IA, programmation assistée par Cursor, Git et déploiement cloud.",
-  },
-  {
-    title: "Certifications Progress OpenEdge",
-    institution: "Progress Software",
-    year: "2021",
-    details:
-      "PASOE (Progress Application Server for OpenEdge), Corticon Studio, OpenEdge 11 Developer.",
-  },
-  {
-    title: "POEC - Développeur Back-end Java J2EE",
-    institution: "Human Booster, Lyon",
-    year: "2019",
-    details: "Stack Java J2EE, Spring Boot, Hibernate, modélisation UML et bases de données.",
-  },
-  {
-    title: "BTS Informatique de Gestion (IG) - Option Développeur",
-    institution: "Lycée B. de Laffemas, Valence",
-    year: "2003",
-    details: "Algorithmique, programmation, option Développeur d'applications / Programmeur.",
-  },
-];
+const surcharge = (chapitre: Chapitre) => chapitre.classique || undefined;
+
+const phrase = (texte: string) => (/[.!?…]$/.test(texte) ? texte : `${texte}.`);
+
+const chapitreParId = new Map(chapitres.map((chapitre) => [chapitre.id, chapitre]));
+
+// Du plus récent au plus ancien ; les chapitres marqués `classique: false` sont exclus.
+export const experiences = chapitres
+  .filter((chapitre) => chapitre.type !== "formation" && chapitre.classique !== false)
+  .map((chapitre) => ({
+    role: surcharge(chapitre)?.role ?? chapitre.titre,
+    company: surcharge(chapitre)?.company ?? chapitre.structure,
+    period: chapitre.periode,
+    description: chapitre.actions.join(" "),
+  }))
+  .reverse();
+
+export const educations = formations.map((formation) => {
+  if (!("chapitre" in formation)) {
+    return {
+      title: formation.titre,
+      institution: formation.institution,
+      year: formation.annee,
+      details: formation.details,
+    };
+  }
+
+  const chapitre = chapitreParId.get(formation.chapitre);
+  if (!chapitre) {
+    throw new Error(`Formation : chapitre introuvable (${formation.chapitre})`);
+  }
+
+  return {
+    title: chapitre.titre,
+    institution: surcharge(chapitre)?.company ?? chapitre.structure,
+    year: chapitre.periode,
+    details: [...chapitre.actions, ...chapitre.resultats.map((r) => phrase(r.texte))].join(" "),
+  };
+});
