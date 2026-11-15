@@ -243,7 +243,7 @@ export const chapitres: Chapitre[] = [
   },
   {
     id: "umi",
-    court: "UMI",
+    court: "United Motion Idea",
     type: "experience",
     periode: "Mai 2022 – Févr. 2026",
     titre: "Développeur Full Stack JavaScript, expert automatisations et IA",
@@ -305,14 +305,14 @@ export const competences: Competence[] = [
     id: "anglais",
     nom: "Anglais professionnel",
     acquiseDans: "irlande-hp",
-    reutiliseDans: ["domo-pratique"],
+    reutiliseDans: ["domo-pratique", "sistema", "umi", "le-wagon"],
     plusValue: "Lire la documentation et tester du matériel international sans intermédiaire.",
   },
   {
     id: "pedagogie",
     nom: "Pédagogie et transmission",
     acquiseDans: "irlande-hp",
-    reutiliseDans: ["domo-pratique"],
+    reutiliseDans: ["cegid", "free", "domo-pratique"],
     plusValue:
       "Expliquer clairement un sujet technique : formations, tutoriels, accompagnement d’une communauté.",
   },
@@ -327,7 +327,7 @@ export const competences: Competence[] = [
     id: "diagnostic",
     nom: "Diagnostic méthodique",
     acquiseDans: "free",
-    reutiliseDans: ["umi"],
+    reutiliseDans: ["domo-pratique", "umi"],
     plusValue:
       "Isoler la cause d’une panne dans une chaîne complexe, le réflexe qui sert au débogage comme au support de niveau 1 à 3.",
   },

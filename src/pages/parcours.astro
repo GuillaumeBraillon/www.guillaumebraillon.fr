@@ -15,11 +15,7 @@ const chapitreParId = Object.fromEntries(chapitres.map((c) => [c.id, c]));
 const competenceParId = Object.fromEntries(competences.map((c) => [c.id, c]));
 
 const typeLabel = { experience: "", formation: "Formation", projet: "Projet" } as const;
-const dotColor = {
-  experience: "bg-[#0969da]",
-  formation: "bg-[#1a7f37]",
-  projet: "bg-[#8250df]",
-} as const;
+const timelineYears = (period: string) => period.match(/\d{4}/g) ?? [period];
 
 const description =
   "Mon parcours professionnel raconté en récit : du support technique au développement full stack JavaScript et à l’IA, avec le contexte, les actions et les résultats de chaque étape.";
@@ -116,7 +112,7 @@ const profileStatusHref = profile.status === "En formation" ? "#le-wagon" : "#pa
 
     <ContactDialog context="cv" />
 
-    <div class="grid grid-cols-1 gap-6 lg:grid-cols-[2fr_1fr]">
+    <div class="grid grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,2fr)_minmax(16rem,1fr)]">
       <section id="parcours" class="scroll-mt-6">
         <h2
           class="mb-4 border-l-4 border-[#0969da] py-1 pl-3 text-base font-bold tracking-tight text-[#1f2328]"
@@ -124,181 +120,350 @@ const profileStatusHref = profile.status === "En formation" ? "#le-wagon" : "#pa
           Mon parcours
         </h2>
 
-        <ol class="relative ml-2 border-l-2 border-[#d0d7de]">
-          {
-            chapitres.map((ch) => (
-              <li id={ch.id} class="relative scroll-mt-6 pb-8 pl-6 last:pb-0">
-                <span
-                  class={`absolute -left-[7px] top-5 h-3 w-3 rounded-full border-2 border-white ${dotColor[ch.type]}`}
-                  aria-hidden="true"
-                />
+        <nav
+          aria-label="Étapes chronologiques du parcours"
+          class="mb-4 pb-2"
+          data-carousel-navigation
+        >
+          <ol class="relative flex w-full">
+            <span
+              class="absolute top-1.5 right-[6.25%] left-[6.25%] h-px bg-[#d0d7de]"
+              aria-hidden="true"></span>
+            {
+              chapitres.map((ch, index) => (
+                <li class="min-w-0 flex-1">
+                  <a
+                    href={`#${ch.id}`}
+                    data-carousel-step={ch.id}
+                    aria-current={index === 0 ? "step" : undefined}
+                    aria-label={`${ch.court} — ${timelineYears(ch.periode).join("–")}`}
+                    title={ch.court}
+                    class="group flex w-full min-w-0 flex-col items-center gap-1.5 rounded px-0.5 py-1 text-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0969da]"
+                  >
+                    <span
+                      class="carousel-marker relative z-10 h-3 w-3 rounded-full border-2 border-white bg-[#8c959f] ring-1 ring-[#d0d7de]"
+                      aria-hidden="true"
+                    />
+                    <span
+                      class="carousel-period hidden min-h-5 max-w-full whitespace-nowrap rounded border border-transparent px-1 py-0.5 font-mono text-[10px] leading-tight gh-text-muted sm:block"
+                      aria-hidden="true"
+                    >
+                      {timelineYears(ch.periode).join("–")}
+                    </span>
+                    <span
+                      class="carousel-period flex min-h-5 flex-col justify-center rounded border border-transparent px-1 py-0.5 font-mono text-[9px] leading-none gh-text-muted sm:hidden"
+                      aria-hidden="true"
+                    >
+                      {timelineYears(ch.periode).map((year) => (
+                        <span>{year}</span>
+                      ))}
+                    </span>
+                    <span class="hidden line-clamp-2 text-[11px] leading-tight gh-text sm:block">
+                      {ch.court}
+                    </span>
+                  </a>
+                </li>
+              ))
+            }
+          </ol>
+        </nav>
 
-                <article class="gh-card p-4">
-                  <div class="flex flex-col gap-1 sm:flex-row sm:items-start sm:justify-between">
-                    <div>
-                      <h3 class="text-[14px] font-semibold gh-text">{ch.titre}</h3>
-                      <p class="mt-0.5 text-xs font-medium gh-link">{ch.structure}</p>
-                    </div>
-                    <div class="flex flex-wrap gap-1.5 sm:justify-end">
-                      {typeLabel[ch.type] && (
-                        <span class="gh-badge gh-badge--date text-[11px]">
-                          {typeLabel[ch.type]}
+        <div class="mb-3 flex items-center justify-between gap-3" data-carousel-controls hidden>
+          <button
+            type="button"
+            class="gh-button gh-button--secondary"
+            data-carousel-previous
+            aria-label="Afficher l’étape précédente"
+          >
+            <svg viewBox="0 0 16 16" class="h-3.5 w-3.5" fill="none" aria-hidden="true">
+              <path
+                d="M10 3.5 5.5 8l4.5 4.5"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"></path>
+            </svg>
+            Précédente
+          </button>
+          <span class="sr-only" aria-live="polite" aria-atomic="true" data-carousel-announcement>
+          </span>
+          <button
+            type="button"
+            class="gh-button gh-button--secondary"
+            data-carousel-next
+            aria-label="Afficher l’étape suivante"
+          >
+            Suivante
+            <svg viewBox="0 0 16 16" class="h-3.5 w-3.5" fill="none" aria-hidden="true">
+              <path
+                d="m6 3.5 4.5 4.5L6 12.5"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"></path>
+            </svg>
+          </button>
+        </div>
+
+        <div data-carousel-viewport class="touch-pan-y">
+          <ol data-carousel-slides>
+            {
+              chapitres.map((ch) => (
+                <li id={ch.id} data-carousel-slide class="scroll-mt-6 pb-4 last:pb-0">
+                  <article
+                    class="parcours-slide"
+                    role="group"
+                    aria-roledescription="étape"
+                    aria-label={`${ch.titre}, ${ch.periode}`}
+                  >
+                    <div class="parcours-slide-header flex flex-col gap-1 sm:flex-row sm:items-start sm:justify-between">
+                      <div>
+                        <h3 class="text-[14px] font-semibold gh-text">{ch.titre}</h3>
+                        <p class="mt-0.5 text-xs font-medium gh-link">{ch.structure}</p>
+                      </div>
+                      <div class="flex flex-wrap gap-1.5 sm:justify-end">
+                        {typeLabel[ch.type] && (
+                          <span class="gh-badge gh-badge--date text-[11px]">
+                            {typeLabel[ch.type]}
+                          </span>
+                        )}
+                        {ch.enCours && (
+                          <span class="gh-badge gh-badge--date text-[11px]">En cours</span>
+                        )}
+                        <span class="gh-badge gh-badge--count whitespace-nowrap font-mono text-[11px]">
+                          {ch.periode}
                         </span>
+                      </div>
+                    </div>
+
+                    <div
+                      class="parcours-slide-body mt-3 space-y-3 text-[13px] leading-normal focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0969da]"
+                      role="region"
+                      tabindex="0"
+                      aria-label={`Contenu de l’étape ${ch.titre}`}
+                    >
+                      <div>
+                        <h4 class="text-xs font-semibold gh-text">Contexte</h4>
+                        <p class="mt-1 gh-text-muted">{ch.contexte}</p>
+                      </div>
+
+                      <div>
+                        <h4 class="text-xs font-semibold gh-text">Action</h4>
+                        <ul class="mt-1 list-disc space-y-1 pl-5 gh-text-muted">
+                          {ch.actions.map((action) => (
+                            <li>{action}</li>
+                          ))}
+                        </ul>
+                      </div>
+
+                      <div>
+                        <h4 class="text-xs font-semibold gh-text">Résultats</h4>
+                        <ul class="mt-1 space-y-1.5">
+                          {ch.resultats.map((r) => (
+                            <li class="flex flex-wrap items-baseline gap-x-2 gap-y-1">
+                              {r.chiffre && (
+                                <span class="gh-badge gh-badge--count font-mono text-[11px]">
+                                  {r.chiffre}
+                                </span>
+                              )}
+                              <span class="gh-text">{r.texte}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+
+                      <div class="flex flex-wrap items-center gap-1.5 border-t border-[#d0d7de] pt-3">
+                        <span class="text-xs font-semibold gh-text">Compétences mobilisées</span>
+                        {ch.competences
+                          .filter((id) => competenceParId[id])
+                          .map((id) => (
+                            <span class="inline-flex rounded-full border border-[#d0d7de] bg-white px-2 py-0.5 text-[11px] text-[#1f2328]">
+                              {competenceParId[id].nom}
+                            </span>
+                          ))}
+                      </div>
+
+                      {competences.filter((competence) => competence.acquiseDans === ch.id).length >
+                        0 && (
+                        <div class="rounded-md border border-[#d0d7de] bg-[#f6f8fa] p-3">
+                          <h4 class="text-xs font-semibold gh-text">
+                            Ce que cette étape m’a apporté
+                          </h4>
+                          <div class="mt-2 space-y-3">
+                            {competences
+                              .filter((competence) => competence.acquiseDans === ch.id)
+                              .map((competence) => (
+                                <div
+                                  id={`competence-${competence.id}`}
+                                  class="scroll-mt-6 text-[12px] leading-normal"
+                                >
+                                  <p class="font-semibold gh-text">{competence.nom}</p>
+                                  <p class="mt-0.5 gh-text-muted">{competence.plusValue}</p>
+                                  {competence.reutiliseDans.length > 0 && (
+                                    <p class="mt-1 gh-text-muted">
+                                      <span class="font-semibold gh-text">
+                                        Réutilisée ensuite :
+                                      </span>{" "}
+                                      {competence.reutiliseDans.map((id, i) => (
+                                        <Fragment>
+                                          <a
+                                            href={`#${id}`}
+                                            class="font-medium gh-link underline underline-offset-2"
+                                          >
+                                            {chapitreParId[id]?.court}
+                                          </a>
+                                          {i < competence.reutiliseDans.length - 1 ? ", " : ""}
+                                        </Fragment>
+                                      ))}
+                                    </p>
+                                  )}
+                                </div>
+                              ))}
+                          </div>
+                        </div>
                       )}
-                      {ch.enCours && (
-                        <span class="gh-badge gh-badge--date text-[11px]">En cours</span>
+
+                      {ch.liens && ch.liens.length > 0 && (
+                        <p class="flex flex-wrap gap-x-4 gap-y-1 text-xs">
+                          {ch.liens.map((lien) => (
+                            <a
+                              href={lien.href}
+                              class="font-medium gh-link underline underline-offset-2"
+                              target="_blank"
+                              rel="noopener noreferrer"
+                            >
+                              {lien.label}
+                            </a>
+                          ))}
+                        </p>
                       )}
-                      <span class="gh-badge gh-badge--count whitespace-nowrap font-mono text-[11px]">
-                        {ch.periode}
-                      </span>
+
+                      {ch.pont && (
+                        <p class="border-l-2 border-[#d0d7de] pl-3 text-[13px] italic leading-relaxed gh-text-muted">
+                          {ch.pont}
+                        </p>
+                      )}
                     </div>
-                  </div>
-
-                  <div class="mt-3 space-y-3 text-[13px] leading-normal">
-                    <div>
-                      <h4 class="text-xs font-semibold gh-text">Contexte</h4>
-                      <p class="mt-1 gh-text-muted">{ch.contexte}</p>
-                    </div>
-
-                    <div>
-                      <h4 class="text-xs font-semibold gh-text">Action</h4>
-                      <ul class="mt-1 list-disc space-y-1 pl-5 gh-text-muted">
-                        {ch.actions.map((action) => (
-                          <li>{action}</li>
-                        ))}
-                      </ul>
-                    </div>
-
-                    <div>
-                      <h4 class="text-xs font-semibold gh-text">Résultats</h4>
-                      <ul class="mt-1 space-y-1.5">
-                        {ch.resultats.map((r) => (
-                          <li class="flex flex-wrap items-baseline gap-x-2 gap-y-1">
-                            {r.chiffre && (
-                              <span class="gh-badge gh-badge--count font-mono text-[11px]">
-                                {r.chiffre}
-                              </span>
-                            )}
-                            <span class="gh-text">{r.texte}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-
-                    <div class="flex flex-wrap items-center gap-1.5 border-t border-[#d0d7de] pt-3">
-                      <span class="text-xs font-semibold gh-text">Compétences en jeu</span>
-                      {ch.competences
-                        .filter((id) => competenceParId[id])
-                        .map((id) => (
-                          <a
-                            href={`#competence-${id}`}
-                            class="inline-flex rounded-full border border-[#d0d7de] bg-white px-2 py-0.5 text-[11px] text-[#1f2328] transition-colors hover:border-[#0969da] hover:bg-[#ddf4ff]"
-                          >
-                            {competenceParId[id].nom}
-                          </a>
-                        ))}
-                    </div>
-
-                    {ch.liens && ch.liens.length > 0 && (
-                      <p class="flex flex-wrap gap-x-4 gap-y-1 text-xs">
-                        {ch.liens.map((lien) => (
-                          <a
-                            href={lien.href}
-                            class="font-medium gh-link underline underline-offset-2"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                          >
-                            {lien.label}
-                          </a>
-                        ))}
-                      </p>
-                    )}
-                  </div>
-                </article>
-
-                {ch.pont && (
-                  <p class="mt-3 border-l-2 border-[#d0d7de] pl-3 text-[13px] italic leading-relaxed gh-text-muted">
-                    {ch.pont}
-                  </p>
-                )}
-              </li>
-            ))
-          }
-        </ol>
+                  </article>
+                </li>
+              ))
+            }
+          </ol>
+        </div>
 
         <div class="gh-card mt-6 border-l-4 border-l-[#0969da] p-4">
           <p class="text-[14px] leading-relaxed text-[#24292f]">{recit.conclusion}</p>
         </div>
       </section>
 
-      <div class="space-y-6">
-        <section id="competences" class="space-y-3">
-          <h2
-            class="border-l-4 border-[#0969da] py-1 pl-3 text-base font-bold tracking-tight text-[#1f2328]"
-          >
-            Ce que chaque étape m’a apporté
-          </h2>
-          {
-            competences.map((c) => (
-              <div
-                id={`competence-${c.id}`}
-                class="gh-card scroll-mt-6 p-3.5 text-[12px] leading-normal"
-              >
-                <h3 class="text-[13px] font-semibold gh-text">{c.nom}</h3>
-                <p class="mt-1 gh-text-muted">{c.plusValue}</p>
-                <p class="mt-2 gh-text-muted">
-                  <span class="font-semibold gh-text">Acquise :</span>{" "}
-                  <a
-                    href={`#${c.acquiseDans}`}
-                    class="font-medium gh-link underline underline-offset-2"
-                  >
-                    {chapitreParId[c.acquiseDans]?.court}
-                  </a>
-                </p>
-                {c.reutiliseDans.length > 0 && (
-                  <p class="mt-1 gh-text-muted">
-                    <span class="font-semibold gh-text">Réutilisée :</span>{" "}
-                    {c.reutiliseDans.map((id, i) => (
-                      <Fragment>
-                        <a href={`#${id}`} class="font-medium gh-link underline underline-offset-2">
-                          {chapitreParId[id]?.court}
-                        </a>
-                        {i < c.reutiliseDans.length - 1 ? ", " : ""}
-                      </Fragment>
-                    ))}
-                  </p>
-                )}
-              </div>
-            ))
-          }
-        </section>
+      <aside id="competences-techniques" class="space-y-4">
+        <h2
+          class="border-l-4 border-[#0969da] py-1 pl-3 text-base font-bold tracking-tight text-[#1f2328]"
+        >
+          Compétences techniques
+        </h2>
+        <SkillGroup title="Intelligence Artificielle" skills={skills.iaAuto} tone="success" />
+        <SkillGroup title="Outils de développement IA" skills={skills.aiDevTools} tone="muted" />
+        <SkillGroup title="Automatisation & IoT" skills={skills.automation} tone="success" />
+        <SkillGroup title="Frontend" skills={skills.frontend} tone="info" />
+        <SkillGroup title="Backend" skills={skills.backend} tone="info" />
+        <SkillGroup title="Bases de données" skills={skills.database} tone="mono" />
+        <SkillGroup title="DevOps & Outils" skills={skills.devops} tone="muted" />
 
-        <section id="competences-techniques" class="space-y-4">
-          <h2
-            class="border-l-4 border-[#0969da] py-1 pl-3 text-base font-bold tracking-tight text-[#1f2328]"
-          >
-            Compétences techniques
-          </h2>
-          <SkillGroup title="Intelligence Artificielle" skills={skills.iaAuto} tone="success" />
-          <SkillGroup title="Outils de développement IA" skills={skills.aiDevTools} tone="muted" />
-          <SkillGroup title="Automatisation & IoT" skills={skills.automation} tone="success" />
-          <SkillGroup title="Frontend" skills={skills.frontend} tone="info" />
-          <SkillGroup title="Backend" skills={skills.backend} tone="info" />
-          <SkillGroup title="Bases de données" skills={skills.database} tone="mono" />
-          <SkillGroup title="DevOps & Outils" skills={skills.devops} tone="muted" />
-
-          <div
-            class="rounded-md border border-[rgba(191,133,0,0.3)] bg-[#fff8c5] p-3 text-xs text-[#735c0f]"
-          >
-            <strong>Hobbies & Intérêts :</strong> Domotique (Home Assistant), Guitare, Photographie &
-            Vidéo, Voyages (Australie, Irlande).
-          </div>
-        </section>
-      </div>
+        <div
+          class="rounded-md border border-[rgba(191,133,0,0.3)] bg-[#fff8c5] p-3 text-xs text-[#735c0f]"
+        >
+          <strong>Hobbies & Intérêts :</strong> Domotique (Home Assistant), Guitare, Photographie & Vidéo,
+          Voyages (Australie, Irlande).
+        </div>
+      </aside>
     </div>
   </div>
 </Layout>
 
 <script>
   import "../scripts/export-cv-pdf";
+  import "../scripts/parcours-carousel";
 </script>
+
+<style>
+  #parcours .parcours-slide {
+    display: flex;
+    height: min(78vh, 46rem);
+    min-height: 26rem;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid #bfdbfe;
+    border-top: 4px solid #0969da;
+    border-radius: 0.5rem;
+    background: #f0f6fc;
+    padding: 1rem;
+    box-shadow: 0 4px 14px rgba(31, 35, 40, 0.08);
+  }
+
+  #parcours .parcours-slide-header {
+    flex: none;
+    border-bottom: 1px solid #bfdbfe;
+    padding-bottom: 0.75rem;
+  }
+
+  #parcours .parcours-slide-body {
+    min-height: 0;
+    flex: 1;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding-right: 0.25rem;
+    scrollbar-gutter: stable;
+  }
+
+  #parcours [data-carousel-step][aria-current="step"] .carousel-marker {
+    background: var(--color-gh-link);
+    box-shadow: 0 0 0 3px var(--color-gh-info-bg);
+  }
+
+  #parcours [data-carousel-step][aria-current="step"] .carousel-period {
+    border-color: var(--color-gh-link);
+    background: var(--color-gh-info-bg);
+    color: var(--color-gh-link-hover);
+    font-weight: 700;
+  }
+
+  #parcours[data-carousel-enabled] [data-carousel-slide][data-carousel-active] {
+    animation: parcours-slide-in-next 180ms ease-out;
+  }
+
+  #parcours[data-carousel-enabled][data-carousel-direction="previous"]
+    [data-carousel-slide][data-carousel-active] {
+    animation-name: parcours-slide-in-previous;
+  }
+
+  @keyframes parcours-slide-in-next {
+    from {
+      opacity: 0.5;
+      transform: translateX(0.75rem);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes parcours-slide-in-previous {
+    from {
+      opacity: 0.5;
+      transform: translateX(-0.75rem);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    #parcours[data-carousel-enabled] [data-carousel-slide][data-carousel-active] {
+      animation: none;
+    }
+  }
+</style>
