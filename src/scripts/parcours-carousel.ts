@@ -3,21 +3,10 @@ const carousel = document.querySelector<HTMLElement>("#parcours");
 if (carousel) {
   const slides = Array.from(carousel.querySelectorAll<HTMLElement>("[data-carousel-slide]"));
   const steps = Array.from(carousel.querySelectorAll<HTMLAnchorElement>("[data-carousel-step]"));
-  const controls = carousel.querySelector<HTMLElement>("[data-carousel-controls]");
-  const previousButton = carousel.querySelector<HTMLButtonElement>("[data-carousel-previous]");
-  const nextButton = carousel.querySelector<HTMLButtonElement>("[data-carousel-next]");
   const viewport = carousel.querySelector<HTMLElement>("[data-carousel-viewport]");
   const announcement = carousel.querySelector<HTMLElement>("[data-carousel-announcement]");
 
-  if (
-    slides.length > 1 &&
-    steps.length === slides.length &&
-    controls &&
-    previousButton &&
-    nextButton &&
-    viewport &&
-    announcement
-  ) {
+  if (slides.length > 1 && steps.length === slides.length && viewport && announcement) {
     let activeIndex = 0;
 
     const indexFromHash = () => {
@@ -45,8 +34,6 @@ if (carousel) {
         }
       });
 
-      previousButton.disabled = index === 0;
-      nextButton.disabled = index === slides.length - 1;
       announcement.textContent = `Étape ${index + 1} sur ${slides.length} : ${
         slides[index].querySelector("article")?.getAttribute("aria-label") ?? ""
       }`;
@@ -79,7 +66,6 @@ if (carousel) {
     };
 
     carousel.dataset.carouselEnabled = "true";
-    controls.hidden = false;
     const initialIndex = indexFromHash();
     activate(Math.max(initialIndex, 0), "next");
     if (initialIndex >= 0) requestAnimationFrame(() => slides[initialIndex].scrollIntoView());
@@ -109,9 +95,6 @@ if (carousel) {
         navigateToStep(index);
       });
     });
-
-    previousButton.addEventListener("click", () => navigateToStep(activeIndex - 1));
-    nextButton.addEventListener("click", () => navigateToStep(activeIndex + 1));
 
     let touchStart: { x: number; y: number } | undefined;
 

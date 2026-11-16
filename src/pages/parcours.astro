@@ -110,6 +110,32 @@ const profileStatusHref = profile.status === "En formation" ? "#le-wagon" : "#pa
       </div>
     </header>
 
+    <section aria-labelledby="parcours-video-title" class="gh-card space-y-3 p-4 md:p-5">
+      <div>
+        <h2
+          id="parcours-video-title"
+          class="border-l-4 border-[#0969da] py-1 pl-3 text-base font-bold tracking-tight text-[#1f2328]"
+        >
+          Mon parcours en vidéo
+        </h2>
+      </div>
+      <video
+        class="aspect-video w-full rounded-md bg-[#0d1117]"
+        controls
+        preload="none"
+        playsinline
+        aria-labelledby="parcours-video-title"
+      >
+        <source src="/videos/Parcours_Guillaume%20Braillon.mp4" type="video/mp4" />
+        <p>
+          La lecture vidéo n’est pas prise en charge.
+          <a class="gh-link underline" href="/videos/Parcours_Guillaume%20Braillon.mp4">
+            Télécharger la vidéo
+          </a>
+        </p>
+      </video>
+    </section>
+
     <ContactDialog context="cv" />
 
     <div class="grid grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,2fr)_minmax(16rem,1fr)]">
@@ -168,47 +194,12 @@ const profileStatusHref = profile.status === "En formation" ? "#le-wagon" : "#pa
           </ol>
         </nav>
 
-        <div class="mb-3 flex items-center justify-between gap-3" data-carousel-controls hidden>
-          <button
-            type="button"
-            class="gh-button gh-button--secondary"
-            data-carousel-previous
-            aria-label="Afficher l’étape précédente"
-          >
-            <svg viewBox="0 0 16 16" class="h-3.5 w-3.5" fill="none" aria-hidden="true">
-              <path
-                d="M10 3.5 5.5 8l4.5 4.5"
-                stroke="currentColor"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"></path>
-            </svg>
-            Précédente
-          </button>
-          <span class="sr-only" aria-live="polite" aria-atomic="true" data-carousel-announcement>
-          </span>
-          <button
-            type="button"
-            class="gh-button gh-button--secondary"
-            data-carousel-next
-            aria-label="Afficher l’étape suivante"
-          >
-            Suivante
-            <svg viewBox="0 0 16 16" class="h-3.5 w-3.5" fill="none" aria-hidden="true">
-              <path
-                d="m6 3.5 4.5 4.5L6 12.5"
-                stroke="currentColor"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"></path>
-            </svg>
-          </button>
-        </div>
+        <p class="sr-only" aria-live="polite" aria-atomic="true" data-carousel-announcement></p>
 
         <div data-carousel-viewport class="touch-pan-y">
           <ol data-carousel-slides>
             {
-              chapitres.map((ch) => (
+              chapitres.map((ch, index) => (
                 <li id={ch.id} data-carousel-slide class="scroll-mt-6 pb-4 last:pb-0">
                   <article
                     class="parcours-slide"
@@ -237,42 +228,43 @@ const profileStatusHref = profile.status === "En formation" ? "#le-wagon" : "#pa
                     </div>
 
                     <div
-                      class="parcours-slide-body mt-3 space-y-3 text-[13px] leading-normal focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0969da]"
+                      class="parcours-slide-body mt-4 space-y-4 text-[13px] leading-relaxed"
                       role="region"
-                      tabindex="0"
                       aria-label={`Contenu de l’étape ${ch.titre}`}
                     >
-                      <div>
-                        <h4 class="text-xs font-semibold gh-text">Contexte</h4>
-                        <p class="mt-1 gh-text-muted">{ch.contexte}</p>
+                      <section class="parcours-slide-section">
+                        <h4 class="parcours-slide-section-title">Contexte</h4>
+                        <p class="mt-2.5 leading-relaxed gh-text-muted">{ch.contexte}</p>
+                      </section>
+
+                      <div class="grid gap-4 lg:grid-cols-2">
+                        <section class="parcours-slide-section">
+                          <h4 class="parcours-slide-section-title">Actions</h4>
+                          <ul class="mt-3 list-disc space-y-2.5 pl-5 leading-relaxed gh-text-muted">
+                            {ch.actions.map((action) => (
+                              <li>{action}</li>
+                            ))}
+                          </ul>
+                        </section>
+
+                        <section class="parcours-slide-section">
+                          <h4 class="parcours-slide-section-title">Résultats</h4>
+                          <ul class="mt-3 space-y-3">
+                            {ch.resultats.map((r) => (
+                              <li class="flex flex-wrap items-baseline gap-x-2 gap-y-1">
+                                {r.chiffre && (
+                                  <span class="gh-badge gh-badge--count font-mono text-[11px]">
+                                    {r.chiffre}
+                                  </span>
+                                )}
+                                <span class="gh-text">{r.texte}</span>
+                              </li>
+                            ))}
+                          </ul>
+                        </section>
                       </div>
 
-                      <div>
-                        <h4 class="text-xs font-semibold gh-text">Action</h4>
-                        <ul class="mt-1 list-disc space-y-1 pl-5 gh-text-muted">
-                          {ch.actions.map((action) => (
-                            <li>{action}</li>
-                          ))}
-                        </ul>
-                      </div>
-
-                      <div>
-                        <h4 class="text-xs font-semibold gh-text">Résultats</h4>
-                        <ul class="mt-1 space-y-1.5">
-                          {ch.resultats.map((r) => (
-                            <li class="flex flex-wrap items-baseline gap-x-2 gap-y-1">
-                              {r.chiffre && (
-                                <span class="gh-badge gh-badge--count font-mono text-[11px]">
-                                  {r.chiffre}
-                                </span>
-                              )}
-                              <span class="gh-text">{r.texte}</span>
-                            </li>
-                          ))}
-                        </ul>
-                      </div>
-
-                      <div class="flex flex-wrap items-center gap-1.5 border-t border-[#d0d7de] pt-3">
+                      <div class="flex flex-wrap items-center gap-2 border-t border-[#d0d7de] pt-4">
                         <span class="text-xs font-semibold gh-text">Compétences mobilisées</span>
                         {ch.competences
                           .filter((id) => competenceParId[id])
@@ -285,22 +277,22 @@ const profileStatusHref = profile.status === "En formation" ? "#le-wagon" : "#pa
 
                       {competences.filter((competence) => competence.acquiseDans === ch.id).length >
                         0 && (
-                        <div class="rounded-md border border-[#d0d7de] bg-[#f6f8fa] p-3">
-                          <h4 class="text-xs font-semibold gh-text">
+                        <section class="parcours-slide-section">
+                          <h4 class="parcours-slide-section-title">
                             Ce que cette étape m’a apporté
                           </h4>
-                          <div class="mt-2 space-y-3">
+                          <div class="mt-4 space-y-4">
                             {competences
                               .filter((competence) => competence.acquiseDans === ch.id)
                               .map((competence) => (
                                 <div
                                   id={`competence-${competence.id}`}
-                                  class="scroll-mt-6 text-[12px] leading-normal"
+                                  class="scroll-mt-6 text-[13px] leading-relaxed"
                                 >
                                   <p class="font-semibold gh-text">{competence.nom}</p>
-                                  <p class="mt-0.5 gh-text-muted">{competence.plusValue}</p>
+                                  <p class="mt-1.5 gh-text-muted">{competence.plusValue}</p>
                                   {competence.reutiliseDans.length > 0 && (
-                                    <p class="mt-1 gh-text-muted">
+                                    <p class="mt-2 gh-text-muted">
                                       <span class="font-semibold gh-text">
                                         Réutilisée ensuite :
                                       </span>{" "}
@@ -320,15 +312,16 @@ const profileStatusHref = profile.status === "En formation" ? "#le-wagon" : "#pa
                                 </div>
                               ))}
                           </div>
-                        </div>
+                        </section>
                       )}
 
                       {ch.liens && ch.liens.length > 0 && (
-                        <p class="flex flex-wrap gap-x-4 gap-y-1 text-xs">
+                        <p class="flex flex-wrap items-baseline gap-x-2 gap-y-1 text-[11px]">
+                          <span class="gh-text-muted">En savoir plus :</span>
                           {ch.liens.map((lien) => (
                             <a
                               href={lien.href}
-                              class="font-medium gh-link underline underline-offset-2"
+                              class="text-[#57606a] underline decoration-dotted underline-offset-2 transition-colors hover:text-[#0969da]"
                               target="_blank"
                               rel="noopener noreferrer"
                             >
@@ -337,22 +330,80 @@ const profileStatusHref = profile.status === "En formation" ? "#le-wagon" : "#pa
                           ))}
                         </p>
                       )}
-
-                      {ch.pont && (
-                        <p class="border-l-2 border-[#d0d7de] pl-3 text-[13px] italic leading-relaxed gh-text-muted">
-                          {ch.pont}
-                        </p>
-                      )}
                     </div>
                   </article>
+
+                  {(chapitres[index - 1] || chapitres[index + 1]) && (
+                    <nav aria-label="Navigation entre les étapes" class="parcours-slide-navigation">
+                      {chapitres[index + 1] && (
+                        <a href={`#${chapitres[index + 1].id}`} class="parcours-slide-next">
+                          <span class="min-w-0 flex-1">
+                            <span class="block text-[10px] font-semibold uppercase tracking-wider text-[#0550ae]">
+                              À suivre
+                            </span>
+                            <span class="mt-1 flex flex-wrap items-baseline gap-x-2 font-semibold gh-link underline underline-offset-2">
+                              <span>{chapitres[index + 1].titre}</span>
+                              <span class="font-mono text-[11px] font-normal text-[#57606a]">
+                                {timelineYears(chapitres[index + 1].periode).join("–")}
+                              </span>
+                            </span>
+                            {ch.pont && (
+                              <span class="mt-2 block text-[12px] leading-relaxed gh-text-muted">
+                                {ch.pont}
+                              </span>
+                            )}
+                          </span>
+                          <svg
+                            viewBox="0 0 16 16"
+                            class="mt-0.5 h-4 w-4 shrink-0 text-[#0969da]"
+                            fill="none"
+                            aria-hidden="true"
+                          >
+                            <path
+                              d="M3 8h10m-4-4 4 4-4 4"
+                              stroke="currentColor"
+                              stroke-width="1.5"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            />
+                          </svg>
+                        </a>
+                      )}
+
+                      {chapitres[index - 1] && (
+                        <a
+                          href={`#${chapitres[index - 1].id}`}
+                          class="parcours-slide-previous focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0969da]"
+                        >
+                          <svg
+                            viewBox="0 0 16 16"
+                            class="h-3.5 w-3.5 shrink-0"
+                            fill="none"
+                            aria-hidden="true"
+                          >
+                            <path
+                              d="M13 8H3m4 4L3 8l4-4"
+                              stroke="currentColor"
+                              stroke-width="1.5"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            />
+                          </svg>
+                          <span>Précédent :</span>
+                          <span class="font-medium underline underline-offset-2">
+                            {chapitres[index - 1].titre}
+                          </span>
+                          <span class="font-mono text-[11px] text-[#57606a]">
+                            {timelineYears(chapitres[index - 1].periode).join("–")}
+                          </span>
+                        </a>
+                      )}
+                    </nav>
+                  )}
                 </li>
               ))
             }
           </ol>
-        </div>
-
-        <div class="gh-card mt-6 border-l-4 border-l-[#0969da] p-4">
-          <p class="text-[14px] leading-relaxed text-[#24292f]">{recit.conclusion}</p>
         </div>
       </section>
 
@@ -389,10 +440,8 @@ const profileStatusHref = profile.status === "En formation" ? "#le-wagon" : "#pa
 <style>
   #parcours .parcours-slide {
     display: flex;
-    height: min(78vh, 46rem);
-    min-height: 26rem;
+    min-height: min(78vh, 46rem);
     flex-direction: column;
-    overflow: hidden;
     border: 1px solid #bfdbfe;
     border-top: 4px solid #0969da;
     border-radius: 0.5rem;
@@ -407,13 +456,79 @@ const profileStatusHref = profile.status === "En formation" ? "#le-wagon" : "#pa
     padding-bottom: 0.75rem;
   }
 
+  #parcours .parcours-slide-section {
+    border: 1px solid rgba(208, 215, 222, 0.8);
+    border-radius: 0.5rem;
+    background: rgba(255, 255, 255, 0.78);
+    padding: 1rem;
+  }
+
+  #parcours .parcours-slide-section-title {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #57606a;
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  #parcours .parcours-slide-section-title::before {
+    width: 0.2rem;
+    height: 0.85rem;
+    flex: none;
+    border-radius: 9999px;
+    background: #0969da;
+    content: "";
+  }
+
   #parcours .parcours-slide-body {
-    min-height: 0;
     flex: 1;
-    overflow-y: auto;
-    overscroll-behavior: contain;
-    padding-right: 0.25rem;
-    scrollbar-gutter: stable;
+    padding-right: 0;
+  }
+
+  #parcours .parcours-slide-navigation {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+  }
+
+  #parcours .parcours-slide-previous {
+    display: flex;
+    max-width: 100%;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.375rem;
+    padding: 0.125rem 0;
+    color: #57606a;
+    font-size: 0.75rem;
+    text-decoration: none;
+    transition: color 0.15s;
+  }
+
+  #parcours .parcours-slide-previous:hover {
+    color: #0969da;
+  }
+
+  #parcours .parcours-slide-next {
+    display: flex;
+    width: 100%;
+    min-width: 0;
+    align-items: flex-start;
+    gap: 0.75rem;
+    border: 1px solid #0969da;
+    border-radius: 0.5rem;
+    background: #ddf4ff;
+    padding: 0.75rem 1rem;
+    text-decoration: none;
+    transition: background-color 0.15s;
+  }
+
+  #parcours .parcours-slide-next:hover {
+    background: #cce9f8;
   }
 
   #parcours [data-carousel-step][aria-current="step"] .carousel-marker {

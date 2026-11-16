@@ -70,8 +70,6 @@ export const recit = {
       "Plus de dix ans de support et de terrain avant le développement",
     ],
   },
-  conclusion:
-    "Aujourd’hui, je cherche un CDI full stack JavaScript chez un client final : un produit que je peux suivre dans la durée, avec de l’automatisation et de l’IA au service des utilisateurs.",
 };
 
 export const chapitres: Chapitre[] = [
@@ -80,18 +78,15 @@ export const chapitres: Chapitre[] = [
     court: "Hewlett-Packard",
     classique: false,
     type: "experience",
-    periode: "2003 – 2006",
+    periode: "2003 – 2005",
     titre: "Hotlineur puis Active Coach",
     structure: "Hewlett-Packard Dublin, pour la hotline de Total (via le cabinet CPL)",
     contexte: `BTS Informatique de Gestion en poche (${bts.annee}), je pars en Irlande pour l’été afin de perfectionner mon anglais. J’y reste un an et demi. Après quelques petits emplois, le cabinet CPL me place chez Hewlett-Packard à Dublin, sur la hotline informatique de Total.`,
     actions: [
-      "Assistance informatique des collaborateurs de Total, en anglais, comme hotlineur.",
-      "Création de formations et d’outils de travail pour les autres hotlineurs, comme « Active Coach ».",
+      "Assistance informatique des collaborateurs de Total.",
+      "Création de formations et d’outils de travail pour les autres hotlineurs, en tant qu'« Active Coach ».",
     ],
-    resultats: [
-      { texte: "Passage de hotlineur à Active Coach", chiffre: "en 6 mois" },
-      { texte: "Anglais professionnel acquis en situation réelle" },
-    ],
+    resultats: [{ texte: "Passage de hotlineur à Active Coach", chiffre: "en 6 mois" }],
     competences: ["anglais", "pedagogie"],
     pont: "Je rentre par l’Australie, en road trip (2005-2006), puis je reviens vers l’informatique de gestion, côté logiciel, à Lyon.",
     liens: [
@@ -134,7 +129,7 @@ export const chapitres: Chapitre[] = [
     classique: false,
     type: "experience",
     periode: "Oct. 2008 – Mars 2018",
-    titre: "Technicien itinérant, puis senior, puis expert",
+    titre: "Technicien terrain — dépannage et expertise réseau",
     structure: "Free - Protelco, Lyon (presqu’île)",
     contexte:
       "Free recrute aux grandes heures de l’ADSL et je veux faire partie de l’aventure. Après deux semaines de formation à Paris aux bases de la téléphonie, je suis affecté au secteur de la presqu’île de Lyon.",
@@ -149,11 +144,6 @@ export const chapitres: Chapitre[] = [
         chiffre: "2 promotions",
       },
       { texte: "Près de dix ans dans le poste", chiffre: "9 ans et demi" },
-      {
-        texte:
-          "Environ 7 interventions par jour : deux tiers chez le client, un tiers avec France Télécom sur le réseau",
-        chiffre: "7 interventions par jour",
-      },
     ],
     competences: ["diagnostic"],
     pont: "En 2018, Free externalise la fibre et mon métier change. Depuis des années, je bricole la domotique, d’abord sur mon site perso, puis sur La Domo Pratique que je crée en parallèle de Free : je décide de m’y consacrer.",
@@ -170,29 +160,28 @@ export const chapitres: Chapitre[] = [
     titre: "Fondateur et rédacteur du site La Domo Pratique",
     structure: "Auto-entrepreneur, Lyon",
     contexte:
-      "Je construis depuis longtemps des automatisations pour ma maison et je publie mes premiers articles sur mon site perso, pendant que je travaille chez Free. Je veux en faire une vraie source de revenu : je crée La Domo Pratique, un site spécialisé en domotique, en parallèle de Free, puis je m’y consacre après mon départ.",
+      "Je construis depuis longtemps des automatisations pour ma maison et je publie mes premiers articles sur mon site perso, pendant que je travaille chez Free. Je veux en faire une vraie source de revenu : je crée La Domo Pratique, un site spécialisé en domotique, en parallèle de Free, puis je m’y consacre à 100% après mon départ.",
     actions: [
       "Création et administration d’un site spécialisé en domotique.",
       "Rédaction de tutoriels sur Jeedom, MQTT, Raspberry Pi, Linux, NAS Synology et la virtualisation.",
-      "Tests de matériel envoyé par des marques (Gearbest, Dreame…).",
-      "Accompagnement de la communauté sur les objets connectés et les intégrations.",
+      "Tests de matériel envoyé par des marques (Xiaomi, Dreame, Gearbest…).",
+      "Accompagnement de la communauté sur Jeedom, les objets connectés et les intégrations.",
       "Mise en place d’environnements domotiques, d’intégrations matérielles et d’automatisations avancées.",
       "Services d’assistance domotique en ligne.",
     ],
     resultats: [
       {
         texte: "Un site lu chaque jour par une large audience",
-        chiffre: "plusieurs milliers de visites par jour",
+        chiffre: "des milliers de visites par jour",
       },
-      { texte: "Des marques me confient du matériel à tester" },
       {
         texte:
-          "Un revenu issu de liens affiliés et de services d’assistance, très variable d’un mois à l’autre, d’environ 1 500 € lors des meilleurs mois",
-        chiffre: "jusqu’à 1 500 € par mois",
+          "Un revenu très variable d’un mois à l’autre, environ 1 500 € lors des meilleurs mois",
+        chiffre: "1 500 € / mois",
       },
       {
         texte: "Les tutoriels encore valables sont toujours en ligne",
-        chiffre: "une soixantaine d’articles",
+        chiffre: "prés de 100 d’articles",
       },
     ],
     competences: ["automatisation", "pedagogie", "anglais"],
@@ -235,7 +224,7 @@ export const chapitres: Chapitre[] = [
         texte: "Trois certifications Progress obtenues pour répondre aux besoins de l’ESN",
         chiffre: "3 certifications",
       },
-      { texte: "Des projets mis en place chez plusieurs clients successifs, puis transmis" },
+      { texte: "Des projets mis en place chez plusieurs clients successifs" },
       // TODO : nombre de clients ou de missions, et un résultat de projet (délai, nombre d’utilisateurs)
     ],
     competences: ["polyvalence", "sql", "archi-back"],
@@ -249,10 +238,10 @@ export const chapitres: Chapitre[] = [
     titre: "Développeur Full Stack JavaScript, expert automatisations et IA",
     structure: "United Motion Idea, Lyon",
     contexte:
-      "J’arrive dans une entreprise d’une trentaine de personnes, qui monte à environ 80 puis se réduit à une dizaine. L’entreprise est placée en redressement judiciaire : licenciement économique des équipes techniques et d’autres services, puis rachat de l’actif par une autre entreprise. L’équipe technique, d’une quinzaine de personnes au plus haut, tombe à deux.",
+      "J’arrive dans une entreprise d’une trentaine d’employés en pleine croissance. Après une levée de fonds de 5 millions en juillet 2022, elle atteint environ 80 employés. L’application Angular/Node.js est maintenue par l’équipe technique au complet jusqu’en 2025. La direction n’anticipe pas les évolutions des besoins métier, et l’application devient difficile à faire évoluer et à maintenir. Malgré cette croissance, l’entreprise est ensuite fragilisée financièrement et réduit ses effectifs dans les équipes techniques, commerciales et métiers. Les juniors et les responsables techniques sont licenciés. L’équipe technique, qui compte jusqu’à une quinzaine de personnes, passe à deux; ses deux derniers membres, dont moi, partent lors du dépôt de bilan. L’entreprise est placée en redressement judiciaire et l’actif est ensuite racheté par une autre entreprise.",
     actions: [
       "Conception et développement d’applications web Full Stack (Angular, Node.js, TypeScript) en méthodologie Agile/Scrum, avec participation aux choix techniques et à l’évolution du système d’information.",
-      "Migration d’une application interne devenue obsolète (Angular, Node.js) vers du no-code, avec n8n et des applications tierces.",
+      "Après le licenciement des juniors et des responsables techniques, je prends en charge dans l’urgence la migration de l’application Angular/Node.js, devenue difficile à maintenir et inadaptée à des besoins métier profondément transformés, vers une solution no-code reposant sur n8n et des outils tiers.",
       "Conception de workflows d’automatisation avec n8n, intégration d’APIs et de solutions d’IA.",
       "Mise en place d’outils internes pour améliorer les processus métiers.",
       "Administration du système d’information, gestion du parc Apple (ordinateurs, iPhone, Apple Business Manager) et support technique de niveau 1 à 3, repris au fil des départs.",
@@ -260,7 +249,7 @@ export const chapitres: Chapitre[] = [
     resultats: [
       {
         texte:
-          "Une application obsolète remplacée par des workflows no-code, techniquement bien plus maintenables et évolutifs",
+          "Solution rapidement déployable et adaptée aux besoins métier en forte évolution, capable de monter en charge et maintenable par une équipe réduite à deux personnes, tout en maîtrisant les coûts.",
         chiffre: "des dizaines de workflows n8n",
       },
       {
@@ -305,16 +294,15 @@ export const competences: Competence[] = [
     id: "anglais",
     nom: "Anglais professionnel",
     acquiseDans: "irlande-hp",
-    reutiliseDans: ["domo-pratique", "sistema", "umi", "le-wagon"],
-    plusValue: "Lire la documentation et tester du matériel international sans intermédiaire.",
+    reutiliseDans: ["sistema", "umi", "le-wagon"],
+    plusValue: "Lire la documentation international sans intermédiaire.",
   },
   {
     id: "pedagogie",
     nom: "Pédagogie et transmission",
     acquiseDans: "irlande-hp",
     reutiliseDans: ["cegid", "free", "domo-pratique"],
-    plusValue:
-      "Expliquer clairement un sujet technique : formations, tutoriels, accompagnement d’une communauté.",
+    plusValue: "Expliquer clairement un sujet technique : formations, tutoriels.",
   },
   {
     id: "sql",
@@ -337,7 +325,7 @@ export const competences: Competence[] = [
     acquiseDans: "domo-pratique",
     reutiliseDans: ["umi", "le-wagon"],
     plusValue:
-      "Relier des outils entre eux pour supprimer le travail manuel : de Jeedom et MQTT aux workflows n8n, puis aux agents IA.",
+      "Conserver une vue d’ensemble de l’installation pour éviter les conflits entre équipements et scénarios, et rendre la maison connectée aussi autonome que possible avec un comportement cohérent et logique.",
   },
   {
     id: "archi-back",
@@ -350,9 +338,8 @@ export const competences: Competence[] = [
     id: "polyvalence",
     nom: "Montée en compétence rapide",
     acquiseDans: "sistema",
-    reutiliseDans: ["le-wagon"],
-    plusValue:
-      "Devenir opérationnel sur une technologie imposée par le contexte : OpenEdge hier, Rails et IA aujourd’hui.",
+    reutiliseDans: ["umi"],
+    plusValue: "M’adapter rapidement aux technologies et aux contraintes d’un projet donné.",
   },
   {
     id: "ia",
