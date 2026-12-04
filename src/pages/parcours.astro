@@ -8,7 +8,7 @@ import Layout from "../layouts/Layout.astro";
 import ContactDialog from "../components/ContactDialog.astro";
 import CvVersionSwitch from "../components/CvVersionSwitch.astro";
 import { profile, skills } from "../data/cv";
-import { chapitres, competences, recit } from "../data/parcours";
+import { chapitres, competences, estEnCours, recit } from "../data/parcours";
 import { contactLinks } from "../data/site";
 
 const chapitreParId = Object.fromEntries(chapitres.map((c) => [c.id, c]));
@@ -218,8 +218,13 @@ const profileStatusHref = profile.status === "En formation" ? "#le-wagon" : "#pa
                             {typeLabel[ch.type]}
                           </span>
                         )}
-                        {ch.enCours && (
-                          <span class="gh-badge gh-badge--date text-[11px]">En cours</span>
+                        {estEnCours(ch) && (
+                          <span
+                            class="gh-badge gh-badge--date text-[11px]"
+                            data-en-cours-jusqua={ch.finPrevue}
+                          >
+                            En cours
+                          </span>
                         )}
                         <span class="gh-badge gh-badge--count whitespace-nowrap font-mono text-[11px]">
                           {ch.periode}
@@ -370,6 +375,19 @@ const profileStatusHref = profile.status === "En formation" ? "#le-wagon" : "#pa
                         </a>
                       )}
 
+                      {!chapitres[index + 1] && ch.pont && (
+                        <div class="parcours-slide-next parcours-slide-next--end">
+                          <span class="min-w-0 flex-1">
+                            <span class="block text-[10px] font-semibold uppercase tracking-wider text-[#0550ae]">
+                              Et maintenant
+                            </span>
+                            <span class="mt-2 block text-[12px] leading-relaxed gh-text-muted">
+                              {ch.pont}
+                            </span>
+                          </span>
+                        </div>
+                      )}
+
                       {chapitres[index - 1] && (
                         <a
                           href={`#${chapitres[index - 1].id}`}
@@ -435,6 +453,14 @@ const profileStatusHref = profile.status === "En formation" ? "#le-wagon" : "#pa
 <script>
   import "../scripts/export-cv-pdf";
   import "../scripts/parcours-carousel";
+  import { aujourdhui } from "../data/parcours";
+
+  // La page est générée au build : on retire ici les badges « En cours » dont la date de fin
+  // est passée depuis le dernier déploiement.
+  const jour = aujourdhui();
+  document.querySelectorAll<HTMLElement>("[data-en-cours-jusqua]").forEach((badge) => {
+    if (jour > (badge.dataset.enCoursJusqua ?? "")) badge.remove();
+  });
 </script>
 
 <style>
@@ -529,6 +555,13 @@ const profileStatusHref = profile.status === "En formation" ? "#le-wagon" : "#pa
 
   #parcours .parcours-slide-next:hover {
     background: #cce9f8;
+  }
+
+  /* Dernière étape : même encadré, mais ce n’est pas un lien. */
+  #parcours .parcours-slide-next--end,
+  #parcours .parcours-slide-next--end:hover {
+    border-style: dashed;
+    background: #f6f8fa;
   }
 
   #parcours [data-carousel-step][aria-current="step"] .carousel-marker {

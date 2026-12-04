@@ -16,7 +16,11 @@
 //   se lisent aussi bien en puces dans le récit qu’en paragraphe dans le CV classique, qui les
 //   concatène telles quelles. Le « je » est réservé au contexte, aux ponts et à l’accroche.
 // - `classique: false` retire un chapitre du CV classique et du PDF ; `classique: { role, company }`
-//   y change seulement l’intitulé ou la structure affichés.
+//   y change seulement l’intitulé ou la structure affichés ; `classique: { bref: true }` le range
+//   dans le bloc compact « Expérience antérieure » (une ligne : intitulé, structure, période).
+// - Un résultat marqué `classique: true` est aussi affiché dans le CV classique et le PDF. Règle :
+//   un seul résultat par expérience, le plus concret, pour un CV homogène et léger. (Les formations,
+//   elles, reprennent tous leurs résultats.)
 // - `profile` et `skills` restent dans ./cv.ts.
 
 const bts = {
@@ -32,17 +36,17 @@ const certificationsOpenEdge = [
   { court: "OpenEdge Developer", long: "OpenEdge 11 Developer" },
 ];
 
-export type Resultat = { texte: string; chiffre?: string };
+export type Resultat = { texte: string; chiffre?: string; classique?: true };
 
 export type Chapitre = {
   id: string;
   court: string; // libellé court pour les liens internes
-  classique?: false | { role?: string; company?: string };
+  classique?: false | { role?: string; company?: string; bref?: true };
   type: "experience" | "formation" | "projet";
   periode: string;
   titre: string; // poste ou intitulé de la formation
   structure: string;
-  enCours?: boolean;
+  finPrevue?: string; // AAAA-MM-JJ, incluse : badge « En cours » affiché jusqu’à cette date
   contexte: string;
   actions: string[];
   resultats: Resultat[];
@@ -65,18 +69,29 @@ export const recit = {
   enBref: {
     cible: "CDI Développeur Full Stack JavaScript",
     pointsCles: [
-      "Full stack JS : React, Angular, Node.js, TypeScript",
-      "Automatisation et IA : n8n, API, LLM, agents",
+      "Full stack JS : TypeScript, React, Angular, Node.js, plus Ruby on Rails",
+      "IA et automatisation : LLM, RAG, agents, n8n, API",
       "Plus de dix ans de support et de terrain avant le développement",
     ],
   },
 };
 
+// Date du jour à Paris, au format AAAA-MM-JJ (comparable comme une chaîne).
+export const aujourdhui = () =>
+  new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Paris" });
+
+export const estEnCours = (chapitre: Chapitre, jour = aujourdhui()) =>
+  chapitre.finPrevue !== undefined && jour <= chapitre.finPrevue;
+
 export const chapitres: Chapitre[] = [
   {
     id: "irlande-hp",
     court: "Hewlett-Packard",
-    classique: false,
+    classique: {
+      bref: true,
+      role: "Hotlineur puis Active Coach (anglais)",
+      company: "Hewlett-Packard, Dublin",
+    },
     type: "experience",
     periode: "2003 – 2005",
     titre: "Hotlineur puis Active Coach",
@@ -103,7 +118,7 @@ export const chapitres: Chapitre[] = [
   {
     id: "cegid",
     court: "CEGID",
-    classique: false,
+    classique: { bref: true },
     type: "experience",
     periode: "Nov. 2006 – Oct. 2008",
     titre: "Technicien support progiciel",
@@ -126,7 +141,7 @@ export const chapitres: Chapitre[] = [
   {
     id: "free",
     court: "Free",
-    classique: false,
+    classique: { bref: true, role: "Technicien terrain, expert réseau", company: "Free, Lyon" },
     type: "experience",
     periode: "Oct. 2008 – Mars 2018",
     titre: "Technicien terrain — dépannage et expertise réseau",
@@ -173,6 +188,7 @@ export const chapitres: Chapitre[] = [
       {
         texte: "Un site lu chaque jour par une large audience",
         chiffre: "des milliers de visites par jour",
+        classique: true,
       },
       {
         texte:
@@ -181,7 +197,7 @@ export const chapitres: Chapitre[] = [
       },
       {
         texte: "Les tutoriels encore valables sont toujours en ligne",
-        chiffre: "prés de 100 d’articles",
+        chiffre: "près de 100 articles",
       },
     ],
     competences: ["automatisation", "pedagogie", "anglais"],
@@ -221,13 +237,14 @@ export const chapitres: Chapitre[] = [
     ],
     resultats: [
       {
-        texte: "Trois certifications Progress obtenues pour répondre aux besoins de l’ESN",
+        texte: "Certifications Progress obtenues pour répondre aux besoins de l’ESN",
         chiffre: "3 certifications",
+        classique: true,
       },
       { texte: "Des projets mis en place chez plusieurs clients successifs" },
       // TODO : nombre de clients ou de missions, et un résultat de projet (délai, nombre d’utilisateurs)
     ],
-    competences: ["polyvalence", "sql", "archi-back"],
+    competences: ["fullstack-js", "polyvalence", "sql", "archi-back"],
     pont: "L’ESN m’a donné la polyvalence, mais je mets en place un projet puis je passe chez un autre client. Je veux suivre un produit dans la durée, chez un client final, en JavaScript.",
   },
   {
@@ -240,8 +257,9 @@ export const chapitres: Chapitre[] = [
     contexte:
       "J’arrive dans une entreprise d’une trentaine d’employés en pleine croissance. Après une levée de fonds de 5 millions en juillet 2022, elle atteint environ 80 employés. L’application Angular/Node.js est maintenue par l’équipe technique au complet jusqu’en 2025. La direction n’anticipe pas les évolutions des besoins métier, et l’application devient difficile à faire évoluer et à maintenir. Malgré cette croissance, l’entreprise est ensuite fragilisée financièrement et réduit ses effectifs dans les équipes techniques, commerciales et métiers. Les juniors et les responsables techniques sont licenciés. L’équipe technique, qui compte jusqu’à une quinzaine de personnes, passe à deux; ses deux derniers membres, dont moi, partent lors du dépôt de bilan. L’entreprise est placée en redressement judiciaire et l’actif est ensuite racheté par une autre entreprise.",
     actions: [
-      "Conception et développement d’applications web Full Stack (Angular, Node.js, TypeScript) en méthodologie Agile/Scrum, avec participation aux choix techniques et à l’évolution du système d’information.",
-      "Après le licenciement des juniors et des responsables techniques, je prends en charge dans l’urgence la migration de l’application Angular/Node.js, devenue difficile à maintenir et inadaptée à des besoins métier profondément transformés, vers une solution no-code reposant sur n8n et des outils tiers.",
+      "Conception et développement d’applications web Full Stack (Angular, Node.js, NestJS, TypeScript) en méthodologie Agile/Scrum, avec participation aux choix techniques et à l’évolution du système d’information.",
+      "Bases de données MongoDB et Redis, conteneurisation Docker, hébergement sur Google Cloud, messagerie Kafka et supervision avec Datadog.",
+      "Après le licenciement des juniors et des responsables techniques, prise en charge dans l’urgence de la migration de l’application Angular/Node.js, devenue difficile à maintenir et inadaptée à des besoins métier profondément transformés, vers une solution no-code reposant sur n8n et des outils tiers.",
       "Conception de workflows d’automatisation avec n8n, intégration d’APIs et de solutions d’IA.",
       "Mise en place d’outils internes pour améliorer les processus métiers.",
       "Administration du système d’information, gestion du parc Apple (ordinateurs, iPhone, Apple Business Manager) et support technique de niveau 1 à 3, repris au fil des départs.",
@@ -255,13 +273,14 @@ export const chapitres: Chapitre[] = [
       {
         texte: "Mon périmètre s’élargit à mesure que l’équipe technique se réduit",
         chiffre: "équipe tech de 15 à 2",
+        classique: true,
       },
       {
         texte:
           "Parc Apple géré de bout en bout, jusqu’à la réinitialisation et la revente du matériel en interne ou à des entreprises voisines",
       },
     ],
-    competences: ["automatisation", "diagnostic", "ia", "sql"],
+    competences: ["fullstack-js", "automatisation", "diagnostic", "ia", "sql"],
     pont: "Après le licenciement économique, je transforme la période qui s’ouvre en montée en compétences : l’IA, que j’intégrais déjà dans mes workflows, devient mon sujet principal.",
   },
   {
@@ -272,30 +291,92 @@ export const chapitres: Chapitre[] = [
     periode: "2026",
     titre: "AI Software : développement web full-stack et intégration d’IA",
     structure: "Le Wagon, Lyon (dans le cadre du CSP)",
-    enCours: true,
+    finPrevue: "2026-12-17", // cours jusqu’au 11/12, épreuves de certification les 16 et 17/12
     contexte:
       "Après le licenciement économique, je mets à profit mon CSP pour passer du développement classique au développement assisté par l’IA et à l’intégration de LLM dans les applications.",
     actions: [
-      "Ruby et programmation orientée objet, SQL et Active Record.",
-      "Front-end et applications full-stack avec Rails.",
-      "Intégration de LLM et d’agents IA dans des applications.",
-      "Programmation assistée par Cursor, Git et déploiement cloud.",
+      "Ruby et programmation orientée objet, SQL, PostgreSQL et Active Record.",
+      "Applications full-stack avec Ruby on Rails, Hotwire (Stimulus, Turbo) et Vue.js, authentification et autorisations (Devise, Pundit), temps réel avec Action Cable.",
+      "Tâches de fond (Active Job, Sidekiq), stockage de médias (Active Storage, Cloudinary) et cartographie (Mapbox, Geocoder).",
+      "Intégration de LLM avec ruby_llm, RAG et embeddings avec pgvector, agents IA.",
+      "Programmation assistée par l’IA (Claude Code, Cursor, GitHub Copilot), Git/GitHub et déploiement sur Heroku.",
     ],
     resultats: [
-      { texte: "Certification RNCP39261 de niveau 6 (équivalent Bac+3/4)", chiffre: "niveau 6" },
-      // TODO : ajouter le projet de fin de formation quand il existera (lien, ce que l’IA y fait)
+      // TODO : après les résultats, remplacer par « Certification RNCP39261 de niveau 6 (équivalent Bac+3/4) ».
+      {
+        texte:
+          "Préparation de la certification RNCP39261 de niveau 6 (équivalent Bac+3/4), épreuves les 16 et 17 décembre 2026",
+        chiffre: "niveau 6",
+      },
+      { texte: "Projet de fin de formation livré en équipe : live_memories" },
     ],
-    competences: ["ia", "automatisation", "polyvalence", "sql"],
+    competences: ["rails", "ia", "automatisation", "polyvalence", "sql"],
+    pont: "La formation se conclut par un projet en équipe, où je mets Rails et l’IA au service d’une idée qui me tient à coeur : la musique live.",
+  },
+  {
+    id: "live-memories",
+    court: "live_memories",
+    classique: {
+      role: "Projet de fin de formation, développement full stack Rails et IA",
+      company: "live_memories, Le Wagon Lyon",
+    },
+    type: "projet",
+    periode: "Nov. – Déc. 2026", // TODO : vérifier les dates
+    titre: "Co-développeur de live_memories",
+    structure: "Projet d’équipe de 4 développeurs, Le Wagon Lyon",
+    finPrevue: "2026-12-11", // jour de la démo publique
+    contexte:
+      "Après un concert, les souvenirs sont éparpillés dans les téléphones de centaines de fans. Nous sommes quatre à rejoindre le projet live_memories, porté par l’un d’entre nous : une communauté qui réunit les fans d’un même concert avant, pendant et après l’événement. Fort de mon expérience en entreprise, je m’attache à structurer le travail de l’équipe.",
+    actions: [
+      "Structuration de la répartition des tâches et diffusion des bonnes pratiques de développement au sein de l’équipe.",
+      "Conception et développement en équipe d’une application Ruby on Rails : concerts, salles, artistes, médias et avis.",
+      "Recherche de concert, inscription et chat dédié à chaque événement, pour organiser covoiturage et rencontres avant le concert.",
+      "Partage de photos et de vidéos pendant le concert, puis exploration des médias des autres fans présents.",
+      "Proposition d’événements, de salles et d’artistes par les utilisateurs, validés par un administrateur ou par un LLM.",
+      // TODO : ajouter une action sur les fonctionnalités que tu as codées toi-même.
+      // TODO : import des concerts via une API externe (Sowprog) si l’accès est validé.
+    ],
+    resultats: [
+      {
+        texte: "Application déployée et présentée en démo publique le 11 décembre 2026",
+        chiffre: "équipe de 4",
+        classique: true,
+      },
+    ],
+    competences: ["rails", "ia"],
+    pont: "Début 2027, je poursuis le développement de live_memories et de mes autres projets personnels en cours, tout en cherchant un CDI de développeur full stack JavaScript.",
+    liens: [
+      // TODO : remplacer par le nom de domaine de la démo après le 11 décembre.
+      { label: "Voir l’application", href: "https://live-memories-07be1e8937f6.herokuapp.com/" },
+      // TODO : remplacer par ton fork après la formation.
+      { label: "Code source (GitHub)", href: "https://github.com/Raphaelsanchez59/live_memories" },
+    ],
   },
 ];
 
 export const competences: Competence[] = [
   {
+    id: "fullstack-js",
+    nom: "Full stack JavaScript (TypeScript, React, Angular, Node.js)",
+    acquiseDans: "sistema",
+    reutiliseDans: ["umi"],
+    plusValue:
+      "Prendre une fonctionnalité de bout en bout, de l’interface à l’API et à la base de données, dans une seule stack.",
+  },
+  {
+    id: "rails",
+    nom: "Ruby on Rails",
+    acquiseDans: "le-wagon",
+    reutiliseDans: ["live-memories"],
+    plusValue:
+      "Livrer vite une application complète en m’appuyant sur les conventions du framework, un atout de plus à côté de la stack JavaScript.",
+  },
+  {
     id: "anglais",
     nom: "Anglais professionnel",
     acquiseDans: "irlande-hp",
     reutiliseDans: ["sistema", "umi", "le-wagon"],
-    plusValue: "Lire la documentation international sans intermédiaire.",
+    plusValue: "Lire la documentation internationale sans intermédiaire.",
   },
   {
     id: "pedagogie",
@@ -338,14 +419,14 @@ export const competences: Competence[] = [
     id: "polyvalence",
     nom: "Montée en compétence rapide",
     acquiseDans: "sistema",
-    reutiliseDans: ["umi"],
+    reutiliseDans: ["umi", "le-wagon"],
     plusValue: "M’adapter rapidement aux technologies et aux contraintes d’un projet donné.",
   },
   {
     id: "ia",
     nom: "Intégration d’IA (LLM, agents)",
     acquiseDans: "umi",
-    reutiliseDans: ["le-wagon"],
+    reutiliseDans: ["le-wagon", "live-memories"],
     plusValue:
       "Passer de l’IA branchée dans un workflow à l’IA intégrée dans le code d’une application.",
   },

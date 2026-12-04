@@ -1,5 +1,5 @@
 import { jsPDF } from "jspdf";
-import { profile, skills, experiences, educations } from "../data/cv";
+import { profile, skills, experiences, anterieur, educations } from "../data/cv";
 import { contactLinks } from "../data/site";
 
 const PAGE_WIDTH = 210;
@@ -135,12 +135,35 @@ export function buildCvPdf() {
     const cardWidth = CONTENT_WIDTH;
     const textWidth = cardWidth - 10;
     const role = measureText(experience.role, 10, textWidth, true);
-    const description = measureText(experience.description, 8.3, textWidth);
-    return { role, description, cardHeight: role.height + description.height + 10 };
+    // Description et résultats sont écrits avec un interligne de 1.2 : hauteur réelle d’une ligne
+    // = corps (pt) x 0.3528 (mm/pt) x 1.2, plus précise que l’estimation générique de measureText.
+    const bodyLine = 8.3 * 0.3528 * 1.2;
+    const withRealHeight = (block: ReturnType<typeof measureText>) => ({
+      ...block,
+      height: block.lines.length * bodyLine,
+    });
+    const description = withRealHeight(measureText(experience.description, 8.3, textWidth));
+    const results = experience.results.map((result) =>
+      withRealHeight(
+        measureText(
+          result.figure ? `${result.text} (${result.figure})` : result.text,
+          8.3,
+          textWidth - 3
+        )
+      )
+    );
+    const resultsHeight = results.reduce((height, result) => height + result.height + 0.8, 0);
+    return {
+      role,
+      description,
+      results,
+      cardHeight:
+        role.height + description.height + 10 + (results.length ? resultsHeight + 1.5 : 0),
+    };
   };
 
   const addExperience = (experience: (typeof experiences)[number]) => {
-    const { role, description, cardHeight } = measureExperience(experience);
+    const { role, description, results, cardHeight } = measureExperience(experience);
     const cardX = MARGIN;
     const cardWidth = CONTENT_WIDTH;
     const textX = cardX + 5;
@@ -169,7 +192,59 @@ export function buildCvPdf() {
     pdf.setLineHeightFactor(1.2);
     setTextColor(COLORS.muted);
     pdf.text(description.lines, textX, textY);
+    textY += description.height + 1.5;
+
+    setTextColor(COLORS.ink);
+    for (const result of results) {
+      pdf.setFillColor(...COLORS.blue);
+      pdf.circle(textX + 0.8, textY - 1, 0.55, "F");
+      pdf.text(result.lines, textX + 3, textY);
+      textY += result.height + 0.8;
+    }
     pdf.setLineHeightFactor(1.15);
+
+    y += cardHeight + 2;
+  };
+
+  // Postes antérieurs : une ligne chacun (intitulé et structure à gauche, période à droite),
+  // puis un lien vers le parcours complet sur le site.
+  const addAnterieur = () => {
+    if (anterieur.length === 0) return;
+    const parcoursUrl = `https://${profile.website}/parcours`;
+    const rowHeight = 4;
+    const cardHeight = 9 + anterieur.length * rowHeight + 5;
+
+    ensureSpace(cardHeight + 2);
+
+    pdf.setDrawColor(...COLORS.line);
+    pdf.setLineWidth(0.25);
+    pdf.roundedRect(MARGIN, y, CONTENT_WIDTH, cardHeight, 1.3, 1.3, "S");
+
+    let textY = y + 5;
+    pdf.setFont("helvetica", "bold");
+    pdf.setFontSize(9.2);
+    setTextColor(COLORS.ink);
+    pdf.text("Expérience antérieure : support et terrain", MARGIN + 5, textY);
+    textY += 4.5;
+
+    pdf.setFontSize(8.3);
+    for (const exp of anterieur) {
+      pdf.setFont("helvetica", "normal");
+      setTextColor(COLORS.ink);
+      pdf.text(exp.role, MARGIN + 5, textY);
+      const roleWidth = pdf.getTextWidth(exp.role);
+      setTextColor(COLORS.muted);
+      pdf.text(`| ${exp.company}`, MARGIN + 5 + roleWidth + 1.2, textY);
+      pdf.text(exp.period, PAGE_WIDTH - MARGIN - 5, textY, { align: "right" });
+      textY += rowHeight;
+    }
+
+    textY += 0.5;
+    pdf.setFontSize(8);
+    setTextColor(COLORS.blue);
+    const linkText = `Parcours complet : ${profile.website}/parcours`;
+    pdf.text(linkText, MARGIN + 5, textY);
+    pdf.link(MARGIN + 5, textY - 3, pdf.getTextWidth(linkText), 4, { url: parcoursUrl });
 
     y += cardHeight + 2;
   };
@@ -290,12 +365,11 @@ export function buildCvPdf() {
   pdf.text(`Permis B | ${profile.lang}`, MARGIN + 5, y + profileHeight - 3);
   y += profileHeight + 2;
 
-  const experiencesHeight = experiences.reduce(
-    (height, experience) => height + measureExperience(experience).cardHeight + 2,
-    0
-  );
-  addSection("Expériences professionnelles", experiencesHeight + 3);
+  // Le titre reste avec la première expérience seulement : les suivantes peuvent passer à la page
+  // suivante, au lieu d’envoyer toute la section en page 2 et de laisser la page 1 à moitié vide.
+  addSection("Expériences professionnelles", measureExperience(experiences[0]).cardHeight + 3);
   experiences.forEach(addExperience);
+  addAnterieur();
 
   // Plus de saut de page forcé ici : la suite s'enchaîne, et `ensureSpace` ne change de page
   // que lorsque le bloc suivant ne tient vraiment pas.
