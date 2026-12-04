@@ -25,3 +25,6 @@ pnpm-debug.log*
 .idea/
 note.md
 .nvmrc
+
+# export du parcours pour NotebookLM (npm run export-parcours)
+parcours-notebooklm.md

@@ -10,6 +10,7 @@
     "build": "astro build",
     "fix": "npm run format && npm run lint:fix && npm run tsc && npm run check",
     "generate-tablatures": "node src/scripts/generate-tablatures.js",
+    "export-parcours": "node src/scripts/export-parcours-texte.ts",
     "check": "astro check",
     "preview": "astro preview",
     "astro": "astro",

@@ -89,14 +89,14 @@ export const chapitres: Chapitre[] = [
     court: "Hewlett-Packard",
     classique: {
       bref: true,
-      role: "Hotlineur puis Active Coach (anglais)",
+      role: "Hotlineur puis Active Coach",
       company: "Hewlett-Packard, Dublin",
     },
     type: "experience",
     periode: "2003 – 2005",
     titre: "Hotlineur puis Active Coach",
     structure: "Hewlett-Packard Dublin, pour la hotline de Total (via le cabinet CPL)",
-    contexte: `BTS Informatique de Gestion en poche (${bts.annee}), je pars en Irlande pour l’été afin de perfectionner mon anglais. J’y reste un an et demi. Après quelques petits emplois, le cabinet CPL me place chez Hewlett-Packard à Dublin, sur la hotline informatique de Total.`,
+    contexte: `BTS Informatique de Gestion en poche (${bts.annee}), je pars en Irlande pour l’été afin de perfectionner mon anglais. J’y reste un an et demi. Après quelques petits emplois, le cabinet CPL me place chez Hewlett-Packard à Dublin, sur la hotline informatique de Total. La hotline se fait en français ; l’anglais, je le pratique au quotidien, en colocation et entre amis.`,
     actions: [
       "Assistance informatique des collaborateurs de Total.",
       "Création de formations et d’outils de travail pour les autres hotlineurs, en tant qu'« Active Coach ».",
@@ -212,7 +212,7 @@ export const chapitres: Chapitre[] = [
     titre: "POEC Développeur Back-end Java J2EE",
     structure: "Human Booster, Lyon",
     contexte:
-      "Je développe en autodidacte depuis des années et je veux me professionnaliser dans le développement.",
+      "Je développe en autodidacte depuis 2001, d’abord des sites en PHP, puis avec WordPress, et je veux en faire mon métier.",
     actions: [
       "Formation à Java J2EE, Spring Boot et Hibernate.",
       "Modélisation UML et conception de bases de données.",
