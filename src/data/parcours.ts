@@ -373,7 +373,7 @@ export const competences: Competence[] = [
   },
   {
     id: "anglais",
-    nom: "Anglais professionnel",
+    nom: "Anglais courant",
     acquiseDans: "irlande-hp",
     reutiliseDans: ["sistema", "umi", "le-wagon"],
     plusValue: "Lire la documentation internationale sans intermédiaire.",
