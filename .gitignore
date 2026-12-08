@@ -28,3 +28,17 @@ note.md
 
 # export du parcours pour NotebookLM (npm run export-parcours)
 parcours-notebooklm.md
+
+# Images des contenus : hébergées sur Cloudinary, jamais versionnées.
+# Une nouvelle image peut être déposée ici le temps de l'envoyer :
+# npm run cloudinary:upload -- --upload, puis npm run cloudinary:rewrite -- --write
+src/content/**/*.jpg
+src/content/**/*.jpeg
+src/content/**/*.png
+src/content/**/*.webp
+src/content/**/*.gif
+src/content/**/*.JPG
+src/content/**/*.JPEG
+src/content/**/*.PNG
+src/content/**/*.WEBP
+src/content/**/*.GIF
