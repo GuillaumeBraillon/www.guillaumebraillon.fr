@@ -8,7 +8,7 @@ tags:
 description: Le site Gearbest m’a envoyé un Ukulélé connecté, le Populele 2 qui
   possède dans son manche des LEDs qui s’allument pour placer vos doigts au bon
   endroit sur le manche. En fibre de...
-thumbnail: IMG_20190725_111112-2.jpg
+thumbnail: IMG_20190725_111112.jpg
 ---
 
 # Xiaomi Mijia Populele 2, un Ukulélé connecté

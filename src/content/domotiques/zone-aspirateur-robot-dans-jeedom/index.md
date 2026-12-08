@@ -8,7 +8,7 @@ tags:
 description: « Ok Google passe l’aspirateur sous la table ». C’est tellement
   pratique au quotidien que j’ai décidé de vous présenter ma version du scénario
   Zone Aspirateur Robot dans Jeedom...
-thumbnail: Zone-Aspirateur-Robot-1-e1564579439609-2.png
+thumbnail: Zone-Aspirateur-Robot-1-e1564579439609.png
 ---
 
 # Zone Aspirateur Robot dans Jeedom

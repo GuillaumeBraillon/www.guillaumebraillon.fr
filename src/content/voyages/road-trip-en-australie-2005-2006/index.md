@@ -7,6 +7,7 @@ duration: "1 an"
 date: 2006-08-01
 tags: ["Carnets de voyages", "BackPacking", "Musique"]
 thumbnail: "images/100_7448.jpg"
+cloudinaryThumbnail: "voyages/road-trip-en-australie-2005-2006/100_7448"
 itinerary: "australia"
 ---
 
@@ -185,7 +186,7 @@ Il est vrai que nous ne sommes pas encore très bons pour nous orienter et trouv
 
 ![100_7453](./images/100_7453.jpg)
 
-## </div>
+</div>
 
 ## **1er contact avec les koalas.**
 
@@ -248,7 +249,7 @@ Nous avons ensuite découvert les autres animaux, tout aussi magnifiques : les d
 
 ![100_7437](./images/100_7437.jpg)
 
-## </div>
+</div>
 
 ## **C'est parti, direction Cairns — 1 600 km.**
 
@@ -297,7 +298,7 @@ Le lendemain, nous sommes allés faire un tour sur la plage avant de repartir ve
 
 ![100_7562](./images/100_7562.jpg)
 
-## </div>
+</div>
 
 ## **Noosa National Park.**
 
@@ -330,7 +331,7 @@ La promenade à travers la forêt du parc et ses plages de sable fin nous a pris
 
 ![100_7597](./images/100_7597.jpg)
 
-## </div>
+</div>
 
 ## **Jusqu'où va-t-on aller ?**
 
@@ -379,7 +380,7 @@ Voilà pour aujourd'hui, car demain départ à 6h30 et retour dimanche soir.
 
 ![100_7623](./images/100_7623.jpg)
 
-## </div>
+</div>
 
 ## **3 jours de bonheur sur Fraser Island.**
 
@@ -398,6 +399,116 @@ Pendant le barbecue, nous avons vu un serpent d'un bon mètre se balader à côt
 
 Le deuxième jour, lever à 7h00, petit déj, départ à 9h00 pour les _Champagne Pools_ — une sorte de piscine naturelle à l'abri des vagues où l'on peut se baigner sans risquer de croiser les requins qui patrouillent au large.
 Nous sommes ensuite montés à Indian Head, un belvédère pour observer baleines et requins. Nous n'avons aperçu que quelques baleines au loin.
+
+### Photos
+
+<div class="gallery">
+
+![100_7624](./images/100_7624.jpg)
+
+![100_7625](./images/100_7625.jpg)
+
+![100_7628](./images/100_7628.jpg)
+
+![100_7631](./images/100_7631.jpg)
+
+![100_7633](./images/100_7633.jpg)
+
+![100_7634](./images/100_7634.jpg)
+
+![100_7635](./images/100_7635.jpg)
+
+![100_7636](./images/100_7636.jpg)
+
+![100_7642](./images/100_7642.jpg)
+
+![100_7643](./images/100_7643.jpg)
+
+![100_7648](./images/100_7648.jpg)
+
+![100_7650](./images/100_7650.jpg)
+
+![100_7652](./images/100_7652.jpg)
+
+![100_7654](./images/100_7654.jpg)
+
+![100_7659](./images/100_7659.jpg)
+
+![100_7660](./images/100_7660.jpg)
+
+![100_7670](./images/100_7670.jpg)
+
+![100_7673](./images/100_7673.jpg)
+
+![100_7676](./images/100_7676.jpg)
+
+![100_7679](./images/100_7679.jpg)
+
+![100_7682](./images/100_7682.jpg)
+
+![100_7685](./images/100_7685.jpg)
+
+![100_7687](./images/100_7687.jpg)
+
+![100_7688](./images/100_7688.jpg)
+
+![100_7689](./images/100_7689.jpg)
+
+![100_7690](./images/100_7690.jpg)
+
+![100_7691](./images/100_7691.jpg)
+
+![100_7692](./images/100_7692.jpg)
+
+![100_7693](./images/100_7693.jpg)
+
+![100_7694](./images/100_7694.jpg)
+
+![100_7695](./images/100_7695.jpg)
+
+![100_7699](./images/100_7699.jpg)
+
+![100_7702](./images/100_7702.jpg)
+
+![100_7710](./images/100_7710.jpg)
+
+![100_7712](./images/100_7712.jpg)
+
+![100_7718](./images/100_7718.jpg)
+
+![100_7728](./images/100_7728.jpg)
+
+![100_7734](./images/100_7734.jpg)
+
+![100_7735](./images/100_7735.jpg)
+
+![100_7736](./images/100_7736.jpg)
+
+![100_7737](./images/100_7737.jpg)
+
+![100_7738](./images/100_7738.jpg)
+
+![100_7748](./images/100_7748.jpg)
+
+![100_7749](./images/100_7749.jpg)
+
+![100_7750](./images/100_7750.jpg)
+
+![100_7751](./images/100_7751.jpg)
+
+![100_7752](./images/100_7752.jpg)
+
+![100_7753](./images/100_7753.jpg)
+
+![100_7754](./images/100_7754.jpg)
+
+![100_7757](./images/100_7757.jpg)
+
+![100_7758](./images/100_7758.jpg)
+
+![100_7760](./images/100_7760.jpg)
+
+</div>
 
 ## **À la recherche d'un boulot dans le nord.**
 
@@ -420,6 +531,78 @@ Nous sommes repartis vers Mackay. Vers minuit, nous avons posé le camp dans un 
 Le lendemain, au réveil, le rêve : nous étions au bord d'un lac, seuls au monde, avec juste un aéroport au loin qui ne nous dérangeait pas. L'endroit était si agréable que nous avons passé la journée à lézarder au soleil, à jouer à des jeux, à profiter du moment. Vers 16h00, tour en ville, puis route vers Airlie Beach à 185 km. Vers 20h00, barbecue au bord d'un lagon artificiel splendide. Le soir, un agent de sécurité nous a chassés du parking, alors nous nous sommes installés un peu plus loin.
 
 Le lendemain matin, des agents de la commune nous ont réveillés à 6h30 — nous et les six ou sept autres vans autour — car le camping était interdit. Mais nous nous sommes rendormis, et à 10h00, petit déj et direction le centre-ville pour chercher du travail.
+
+### Photos
+
+<div class="gallery">
+
+![100_7763](./images/100_7763.jpg)
+
+![100_7764](./images/100_7764.jpg)
+
+![100_7766](./images/100_7766.jpg)
+
+![100_7769](./images/100_7769.jpg)
+
+![100_7770](./images/100_7770.jpg)
+
+![100_7771](./images/100_7771.jpg)
+
+![100_7772](./images/100_7772.jpg)
+
+![100_7773](./images/100_7773.jpg)
+
+![100_7775](./images/100_7775.jpg)
+
+![100_7777](./images/100_7777.jpg)
+
+![100_7778](./images/100_7778.jpg)
+
+![100_7779](./images/100_7779.jpg)
+
+![100_7781](./images/100_7781.jpg)
+
+![100_7783](./images/100_7783.jpg)
+
+![100_7787](./images/100_7787.jpg)
+
+![100_7789](./images/100_7789.jpg)
+
+![100_7790](./images/100_7790.jpg)
+
+![100_7792](./images/100_7792.jpg)
+
+![100_7796](./images/100_7796.jpg)
+
+![100_7797](./images/100_7797.jpg)
+
+![100_7798](./images/100_7798.jpg)
+
+![100_7799](./images/100_7799.jpg)
+
+![100_7800](./images/100_7800.jpg)
+
+![100_7805](./images/100_7805.jpg)
+
+![100_7806](./images/100_7806.jpg)
+
+![100_7807](./images/100_7807.jpg)
+
+![100_7809](./images/100_7809.jpg)
+
+![100_7812](./images/100_7812.jpg)
+
+![100_7813](./images/100_7813.jpg)
+
+![100_7817](./images/100_7817.jpg)
+
+![100_7822](./images/100_7822.jpg)
+
+![100_7840](./images/100_7840.jpg)
+
+![100_7842](./images/100_7842.jpg)
+
+</div>
 
 ## **La chance n'est pas vraiment avec nous.**
 
@@ -484,7 +667,7 @@ Elles ont visité les îles Whitsunday, l'archipel au large d'Airlie sur la barr
 
 ![P1000233](./images/P1000233.jpg)
 
-## </div>
+</div>
 
 ## **La 1ère semaine à Airlie Beach.**
 
@@ -609,7 +792,7 @@ De retour aux vans, nous avons préparé le dîner et passé la nuit sur place, 
 
 ![P1000291](./images/P1000291.jpg)
 
-## </div>
+</div>
 
 ## **Whitsunday Island.**
 
@@ -663,7 +846,7 @@ Un dernier rodéo en zodiac, et retour à Airlie Beach vers 17h00. Une excellent
 
 ![P1010069](./images/P1010069.jpg)
 
-## </div>
+</div>
 
 ## **On the road again.**
 
@@ -707,7 +890,7 @@ Après la session montage de tente dans le noir pour le couple anglais, un peu d
 
 ![10](./images/10.jpg)
 
-## </div>
+</div>
 
 ## **Welcome to Cairns.**
 
@@ -829,7 +1012,7 @@ En fin de soirée, nous rejoignons nos vans pour la nuit. Demain, il faudra trou
 
 ![17](./images/17.jpg)
 
-## </div>
+</div>
 
 ## **Introduction au Rainbow.**
 
@@ -883,6 +1066,8 @@ Après avoir hésité, nous avons finalement décidé de rester dormir dans notr
 
 ![131](./images/131.jpg)
 
+![132](./images/132.jpg)
+
 ![133](./images/133.jpg)
 
 ![134](./images/134.jpg)
@@ -899,7 +1084,7 @@ Après avoir hésité, nous avons finalement décidé de rester dormir dans notr
 
 ![46](./images/46.jpg)
 
-## </div>
+</div>
 
 ## **1ère nuit dans la forêt tropicale.**
 
@@ -991,6 +1176,8 @@ Cette soirée a magnifiquement clôturé cette expérience extraordinaire que j'
 
 ![CIMG1317](./images/CIMG1317.jpg)
 
+![CIMG1325](./images/CIMG1325.jpg)
+
 ![CIMG1409](./images/CIMG1409.jpg)
 
 ![CIMG1422](./images/CIMG1422.jpg)
@@ -1027,7 +1214,7 @@ Cette soirée a magnifiquement clôturé cette expérience extraordinaire que j'
 
 ![CIMG1303](./images/CIMG1303.jpg)
 
-## </div>
+</div>
 
 ## **L'après-Rainbow.**
 
@@ -1065,7 +1252,7 @@ Petit à petit, tout le monde s'endort sur la terrasse en repensant à la belle 
 
 ![DSC03035](./images/DSC03035.jpg)
 
-## </div>
+</div>
 
 ## **Noah Beach, Cap Tribulation.**
 
@@ -1091,7 +1278,7 @@ Mes trois compagnons montent leur tente. Il est tard — on mange et on se couch
 
 ![IMG_0200](./images/IMG_0200.jpg)
 
-## </div>
+</div>
 
 ## **J'en rêvais, l'Australie l'a fait.**
 
@@ -1250,6 +1437,10 @@ Je vais descendre à Cairns pour essayer de vendre le van au meilleur prix. Robe
 
 ![IMG_0596](./images/IMG_0596.jpg)
 
+![IMG_0598](./images/IMG_0598.jpg)
+
+![IMG_0599](./images/IMG_0599.jpg)
+
 ![IMG_0601](./images/IMG_0601.jpg)
 
 ![IMG_0603](./images/IMG_0603.jpg)
@@ -1278,6 +1469,8 @@ Je vais descendre à Cairns pour essayer de vendre le van au meilleur prix. Robe
 
 ![IMG_0687](./images/IMG_0687.jpg)
 
+![IMG_0689](./images/IMG_0689.jpg)
+
 ![IMG_0691](./images/IMG_0691.jpg)
 
 ![IMG_0737](./images/IMG_0737.jpg)
@@ -1291,6 +1484,8 @@ Je vais descendre à Cairns pour essayer de vendre le van au meilleur prix. Robe
 ![IMG_0202](./images/IMG_0202.jpg)
 
 ![IMG_0203](./images/IMG_0203.jpg)
+
+![IMG_0204](./images/IMG_0204.jpg)
 
 </div>
 
@@ -1350,6 +1545,12 @@ J'ai aussitôt réservé un billet d'avion pour le jour même, direction Brisban
 
 ![IMG_0801](./images/IMG_0801.jpg)
 
+![IMG_0802](./images/IMG_0802.jpg)
+
+![IMG_0803](./images/IMG_0803.jpg)
+
+![IMG_0805](./images/IMG_0805.jpg)
+
 ![IMG_0817](./images/IMG_0817.jpg)
 
 ![IMG_0818](./images/IMG_0818.jpg)
@@ -1360,9 +1561,13 @@ J'ai aussitôt réservé un billet d'avion pour le jour même, direction Brisban
 
 ![IMG_0807](./images/IMG_0807.jpg)
 
+![IMG_0808](./images/IMG_0808.jpg)
+
 ![IMG_0809](./images/IMG_0809.jpg)
 
 ![IMG_0810](./images/IMG_0810.jpg)
+
+![IMG_0811](./images/IMG_0811.jpg)
 
 ![IMG_0812](./images/IMG_0812.jpg)
 
@@ -1370,7 +1575,7 @@ J'ai aussitôt réservé un billet d'avion pour le jour même, direction Brisban
 
 ![IMG_0815](./images/IMG_0815.jpg)
 
-## </div>
+</div>
 
 ## **Ma vie de baroudeur a pris fin avec la vente de Big Banana.**
 
@@ -1400,6 +1605,8 @@ Le soir, guitare à l'auberge. Deux ou trois personnes nous ont rejoints, dont u
 ![0850](./images/0850.jpg)
 
 ![0860](./images/0860.jpg)
+
+![041](./images/041.jpg)
 
 ![0862](./images/0862.jpg)
 
@@ -1488,7 +1695,7 @@ J'avais l'impression d'être dans le décor du _Seigneur des Anneaux_ — jusqu'
 
 ![IMG_1206](./images/IMG_1206.jpg)
 
-## </div>
+</div>
 
 ## **Byron Bay.**
 
@@ -1534,9 +1741,13 @@ En résumé, l'Arts Factory a été une excellente expérience, grâce au lieu u
 
 ![IMG_1709](./images/IMG_1709.jpg)
 
+![IMG_1713](./images/IMG_1713.jpg)
+
 ![IMG_1720](./images/IMG_1720.jpg)
 
 ![IMG_1722](./images/IMG_1722.jpg)
+
+![IMG_1726](./images/IMG_1726.jpg)
 
 ![IMG_1740](./images/IMG_1740.jpg)
 
@@ -1551,6 +1762,10 @@ En résumé, l'Arts Factory a été une excellente expérience, grâce au lieu u
 ![IMG_1269](./images/IMG_1269.jpg)
 
 ![IMG_1270](./images/IMG_1270.jpg)
+
+![IMG_1571](./images/IMG_1571.jpg)
+
+![IMG_1562](./images/IMG_1562.jpg)
 
 ![IMG_1272](./images/IMG_1272.jpg)
 
@@ -1582,7 +1797,7 @@ En résumé, l'Arts Factory a été une excellente expérience, grâce au lieu u
 
 ![IMG_1541](./images/IMG_1541.jpg)
 
-## </div>
+</div>
 
 ## **Rainbow Temple.**
 
@@ -1614,6 +1829,8 @@ Nous avons passé trois jours au temple avant de retourner à Byron Bay. J'ai en
 
 ![IMG_1831](./images/IMG_1831.jpg)
 
+![IMG_1832](./images/IMG_1832.jpg)
+
 ![IMG_1833](./images/IMG_1833.jpg)
 
 ![IMG_1834](./images/IMG_1834.jpg)
@@ -1630,7 +1847,7 @@ Nous avons passé trois jours au temple avant de retourner à Byron Bay. J'ai en
 
 ![IMG_1784](./images/IMG_1784.jpg)
 
-## </div>
+</div>
 
 ## **Merry Christmas et Joyeux Noël !**
 
@@ -1696,7 +1913,7 @@ Jess et Kristy ont décidé de venir pour quelques jours. Kristy, qui a une voit
 
 ![IMG_1864](./images/IMG_1864.jpg)
 
-## </div>
+</div>
 
 ## **Woodford Folk Festival.**
 
@@ -1775,7 +1992,7 @@ Sans carte de crédit, impossible de réserver un billet en ligne — j'ai donc 
 
 ![j7b](./images/j7b.jpg)
 
-## </div>
+</div>
 
 ## **Sydney !**
 
@@ -1883,7 +2100,7 @@ Samedi à 2h00, bus pour l'aéroport. À 4h00, dans l'avion direction Melbourne.
 
 ![57](./images/57.jpg)
 
-## </div>
+</div>
 
 ## **Melbourne, Victoria.**
 
@@ -2315,7 +2532,21 @@ J'attends vos messages car je ne peux pas tout écrire ici — le temps est limi
 
 ![IMG_4047](./images/IMG_4047.jpg)
 
-## </div>
+![IMG_4060](./images/IMG_4060.jpg)
+
+![IMG_4083](./images/IMG_4083.jpg)
+
+![IMG_4099](./images/IMG_4099.jpg)
+
+![IMG_4129](./images/IMG_4129.jpg)
+
+![IMG_4131](./images/IMG_4131.jpg)
+
+![IMG_4133](./images/IMG_4133.jpg)
+
+![IMG_4173](./images/IMG_4173.jpg)
+
+</div>
 
 ## **This is the end...**
 

@@ -8,7 +8,7 @@ tags:
 description: Réglage automatique des lumières, niveau de luminosité, température
   des blancs, délais et seuil de luminosité avant extinction automatique, ainsi
   que le niveau sonore des...
-thumbnail: reglages-auto-Jeedom-2-2.png
+thumbnail: reglages-auto-Jeedom-2.png
 ---
 
 # Réglage automatique des lumières et des volumes

@@ -230,7 +230,7 @@ Il y a aussi des commandes **actions** de base qui n’ont **pas** besoin de **p
 - Stop
 - …
 
-![](./JPI-plugin-1.png)
+![](./JPI-plugin.png)
 
 ### Commandes
 

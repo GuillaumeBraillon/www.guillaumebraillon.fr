@@ -8,7 +8,7 @@ tags:
 description: Une des premières choses que l’on souhaite automatiser en domotique
   ce sont, les lumières. Automatiser l’allumage lorsque l’on rentre dans une
   pièce puis l’extinction lorsqu’il...
-thumbnail: Gestion-automatique-des-lumieres-dans-Jeedom-2.png
+thumbnail: Gestion-automatique-des-lumieres-dans-Jeedom.png
 ---
 
 # Gestion des lumières dans Jeedom

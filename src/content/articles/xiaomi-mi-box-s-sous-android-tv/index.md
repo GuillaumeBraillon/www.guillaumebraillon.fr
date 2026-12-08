@@ -7,7 +7,7 @@ tags:
   - Tests
 description: Streaming, Google Home, Serveur multimédia, transformez votre télé
   en objet connecté avec la Xiaomi Mi-Box S sous Android TV.
-thumbnail: IMG_1922-2.jpg
+thumbnail: IMG_1922.jpg
 ---
 
 # Xiaomi Mi-Box S sous Android TV

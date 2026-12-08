@@ -8,7 +8,7 @@ tags:
 description: Facilite l’utilisation et l’envoi des notifications dans Jeedom
   grâce à une liste déroulante accessible depuis les scenarios. TTS, Google
   Home, SMS, push sur l’application mobile...
-thumbnail: Envoi-Notifications-1-2.png
+thumbnail: Envoi-Notifications-1.png
 ---
 
 # Envoi des Notifications dans Jeedom

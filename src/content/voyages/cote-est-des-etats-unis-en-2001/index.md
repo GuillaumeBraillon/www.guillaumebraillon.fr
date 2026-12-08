@@ -42,7 +42,7 @@ Après avoir passé une bonne heure dans les CD, je suis retourné me balader da
 
 Je suis entré pour demander le prix du concert de ce soir (il y a Wilson Pickett) et j'ai discuté avec la vendeuse de souvenirs.
 
-![25](https://guillaumebraillon.fr/wp-content/uploads/2001/06/25.jpg)
+![25](25.jpg)
 
 Le concert coûtait 37,50 $ (260,24 F), trop cher. Je lui ai demandé pour BB King qui passait jeudi 17 et samedi 19 mai : 55 $, soit 385,10 francs — un peu cher pour mon budget. Et je pense qu'à Chicago je trouverai de meilleures opportunités. New York, c'est New York…
 
@@ -178,7 +178,7 @@ J'ai discuté avec l'Espagnol qui m'a dit qu'il voulait trouver du travail pour 
 
 ## Statue de la Liberté
 
-![Usa_2001](https://guillaumebraillon.fr/wp-content/uploads/2013/08/Usa_2001.jpg)
+![Usa_2001](Usa_2001.jpg)
 
 Aujourd'hui je suis allé voir la **Statue de la Liberté**. Je suis descendu à pied jusqu'au World Trade Center mais je ne m'y suis pas arrêté — j'y retournerai. J'ai pris le bateau et je suis arrivé à l'île. Je suis monté à pied jusqu'au 1er étage car il était trop tard pour aller jusqu'en haut et redescendre à l'heure pour le bateau.
 

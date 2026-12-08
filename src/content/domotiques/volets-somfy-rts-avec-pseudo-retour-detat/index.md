@@ -8,7 +8,7 @@ tags:
 description: Beaucoup d’entre nous sont équipés de volets roulant Somfy RTS
   commandé avec un RFXCom mais malheureusement ce dernier ne permet pas d’avoir
   l’état d’ouverture des volets. Avec ce...
-thumbnail: Volet-somfy-1-2.png
+thumbnail: Volet-somfy-1.png
 ---
 
 # Volets Somfy RTS avec pseudo retour d’état
@@ -463,7 +463,7 @@ Cette technique est la plus simple à utiliser mais aussi la plus longue et la m
 - Cliquer sur **« D’accord »**.
 - **Fermer** la fenêtre et **sortir** du scénario **sans** enregistrer.
 
-![Virtuel Volets Somfy](./Volet-somfy-1-1-2.png)
+![Virtuel Volets Somfy](./Volet-somfy-1-1.png)
 
 Virtuel Volets Somfy
 

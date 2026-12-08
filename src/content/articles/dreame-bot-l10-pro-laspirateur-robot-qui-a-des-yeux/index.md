@@ -7,7 +7,7 @@ tags:
   - Tests
 description: Le Dreame Bot L10 Pro a une puissance d’aspiration de 4000 Pa, une
   fonction serpillère et surtout des capteurs LiDAR à double laser.
-thumbnail: IMG_20210429_092321-2.jpg
+thumbnail: IMG_20210429_092321.jpg
 ---
 
 # Dreame Bot L10 Pro, l’aspirateur robot qui a des yeux

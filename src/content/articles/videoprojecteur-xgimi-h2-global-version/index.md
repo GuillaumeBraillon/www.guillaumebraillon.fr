@@ -8,7 +8,7 @@ tags:
 description: Le nouveau XGIMI H2 Global version tape très fort dans le monde des
   vidéoprojecteurs. 1350 lumens, Full HD 3D, compatible 4k HDR 10, Son par
   Harman-Kardon, Autofocus,...
-thumbnail: XGIMI-H2-10-2.jpg
+thumbnail: XGIMI-H2-10.jpg
 ---
 
 # Vidéoprojecteur XGIMI H2 Global Version
