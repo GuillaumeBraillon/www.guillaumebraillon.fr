@@ -1,4 +1,5 @@
 import type { CollectionEntry } from "astro:content";
+import { getCloudinaryCloudName, type Thumbnail } from "./cloudinary";
 
 type ThumbnailCollection = "articles" | "domotiques" | "voyages" | "projects";
 type ThumbnailEntry =
@@ -51,27 +52,38 @@ async function resolveImage(
 export function getThumbnail(
   collection: "articles",
   entry: CollectionEntry<"articles">
-): Promise<ImageMetadata | undefined>;
+): Promise<Thumbnail | undefined>;
 
 export function getThumbnail(
   collection: "domotiques",
   entry: CollectionEntry<"domotiques">
-): Promise<ImageMetadata | undefined>;
+): Promise<Thumbnail | undefined>;
 
 export function getThumbnail(
   collection: "voyages",
   entry: CollectionEntry<"voyages">
-): Promise<ImageMetadata | undefined>;
+): Promise<Thumbnail | undefined>;
 
 export function getThumbnail(
   collection: "projects",
   entry: CollectionEntry<"projects">
-): Promise<ImageMetadata | undefined>;
+): Promise<Thumbnail | undefined>;
 
 export function getThumbnail(
   collection: ThumbnailCollection,
   entry: ThumbnailEntry
-): Promise<ImageMetadata | undefined> {
+): Promise<Thumbnail | undefined> {
+  // Priorité au Public ID Cloudinary s'il est renseigné explicitement dans le frontmatter.
+  const publicId = entry.data.cloudinaryThumbnail;
+  if (publicId) {
+    if (getCloudinaryCloudName()) {
+      return Promise.resolve({ kind: "cloudinary", publicId });
+    }
+    console.warn(
+      `[images] ${collection}/${entry.id} : cloudinaryThumbnail ignoré, PUBLIC_CLOUDINARY_CLOUD_NAME absent. Repli sur l'image locale.`
+    );
+  }
+
   if (collection === "projects") {
     return resolveImage(collection, `/src/content/projects/${entry.id}.png`);
   }

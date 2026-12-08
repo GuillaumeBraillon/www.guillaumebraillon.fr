@@ -1,11 +1,12 @@
 ---
-import { Image } from "astro:assets";
+import ThumbnailImage from "./ThumbnailImage.astro";
+import type { Thumbnail } from "../lib/cloudinary";
 
 interface Props {
   href: string;
   title: string;
   description: string | undefined;
-  thumbnail?: ImageMetadata | null;
+  thumbnail?: Thumbnail | null;
   thumbnailAlt?: string;
   variant?: "featured" | "compact";
 }
@@ -36,15 +37,11 @@ const metaClass =
 <article class={wrapperClass}>
   {
     thumbnail && (
-      <Image
+      <ThumbnailImage
         src={thumbnail}
         alt={thumbnailAlt}
-        width={imageSize}
-        height={imageSize}
-        densities={[1, 2]}
-        fit="cover"
+        size={imageSize}
         class={`${imageClass} object-cover rounded shrink-0`}
-        loading="lazy"
       />
     )
   }

@@ -2,6 +2,16 @@ import { defineCollection } from "astro:content";
 import { glob } from "astro/loaders";
 import { z } from "astro/zod";
 
+// Public ID Cloudinary optionnel pour la miniature (prioritaire sur l'image locale).
+const cloudinaryThumbnail = z
+  .string()
+  .trim()
+  .min(1)
+  .refine((value) => !/^https?:\/\//.test(value), {
+    message: "cloudinaryThumbnail attend un Public ID Cloudinary, pas une URL",
+  })
+  .optional();
+
 const projects = defineCollection({
   loader: glob({ pattern: "**/[^_]*.md", base: "./src/content/projects" }),
   schema: z.object({
@@ -12,6 +22,7 @@ const projects = defineCollection({
     githubUrl: z.url({ message: "L'URL GitHub doit être valide" }),
     featured: z.boolean().optional(),
     status: z.enum(["Public", "Private"]).optional(),
+    cloudinaryThumbnail,
   }),
 });
 
@@ -26,6 +37,7 @@ const voyages = defineCollection({
     duration: z.string().optional(),
     tags: z.array(z.string()).optional(),
     thumbnail: z.string().optional(),
+    cloudinaryThumbnail,
     itinerary: z.enum(["australia"]).optional(),
   }),
 });
@@ -39,6 +51,7 @@ const articles = defineCollection({
     description: z.string().optional(),
     draft: z.boolean().optional(),
     thumbnail: z.string().optional(),
+    cloudinaryThumbnail,
   }),
 });
 const domotiques = defineCollection({
@@ -50,6 +63,7 @@ const domotiques = defineCollection({
     description: z.string().optional(),
     draft: z.boolean().optional(),
     thumbnail: z.string().optional(),
+    cloudinaryThumbnail,
   }),
 });
 

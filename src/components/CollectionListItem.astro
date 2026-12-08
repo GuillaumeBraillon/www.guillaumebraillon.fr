@@ -1,11 +1,12 @@
 ---
-import { Image } from "astro:assets";
+import ThumbnailImage from "./ThumbnailImage.astro";
+import type { Thumbnail } from "../lib/cloudinary";
 
 interface Props {
   href: string;
   title: string;
   description?: string;
-  thumbnail?: ImageMetadata;
+  thumbnail?: Thumbnail;
   thumbnailAlt?: string;
   wrapperClass?: string;
 }
@@ -23,15 +24,11 @@ const {
 <div class={`py-4 flex flex-col sm:flex-row sm:items-start gap-4 ${wrapperClass}`.trim()}>
   {
     thumbnail && (
-      <Image
+      <ThumbnailImage
         src={thumbnail}
         alt={thumbnailAlt}
-        width={96}
-        height={96}
-        densities={[1, 2]}
-        fit="cover"
+        size={96}
         class="w-24 h-24 object-cover rounded"
-        loading="lazy"
       />
     )
   }

@@ -1,10 +1,11 @@
 ---
-import { Image } from "astro:assets";
+import ThumbnailImage from "./ThumbnailImage.astro";
+import type { Thumbnail } from "../lib/cloudinary";
 
 interface Props {
   href: string;
   title: string;
-  thumbnail?: ImageMetadata;
+  thumbnail?: Thumbnail;
   thumbnailAlt?: string;
 }
 
@@ -14,15 +15,11 @@ const { href, title, thumbnail, thumbnailAlt = "" } = Astro.props as Props;
 <a href={href} class="gh-sidebar-item flex items-center gap-3 px-4 py-2.5 group transition-colors">
   {
     thumbnail && (
-      <Image
+      <ThumbnailImage
         src={thumbnail}
         alt={thumbnailAlt}
-        width={48}
-        height={48}
-        densities={[1, 2]}
-        fit="cover"
+        size={48}
         class="w-12 h-12 object-cover rounded shrink-0"
-        loading="lazy"
       />
     )
   }

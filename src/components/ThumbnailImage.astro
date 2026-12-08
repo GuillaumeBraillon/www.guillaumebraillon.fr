@@ -1,0 +1,57 @@
+---
+import { Image } from "astro:assets";
+import { buildCloudinaryUrl, isCloudinaryImage, type Thumbnail } from "../lib/cloudinary";
+
+interface Props {
+  src: Thumbnail;
+  alt: string;
+  /** Taille d'affichage en pixels CSS (image carrée). */
+  size: number;
+  class?: string;
+}
+
+const { src, alt, size, class: className } = Astro.props as Props;
+
+// Même rendu responsive que densities={[1, 2]} côté astro:assets.
+const cloudinary = isCloudinaryImage(src)
+  ? {
+      src: buildCloudinaryUrl(src.publicId, { width: size, height: size }),
+      srcset: [1, 2]
+        .map(
+          (density) =>
+            `${buildCloudinaryUrl(src.publicId, { width: size * density, height: size * density })} ${density}x`
+        )
+        .join(", "),
+    }
+  : undefined;
+const localImage = isCloudinaryImage(src) ? undefined : src;
+---
+
+{
+  cloudinary && (
+    <img
+      src={cloudinary.src}
+      srcset={cloudinary.srcset}
+      alt={alt}
+      width={size}
+      height={size}
+      class={className}
+      loading="lazy"
+      decoding="async"
+    />
+  )
+}
+{
+  localImage && (
+    <Image
+      src={localImage}
+      alt={alt}
+      width={size}
+      height={size}
+      densities={[1, 2]}
+      fit="cover"
+      class={className}
+      loading="lazy"
+    />
+  )
+}
