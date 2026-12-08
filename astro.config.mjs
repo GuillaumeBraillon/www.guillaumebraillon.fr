@@ -6,6 +6,8 @@ import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
 import vercel from "@astrojs/vercel";
 import tablatures from "./src/data/tablatures.json";
+import cloudinaryManifest from "./src/data/cloudinary-manifest.json";
+import rehypeCloudinaryImages from "./src/lib/rehype-cloudinary-images.mjs";
 
 const site = "https://guillaumebraillon.fr";
 const tablaturePages = tablatures.map(({ path }) => new URL(path, site).href);
@@ -34,7 +36,10 @@ export default defineConfig({
   },
   markdown: {
     processor: unified({
-      rehypePlugins: [[rehypeExternalLinks, { target: "_blank", rel: ["noopener", "noreferrer"] }]],
+      rehypePlugins: [
+        [rehypeExternalLinks, { target: "_blank", rel: ["noopener", "noreferrer"] }],
+        [rehypeCloudinaryImages, { manifest: cloudinaryManifest }],
+      ],
     }),
   },
 });
