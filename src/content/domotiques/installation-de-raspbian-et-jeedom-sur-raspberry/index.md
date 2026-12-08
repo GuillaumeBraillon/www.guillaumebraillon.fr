@@ -19,7 +19,7 @@ thumbnail: logo-jeedom-Raspi-e1537302940629.png
 > Si vous avez réussi à installer Jeedom [Netinstall](/articles/installation-de-jeedom-netinstall-sur-raspberry-3) les doigts dans le nez, vous devriez arriver à installer **Jeedom** sur **Raspbian** les doigts… sur le clavier, car même s’il y a quelques **manipulations** **supplémentaires** à effectuer,  mon article décrit **pas à pas** chacunes de **étapes** nécessaires.
 > C’est parti !
 
-![](./logo-jeedom-Raspi-e1486428191651-300x267.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-de-raspbian-et-jeedom-sur-raspberry/logo-jeedom-raspi-e1486428191651-300x267)
 
 ## Installation de Raspbian
 
@@ -47,10 +47,10 @@ Pour installer **Raspbian,** il va falloir un **logiciel** qui permet de copier 
 1.  Cliquer sur ce lien :  [win32diskimager](https://sourceforge.net/projects/win32diskimager/).
 2.  **Accepter** les **messages**, puis cliquer sur le bouton vert « **Download**« .
 3.  Une fois **téléchargé**, double-cliquer sur le fichier pour **l’installer** et **l’ouvrir**.
-4.  Dans « **Image file** » rechercher votre image **Raspbian**, préalablement dé-zippée sur votre disque dur. (**2017-07-05-raspbian-jessie-lite.img**)![](./install-Raspbian-Jeedom.png)
+4.  Dans « **Image file** » rechercher votre image **Raspbian**, préalablement dé-zippée sur votre disque dur. (**2017-07-05-raspbian-jessie-lite.img**)![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-de-raspbian-et-jeedom-sur-raspberry/install-raspbian-jeedom)
 5.  Dans « **Device**« , sélectionner le lecteur de **carte SD** sur lequel vous voulez installer Jeedom.
     **ATTENTION !** ***Ne vous trompez par de lecteur car toutes les données vont être effacées.***
-6.  Cliquer sur « **Write**« , un message d’avertissement s’affiche, si vous êtes prêts, cliquez sur « **Yes**« .![](./Install-Jeedom-3.png)
+6.  Cliquer sur « **Write**« , un message d’avertissement s’affiche, si vous êtes prêts, cliquez sur « **Yes**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-de-raspbian-et-jeedom-sur-raspberry/install-jeedom-3)
 7.  A la fin de la copie, un **message** vous prévient que l’installation est **finie**.
 
 [[**Voir le produit sur Amazon**](https://www.amazon.fr/dp/B01CD5VC92?tag=guilbraimespa-21)
@@ -81,7 +81,7 @@ Sur **Livebox** il faut :
 - Chercher votre **Raspberry Pi** dans l’onglet « **Carte** » ou « **Liste** » et **l’ouvrir**. **Jeedom** dans la **copie d’écran**, le **vôtre** peut avoir un nom **diffèrent**.
 - **Copier** l’adresse **IP**.
 
-![](./install-Raspbian-Jeedom-2.png) ![](./install-Raspbian-Jeedom-3.png) ![](./install-Raspbian-Jeedom-4.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-de-raspbian-et-jeedom-sur-raspberry/install-raspbian-jeedom-2) ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-de-raspbian-et-jeedom-sur-raspberry/install-raspbian-jeedom-3) ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-de-raspbian-et-jeedom-sur-raspberry/install-raspbian-jeedom-4)
 
 ### Connexion en SSH
 
@@ -94,7 +94,7 @@ Si vous avez WinSCP, il est **conseillé** d’utiliser **Putty** pour les 2 pro
 - Sélectionner **SSH** et port **22**.
 - Cliquer sur « **Open**« .
 
-![](./install-Raspbian-Jeedom-1.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-de-raspbian-et-jeedom-sur-raspberry/install-raspbian-jeedom-1)
 
 - Une fenêtre **noire** va s’ouvrir avec écrit « **login as:**« , vous êtes **connecté** en **SSH**, il ne reste plus qu’a **s’authentifier**.
 
@@ -191,7 +191,7 @@ Certains plugins ont besoin que la **configuration** **réseau** soit bien **par
 - **Saisir** l’adresse **IP** ou l’Url **extérieur** de votre Raspberry Pi dans : « **Accès externe**« . Exemple : 84.125.126.24
 - **Saisir** le **port** HTTP qui est par défaut **80**.
 
-![](./install-Raspbian-Jeedom-5.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-de-raspbian-et-jeedom-sur-raspberry/install-raspbian-jeedom-5)
 
 ### Changer le port d’accès à Jeedom
 

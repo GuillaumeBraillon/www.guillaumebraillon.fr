@@ -19,7 +19,7 @@ thumbnail: IMG_1922.jpg
 >
 > Une box Android TV comme la Xiaomi Mi-Box S peut remplacer ou venir en complément de la box TV de votre FAI.
 
-![](./IMG_1922.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mi-box-s-sous-android-tv/img_1922)
 
 Pour faire simple, la Xiaomi Mi-Box S vous permet de faire autant de choses qu’avec une box TV de FAI, mais en plus vous pourrez utiliser et installer des applications comme vous le faites sur un smartphone Android. Google Home, Google Photos, Google Music, YouTube, Tune In, Netflix, Spotify, Deezer, MyCanal, Molotov, VLC, Amazon Prime Vidéo & Music, IPTV, Kodi, Plex, des jeux et j’en passe.
 
@@ -54,7 +54,7 @@ Les applications les plus connues sont Molotov et MyCanal. Elles permettent tout
 
 Ces applications sont aussi disponible et utilisable sur PC, Smartphones et tablettes.
 
-![](./Mibox4.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mi-box-s-sous-android-tv/mibox4)
 
 ## Regarder des vidéos en streaming :
 
@@ -66,7 +66,7 @@ Netflix est installé par défaut sur la Mi box et il y a même une touche d’a
 
 Sachez qu’il est possible de visionner des vidéos en Streaming sur des plateformes illégales.
 
-![](./IMG_1924_telecommandes.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mi-box-s-sous-android-tv/img_1924_telecommandes)
 
 ## Google Home et Xiaomi Mi-Box S
 

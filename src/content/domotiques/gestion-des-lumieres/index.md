@@ -29,7 +29,7 @@ thumbnail: Interactions-Gestion-des-lumieres-1-1.png
 
 Il est important que vous soyez un peu rigoureux dans l’organisation de vos objets, commandes et équipements dans Jeedom. En règle générale, les objets correspondent aux pièces de la maison, les équipements (Lumière, porte, température…) et commandes (On, Off…) doivent être cohérents. On est pas encore sur de l’intelligence artificielle. 🙂
 
-![](./Interactions-Gestion-des-lumieres-1-1.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/gestion-des-lumieres/interactions-gestion-des-lumieres-1-1)
 
 ## Créations des phrases types.
 

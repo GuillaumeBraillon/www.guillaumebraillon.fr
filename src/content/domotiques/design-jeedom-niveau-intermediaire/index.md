@@ -133,7 +133,7 @@ Les cadres permettent d’habiller les éléments que vous allez ajouter au desi
 
 Si vous avez bien suivi les étapes, **vous devriez avoir un cadre** que vous pouvez redimensionner en faisant glisser l’angle inférieur droit du rectangle en surbrillance puis le déplacer pour le placer ou vous le souhaitez sur votre design.
 
-![Exemple de cadre](./design-jeedom-22.png)
+![Exemple de cadre](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/design-jeedom-niveau-intermediaire/design-jeedom-22)
 
 Exemple de cadre
 
@@ -159,7 +159,7 @@ Il est possible de mettre une image de fond dans le cadre, dont voici un exemple
 
 Si vous avez bien suivi les étapes **vous devriez avoir un cadre avec la photo du Mi-Robot**. Vous pouvez redimensionner le cadre en faisant glisser l’angle inférieur droit du rectangle en surbrillance.
 
-![](./design-jeedom-23.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/design-jeedom-niveau-intermediaire/design-jeedom-23)
 
 Exemple de cadre avec image
 

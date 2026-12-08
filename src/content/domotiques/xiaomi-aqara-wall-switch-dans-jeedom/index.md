@@ -34,7 +34,7 @@ Pour le moment, la **seule action possible,** c’est le **simple clic à gauche
 
 Chose étrange, il est tout de même possible de lancer un **scenario** sur un événement **provoqué** par le **statut** de l’interrupteur.
 
-La fonction trigger() fonctionne correctement.![](./interupteurs-doubles-5.png)
+La fonction trigger() fonctionne correctement.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/xiaomi-aqara-wall-switch-dans-jeedom/interupteurs-doubles-5)
 
 Apparemment, c’est un **bug** dans le **plugin** qui devrait être solutionné dans la **prochaine mise à jour** du plugin ([Cf forum](https://www.jeedom.com/forum/viewtopic.php?f=182&t=23382&start=2540#p460225)), pour pouvoir gérer les 3 actions de la même façon que sur l’application Mi-Home, comme c’est indiqué dans la doc : « *commande statut pour chaque interrupteur (click, double_click) et si double une commande qui donne l’appui simultané, batterie et voltage*« .
 
@@ -57,19 +57,19 @@ Depuis l’écriture de mon article il y a eu beaucoup de mises à jours de la G
     - **Lors d’un clic simultané sur les 2 boutons** : Il y a bien des logs et le statut « Double clic » passe bien à « both_click ». Par contre cette action ne déclenche pas les scénarios. Il n’est pas non plus possible de l’utiliser via « Action sur la valeur » dans la configuration de la commande car l’état ne change pas il reste toujours à « both_click ».
       - `[2017-09-04 19:14:23][DEBUG] : {u'model': u'86sw2', u'cmd': u'report', u'data': u'{"dual_channel":"both_click"}...`
 
-![](./aqara-wall-edit.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/xiaomi-aqara-wall-switch-dans-jeedom/aqara-wall-edit)
 
 ## L’interrupteur Encastrable double bouton
 
 Sous Jeedom, les **interrupteurs** remontent **automatiquement**.
 
-![](./interupteurs-doubles-6.png)Ces modèles sont **mieux intégrés dans le plugin Xiaomi,** car les 2 boutons sont pris en compte. Par contre, **l’action** clic sur les **2 boutons en même temps** n’est **pas disponible** comme on peut le voir dans les **Logs** à « 01:31:33 et 01:31:35 ». Les clics simultanés sont interprétés comme des clics séparés.
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/xiaomi-aqara-wall-switch-dans-jeedom/interupteurs-doubles-6)Ces modèles sont **mieux intégrés dans le plugin Xiaomi,** car les 2 boutons sont pris en compte. Par contre, **l’action** clic sur les **2 boutons en même temps** n’est **pas disponible** comme on peut le voir dans les **Logs** à « 01:31:33 et 01:31:35 ». Les clics simultanés sont interprétés comme des clics séparés.
 
-![](./interupteurs-doubles-8.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/xiaomi-aqara-wall-switch-dans-jeedom/interupteurs-doubles-8)
 
 Le **fonctionnement** aussi est **différent.** On n’est plus sur un statut indiquant la dernière action de l’interrupteur (gauche, droite, les deux), mais bien sur **un statut par bouton,** ce qui permet d’avoir un **retour d’état** plus **intelligent**.
 
-![](./interupteurs-doubles-7.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/xiaomi-aqara-wall-switch-dans-jeedom/interupteurs-doubles-7)
 
 ### Edit du 04/09/2017
 

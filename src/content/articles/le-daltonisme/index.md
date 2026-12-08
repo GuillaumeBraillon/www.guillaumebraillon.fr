@@ -64,7 +64,7 @@ Au XXIe siècle, le daltonisme est dépisté très tôt chez les jeunes françai
 
 Il est principalement détecté grâce aux **tests d'Ishihara**, qui consistent en une série d'images (planches) représentant des groupes de gros points de couleur. Un nombre est inclus au centre de l'image, dessiné sous la forme d'une série de points d'une couleur légèrement différente. Ce nombre est visible avec une vision complète des couleurs, mais pas lorsque l'on possède une déficience.
 
-![Exemple Ishihara](./Ishihara_111-1024x1024.png)
+![Exemple Ishihara](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/le-daltonisme/ishihara_111-1024x1024)
 _Regardez l’exemple ci-dessus : vous devriez voir le nombre 6. Pour ma part, étant deutéranope, je ne vois qu'un amas de points de couleur sans distinguer le moindre chiffre._
 
 Chaque planche teste une déficience chromatique précise ; l'ensemble de la série permet de déterminer avec exactitude le type et l'intensité de l'anomalie. Ces tests de détection peuvent également être complétés ou réalisés en utilisant la **lanterne de Beyle**.
@@ -120,7 +120,7 @@ En premier lieu, il faut savoir que **je suis personnellement atteint de deutér
 
 |        Vision normale         |  Deutéranopie (Ma vision)   |         Tritanopie          |
 | :---------------------------: | :-------------------------: | :-------------------------: |
-| ![terre](./terreoriginal.jpg) | ![terre](./terredeutan.jpg) | ![terre](./terretritan.jpg) |
+| ![terre](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/le-daltonisme/terreoriginal) | ![terre](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/le-daltonisme/terredeutan) | ![terre](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/le-daltonisme/terretritan) |
 
 **Mon observation :** Pour une vision normale, les forêts apparaissent d'un vert éclatant sur la première photo, tandis qu'elles sont marrons sur la deuxième. Pour ma part, **je vois la première et la seconde image de la Terre identiques en tous points**. En revanche, la troisième (tritanope) me paraît complètement différente, presque comme un niveau de gris parsemé de taches de couleurs indéfinissables (au sud-ouest de l'Amérique du Sud par exemple).
 
@@ -128,7 +128,7 @@ En premier lieu, il faut savoir que **je suis personnellement atteint de deutér
 
 |           Vision normale            |     Deutéranopie (Ma vision)      |            Tritanopie             |
 | :---------------------------------: | :-------------------------------: | :-------------------------------: |
-| ![casquette](./chapeauoriginal.jpg) | ![casquette](./chapeaudeutan.jpg) | ![casquette](./chapeauprotan.jpg) |
+| ![casquette](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/le-daltonisme/chapeauoriginal) | ![casquette](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/le-daltonisme/chapeaudeutan) | ![casquette](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/le-daltonisme/chapeauprotan) |
 
 **Mon observation :** Avec des yeux normaux, vous distinguez cinq casquettes distinctes : jaune fluo, orange fluo, vert pomme, rose bonbon et bleu marine. Personnellement, **je vois ces trois images quasi identiques**. Les seules variations résident dans de légères différences de luminosité sur la dernière photo. Ma palette de couleurs étant réduite, mon cerveau ne fait pas la différence entre un jaune fluo et un vert pomme, ni entre certaines nuances d'orange ou de rose.
 
@@ -136,7 +136,7 @@ En premier lieu, il faut savoir que **je suis personnellement atteint de deutér
 
 |           Vision normale            |     Deutéranopie (Ma vision)      |
 | :---------------------------------: | :-------------------------------: |
-| ![ishihara](./ishiharaoriginal.jpg) | ![ishihara](./ishiharadeutan.jpg) |
+| ![ishihara](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/le-daltonisme/ishiharaoriginal) | ![ishihara](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/le-daltonisme/ishiharadeutan) |
 
 Ci-dessus, voici un comparatif direct montrant comment un daltonien deutéranope perçoit les teintes d'une planche d'Ishihara classique. Les contrastes colorés s'effacent au profit d'un ton beige-jaunâtre uniforme.
 
@@ -146,7 +146,7 @@ Ci-dessus, voici un comparatif direct montrant comment un daltonien deutéranope
 
 Le logiciel **Visolve** est un utilitaire informatique spécifiquement développé pour venir en aide aux personnes souffrant de dyschromatopsie. Ce programme traite l'affichage de l'écran à la volée en appliquant des filtres numériques pour augmenter artificiellement l’intensité des couleurs, de la lumière, des contrastes ou des gammes chromatiques.
 
-![Interface de Visolve](./visolve-14.png)
+![Interface de Visolve](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/le-daltonisme/visolve-14)
 
 ### Fonctionnalités principales
 

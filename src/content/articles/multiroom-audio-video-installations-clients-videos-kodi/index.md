@@ -89,11 +89,11 @@ Il permet surtout d’avoir un environnement graphique pour parcourir les fichie
 6.  **Mot de passe** : osmc
 7.  **Connexion** : Cliquez sur « Connexion » ou sauver la config pour ne pas avoir à le ressaisir.
 
-![](./Install-OSMC-6.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/multiroom-audio-video-installations-clients-videos-kodi/install-osmc-6)
 
 _**Pour info :** Si vous voulez accéder à Putty cliquer sur l’icone dans la barre de tache mais nous n’en aurons pas besoin pour cette fois ci._
 
-![](./Install-Jeedom-20.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/multiroom-audio-video-installations-clients-videos-kodi/install-jeedom-20)
 
 Une fois connecté vous avez un explorateur de fichier il suffit d’aller dans **/home/osmc/.kodi/userdata** et faire glisser le fichier de la gauche (Votre PC) vers la droite (OSMC).
 
@@ -105,7 +105,7 @@ Il existe une version de Kodi pour les appareils Android phone et TV par contre 
 
 Pour l’installation rien de bien compliqué, il suffit d’aller sur le Store et d’installer l’application [Kodi](https://play.google.com/store/apps/details?id=org.xbmc.kodi&hl=fr).
 
-![](./Kodi-Andoid.png)Si votre appareil n’est pas compatible vous aurez une croix dans ce cas installer une version plus ancienne depuis le [site officiel](http://mirrors.kodi.tv/releases/android/).
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/multiroom-audio-video-installations-clients-videos-kodi/kodi-andoid)Si votre appareil n’est pas compatible vous aurez une croix dans ce cas installer une version plus ancienne depuis le [site officiel](http://mirrors.kodi.tv/releases/android/).
 
 ### Copie du fichier **advancedsettings.xml sur Android**
 

@@ -33,7 +33,7 @@ L’utilisation du plugin Network n’est pas indispensable, il permet juste de 
 
 Ce virtuel ne nécessite pas de mise en forme car il n’est pas utilisé sur le Dashboard.
 
-![](./Envoi-Notifications-2.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/envoi-des-notifications-dans-jeedom/envoi-notifications-2)
 
 - Aller dans Plugins / Programmation / Virtuel.
 - Cliquer sur Ajouter.
@@ -54,7 +54,7 @@ Ce virtuel ne nécessite pas de mise en forme car il n’est pas utilisé sur le
 
 Nous reviendrons plus tard sur le virtuel pour ajouter les éléments à la liste déroulantes afin de pouvoir sélectionner les types de notifications et ajouter l’action sur la commande Message permettant de faire le lien avec le scénario.
 
-![](./Envoi-Notifications-3.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/envoi-des-notifications-dans-jeedom/envoi-notifications-3)
 
 ## Création du scénario dans Jeedom
 
@@ -97,7 +97,7 @@ Cette condition correspond au premier type de notification envoyé depuis le vir
 
 Maintenant il ne vous reste plus qu’à créer autant de commande sous cette forme que nécessaire en changeant simplement le numéro de type **« tag(type) == X ».**
 
-![Envoi des Notifications dans Jeedom](./Envoi-Notifications-1.png)
+![Envoi des Notifications dans Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/envoi-des-notifications-dans-jeedom/envoi-notifications-1)
 
 On peut par la suite complexifier le comportement, par exemple chez moi avant un TTS via JPI dans le salon je vérifie l’état de la Google Home PLAY, PAUSED ou STOP afin de mettre la musique en pause le temps de la notification ou de ne pas la relancer si elle était déjà en pause.
 
@@ -112,7 +112,7 @@ Pour la première condition permettant de vérifier que Jeedom est bien connect�
   - `tag(msg)`
 - Sauvegarder.
 
-![Envoi des Notifications dans Jeedom](./Envoi-Notifications-4-1.png)
+![Envoi des Notifications dans Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/envoi-des-notifications-dans-jeedom/envoi-notifications-4-1)
 
 ## Configuration des commandes dans Jeedom
 
@@ -159,11 +159,11 @@ type=#[Informations][Notifications][TypeNotif]# msg="#[Informations][Notificatio
 
 Maintenant il ne vous reste plus qu’à ajouter les 2 commandes dans vos scénarios, de choisir le type de notification dans la liste et de saisir le message à envoyer. Il est facile d’ajouter des types de notifications au scénario en fonction de vos besoins mais n’oubliez pas de mettre à jour la liste déroulante du virtuel.
 
-![Envoi des Notifications dans Jeedom](./Envoi-Notifications-1.png)
+![Envoi des Notifications dans Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/envoi-des-notifications-dans-jeedom/envoi-notifications-1)
 
 Scénario d'Envoi des Notifications dans Jeedom
 
-![](./Envoi-Notifications-3.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/envoi-des-notifications-dans-jeedom/envoi-notifications-3)
 
 Virtuel d'Envoi des Notifications dans Jeedom
 

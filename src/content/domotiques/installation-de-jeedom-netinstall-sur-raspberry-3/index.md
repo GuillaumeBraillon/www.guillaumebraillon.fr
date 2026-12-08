@@ -27,7 +27,7 @@ L’installation sur la carte SD se fait de la même manière que l’ancienne v
 #### Récupérer l’image de Jeedom sur l’[Amazon drive de Jeedom](https://www.amazon.fr/clouddrive/share/OwYXPEKiIMdsGhkFeI3eUQ0VcvTEBq0qxQevlXPvPIy/folder/IT3WZ3N0RqGzaLBnBo0qog).
 
 Aller dans « **Images** » et cocher « **Raspberrypi_Debian_jessie_4.4_jeedom_netinstall_20160924_rc1.rar**« , cliquer sur « **Télécharger** » en bas de la page. *Les derniers chiffres étant la version, ils peuvent avoir changé depuis, mais ce qui est important, c’est de prendre l’image « **Raspberrypi\_..**« .*
-![](./Install-Jeedom-0.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-de-jeedom-netinstall-sur-raspberry-3/install-jeedom-0)
 Le téléchargement peut être long en fonction de votre connexion ADSL, car l’image pèse plus de 2 Go. Une fois le téléchargement fini dé-zipper l’image sur votre disque dur.
 
 #### Pour copier l’image sur la carte SD téléchargez [win32diskimager](https://sourceforge.net/projects/win32diskimager/).
@@ -36,9 +36,9 @@ Ce logiciel permet de copier une image bootable sur une clé USB ou sur une cart
 
 1.  Cliquer sur ce lien pour télécharger [win32diskimager](https://sourceforge.net/projects/win32diskimager/). Accepter les messages, puis cliquer sur le bouton vert « **Download**« .
 2.  Une fois téléchargé, double-cliquer sur le fichier pour l’installer et l’ouvrir.
-3.  Dans « **Image file** » rechercher votre image Jeedom, dé-zippée (**raspberrypi3_Debian_jessie_4.4_jeedom_netinstall_20160924_alpha1.img**)![](./Install-Jeedom-1.png)
-4.  Dans « **Device**« , sélectionner le lecteur de carte SD sur lequel vous voulez installer Jeedom. _**Ne vous trompez par car toutes les données vont être effacées.**_![](./Install-Jeedom-2.png)
-5.  Cliquer sur « **Write**« , un message d’avertissement s’affiche, si vous êtes prêts, cliquez sur « **Yes**« .![](./Install-Jeedom-3.png)
+3.  Dans « **Image file** » rechercher votre image Jeedom, dé-zippée (**raspberrypi3_Debian_jessie_4.4_jeedom_netinstall_20160924_alpha1.img**)![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-de-jeedom-netinstall-sur-raspberry-3/install-jeedom-1)
+4.  Dans « **Device**« , sélectionner le lecteur de carte SD sur lequel vous voulez installer Jeedom. _**Ne vous trompez par car toutes les données vont être effacées.**_![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-de-jeedom-netinstall-sur-raspberry-3/install-jeedom-2)
+5.  Cliquer sur « **Write**« , un message d’avertissement s’affiche, si vous êtes prêts, cliquez sur « **Yes**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-de-jeedom-netinstall-sur-raspberry-3/install-jeedom-3)
 6.  A la fin de la copie un message vous préviens, vous avez fini, vous pouvez sortir la carte SD.
 
 [[**Voir le produit sur Amazon**](https://www.amazon.fr/dp/B013UDL5V6?tag=guilbraimespa-21)
@@ -56,7 +56,7 @@ L’installation se fait tranquillement. Si vous voulez voir les details de l’
 [[**Voir le produit sur Amazon**](https://www.amazon.fr/dp/B01CD5VC92?tag=guilbraimespa-21)
 
 Pour les curieux, si vous branchez le RPi sur un écran, vous avez ça :
-![](./Install-Jeedom-4.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-de-jeedom-netinstall-sur-raspberry-3/install-jeedom-4)
 
 #### Trouver L’adresse IP de votre Raspberry Pi sur Freebox Revolution.
 
@@ -64,13 +64,13 @@ Pour les curieux, si vous branchez le RPi sur un écran, vous avez ça :
 2.  Entrer votre mot de passe. _Si c’est votre premiere utilisation cliquer sur « **Premiere connexion** » ou si vous ne vous souvenez pas du mot de passe cliquer sur « **J’ai perdu mon mot de passe**« ._
 3.  Aller dans « **Périphériques réseau** » (double-cliquer) et chercher « **Jeedom**« .
 4.  Faire un clique droit et « **Propriétés** » puis aller dans « **Connectivité**« .
-5.  Chercher la ligne « **Joignable / Actif** » et noter l’adresse IP de la colonne adresse. Ici : **192.168.1.33**![](./Install-Jeedom-7.png)
+5.  Chercher la ligne « **Joignable / Actif** » et noter l’adresse IP de la colonne adresse. Ici : **192.168.1.33**![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-de-jeedom-netinstall-sur-raspberry-3/install-jeedom-7)
 
 #### Accéder à Jeedom et se connecter.
 
-1.  Saisir l’IP dans un navigateur. ![](./Install-Jeedom-8.png)
-2.  Pendant l’installation des lignes de commandes défilent, laisser faire. ![](./Install-Jeedom-9-1024x884.png)
-3.  Dés que vous avez le masque d’accueil , saisir l’identifiant et mot le passe « **Admin** » et « **Admin** » et cliquer sur « **Connexion**« .![](./Install-Jeedom-12.png)
+1.  Saisir l’IP dans un navigateur. ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-de-jeedom-netinstall-sur-raspberry-3/install-jeedom-8)
+2.  Pendant l’installation des lignes de commandes défilent, laisser faire. ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-de-jeedom-netinstall-sur-raspberry-3/install-jeedom-9-1024x884)
+3.  Dés que vous avez le masque d’accueil , saisir l’identifiant et mot le passe « **Admin** » et « **Admin** » et cliquer sur « **Connexion**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-de-jeedom-netinstall-sur-raspberry-3/install-jeedom-12)
 4.  Vous voilà dans Jeedom, je vous conseille de changer le mot de passe Admin, en cliquant sur les roues dentés et « **Utilisateurs**« .
 
 ## Connexion au Market de Jeedom
@@ -78,14 +78,14 @@ Pour les curieux, si vous branchez le RPi sur un écran, vous avez ça :
 Il reste une dernière chose à faire avant de pouvoir utiliser Jeedom, il faut relier Jeedom à son compte Market.
 
 1.  Créer un compte à cette adresse : [https://www.jeedom.com/market](https://www.jeedom.com/market) et retournez sur Jeedom.
-2.  Aller dans la »**Roue dentée**« , « **Configuration**« , « **Mises à jour et fichiers** » et saisissez votre « **Identifiant et mot de passe**« . « **Sauvegarder**« .![](./Install-Jeedom-24.png)![](./Install-Jeedom-25.png)
+2.  Aller dans la »**Roue dentée**« , « **Configuration**« , « **Mises à jour et fichiers** » et saisissez votre « **Identifiant et mot de passe**« . « **Sauvegarder**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-de-jeedom-netinstall-sur-raspberry-3/install-jeedom-24)![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-de-jeedom-netinstall-sur-raspberry-3/install-jeedom-25)
 
 ## Correction du message d’erreur passerelle distante injoignable.
 
 Dés le démarrage de Jeedom je vois qu’il y a un message représenté par l’icone :
-![](./Install-Jeedom-15.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-de-jeedom-netinstall-sur-raspberry-3/install-jeedom-15)
 C’est un message d’erreur : **_« La passerelle distante de l’interface Iface est injoignable, je la redemarre pour essayer de corriger »_** apparemment associé au plugin « **Network** » mais je n’ai encore pas installé de plugin. C’est pour indiquer que le problème est lié au réseau et non au plugin « Network ».
-![](./Install-Jeedom-16.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-de-jeedom-netinstall-sur-raspberry-3/install-jeedom-16)
 Pour résoudre ce problème il faut se connecter en **SSH** sur Jeedom et modifier le fichier « **Hosts**« 
 
 ### Connexion en SSH sous Jeedom
@@ -101,20 +101,20 @@ Il permet surtout d’avoir un environnement graphique pour parcourir les fichie
 6.  **Mot de passe** : Mjeedom96
 7.  **Connexion** : Cliquez sur « Connexion » ou sauver la config pour ne pas avoir à le ressaisir.
 
-![](./Install-Jeedom-18.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-de-jeedom-netinstall-sur-raspberry-3/install-jeedom-18)
 
 ### Modifier le fichier « Hosts »
 
 _**Pour info :** Si vous voulez accéder à Putty cliquer sur l’icone dans la barre de tache mais nous n’en aurons pas besoin pour cette fois ci._
-![](./Install-Jeedom-20.png)
-Une fois connecté vous avez un explorateur de fichier.![](./Install-Jeedom-19.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-de-jeedom-netinstall-sur-raspberry-3/install-jeedom-20)
+Une fois connecté vous avez un explorateur de fichier.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-de-jeedom-netinstall-sur-raspberry-3/install-jeedom-19)
 Dans la partie droite c’est Jeedom, allez dans « ***etc*** » et cliquez sur le fichier « ***hosts***« , il y a un éditeur de texte intégré qui permet de facilement faire des modifications , sans ligne de code.
 Changer la ligne ***127.0.0.1 localhost*** par _**127.0.0.1 jeedom**_.
-![](./Install-Jeedom-23-e1486749982110.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-de-jeedom-netinstall-sur-raspberry-3/install-jeedom-23-e1486749982110)
 Il faut maintenant supprimer le message sur le dashboard de Jeedom car meme si vous l’avez supprimé plus tôt il a du réapparaître. Cliquez sur « **Vider**« .
-![](./Install-Jeedom-21.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-de-jeedom-netinstall-sur-raspberry-3/install-jeedom-21)
 Redémarrer Jeedom depuis le bouton « **Redémarrer** » du dashboard et non en débranchant le Rpi électriquement car vous risquez de corrompre la carte SD.
-![](./Install-Jeedom-22.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-de-jeedom-netinstall-sur-raspberry-3/install-jeedom-22)
 
 ## Conclusion.
 

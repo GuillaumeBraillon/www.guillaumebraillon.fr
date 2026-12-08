@@ -16,7 +16,7 @@ thumbnail: Jeedom-Xiaomi.png
 Dans mon article [Test de Jeedom (l’installation)](/test-de-jeedom-linstallation) j’avais installé Jeedom sur un PC sous Linux Debian 8. Peu de temps après j’ai transformé ce PC en Synology grace à XPenology.
 J’ai donc installé Jeedom sur le Synology via Docker, ce qui m’a permis d’appréhender l’interface et le fonctionnement de Jeedom. Malheureusement, après une réinitialisation du Synology, je n’ai jamais pu ré-installer Jeedom… Déjà parce que je n’arrivais pas à télécharger l’image de Jeedom sous Docker, mais aussi, parce que j’avais des messages d’erreur, de redirection de port, entre autres.
 
-![](./Jeedom-Docker-Erreur.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-comparatif-sur-rpi-3-avec-xiaomi-zwave-ou-rf-433/jeedom-docker-erreur)
 
 J’ai donc lâché l’affaire quelques temps, mais c’était sans compter sur l’article vu sur le site de [domotiquetechnoseb27](https://domotiquetechnoseb27.com) intitulé « **Xiaomi Home sous Jeedom**« …
 
@@ -40,7 +40,7 @@ Je suis parti sur une installation de base avec, 3 [capteurs d’ouverture de po
 
 J’ai évidement supprimé du comparatif la Jeedom mini qui n’est plus produite et la Smart Jeedom qui ne joue pas dans la même catégorie de prix (235€).
 
-![](./Jeedom-Linux-Xiaomi-RF433-Zwave.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-comparatif-sur-rpi-3-avec-xiaomi-zwave-ou-rf-433/jeedom-linux-xiaomi-rf433-zwave)
 
 La difference entre la solution Linux et RPI se joue essentiellement sur le coût du materiel, car un vieux PC coûte 0€ et un RPI 71 €. Il faut cependant savoir qu’un PC consomme plus, prends plus de place et dans le cas ou vous l’utilisez pour autre chose, vous risquez de corrompre votre Jeedom. Cette solution était idéale pour tester, mais en production ça reste assez contraignant.
 
@@ -66,7 +66,7 @@ Il faut savoir que les composants Xiaomi sont difficiles à trouver en France po
 
 Vous pouvez même encore économiser plus en profitant des packs Xiaomi Smart Home 5 in 1 comprenant la passerelle, 1 détecteur de mouvement, 1 capteur de porte, une prise contrôlable et un interrupteur. [C’est le pack que je vous présente ici.](/articles/installation-et-configuration-de-la-gateway-xiaomi) 
 
-![](./IMG_20170125_163640.jpg)Box Xiaomi Home avec les capteurs supplémentaire.
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-comparatif-sur-rpi-3-avec-xiaomi-zwave-ou-rf-433/img_20170125_163640)Box Xiaomi Home avec les capteurs supplémentaire.
 
 #### Rf-433
 

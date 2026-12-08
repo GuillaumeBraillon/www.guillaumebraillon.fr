@@ -29,7 +29,7 @@ Pour les lampes n’ayant **pas de retour d’état**, comme la lampe de chevet,
 
 ## Le scénario pour le fondu de la luminosité (Cible)
 
-![Fondu paramétrable des ampoules Yeelight Jeedom](./Scenario-Fondu-2.png)
+![Fondu paramétrable des ampoules Yeelight Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenarios-fondu-parametrable-yeelight/scenario-fondu-2)
 
 Il faut faire **un scénario** pour le fondu de **0% à 100%** et **un** pour **100% à 0%**, on pourrait ajouter une option dans les paramètres mais je ne veux pas trop compliquer le scénario pour l’article, après, libre à vous d’ajouter ce que vous voulez.
 
@@ -89,7 +89,7 @@ C’est là qu’on utilise la durée du cycle reçue par le TAG **#DureeCycle#
 
 Depuis un scénario **source** il faut **lancer** le scénario **cible** que l’on vient de créer avec les **TAGs** pour que le fondu commence.
 
-![Fondu paramétrable des ampoules Yeelight Jeedom](./Scenario-Fondu-1-1.png)
+![Fondu paramétrable des ampoules Yeelight Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenarios-fondu-parametrable-yeelight/scenario-fondu-1-1)
 
 - Depuis un **autre Scénario**
 - Insérer une commande : **ACTION**
@@ -101,7 +101,7 @@ Depuis un scénario **source** il faut **lancer** le scénario **cible** que l�
   - **Avec un espace** entre les deux tags.
 - Cliquer sur **exécuter** et le fondu devrait commencer.
 
-- _Pensez à mettre les **Log du scénario** sur « **Temps réel** » pour faire vos tests, sinon vous devrez **attendre** la fin du fondu pour voir les logs._![Fondu paramétrable des ampoules Yeelight Jeedom](./Scenario-Fondu-2-1.png)
+- _Pensez à mettre les **Log du scénario** sur « **Temps réel** » pour faire vos tests, sinon vous devrez **attendre** la fin du fondu pour voir les logs._![Fondu paramétrable des ampoules Yeelight Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenarios-fondu-parametrable-yeelight/scenario-fondu-2-1)
 - _Commencez avec des fondus courts (1 minute et 10 secondes) par exemple : **DureeTotal=1 DureeCycle=10**_
 
 Exemple de log :

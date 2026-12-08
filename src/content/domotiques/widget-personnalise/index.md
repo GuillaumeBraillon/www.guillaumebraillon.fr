@@ -23,7 +23,7 @@ thumbnail: creation-widget-jeedom16.png
 >
 > _Ce tutoriel est basé sur le nouveau système de mise à jour des widgets et donc **compatible avec Jeedom 3.0 et +**._
 >
-> ![Lampe éteinte et lampe allumé.](./creation-widget-jeedom16.png)
+> ![Lampe éteinte et lampe allumé.](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/creation-widget-jeedom16)
 >
 > Lampe éteinte et lampe allumée.
 
@@ -46,7 +46,7 @@ _Pour simplifier le tutoriel, vous pouvez [télécharger les images](#modeles)�
 - Faire **clique droit** sur l’image puis **« Enregistrer l’image sous… »**.
 - **Saisir un nom**, exemple : **« Widget_Bedside_ON.jpg »**.
 - **Recommencer** l’opération pour une **seconde** image représentant la **lampe** **éteinte**.
-- **Saisir un nom**, exemple : **« Widget_Bedside_OFF.jpg »**.![Xiaomi Mijia Bedside Lamp WiFi - EU PLUG](./creation-widget-jeedom.png)
+- **Saisir un nom**, exemple : **« Widget_Bedside_OFF.jpg »**.![Xiaomi Mijia Bedside Lamp WiFi - EU PLUG](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/creation-widget-jeedom)
 
 ### Modifier l’image dans Photoshop
 
@@ -58,29 +58,29 @@ Afin d’avoir **2 images** parfaitement **superposables**, j’utilise des fonc
   - Puis dans **« Taille de l’image »**.
   - Saisir la **même taille** pour les 2 images.
 
-![Taille de l'image photoshop](./creation-widget-jeedom2.png)
+![Taille de l'image photoshop](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/creation-widget-jeedom2)
 
 - **Rendre les images transparentes** pour pouvoir les superposer.
-  - **Déverrouiller le calque** en cliquant sur le cadenas dans l’onglet **« Calques »**.![Déverrouiller le calque](./reation-widget-jeedom3.png)
-  - **Choisir « Produit »** dans la liste déroulante du mode de fusion.![Choisir "Produit"](./reation-widget-jeedom4.png)
+  - **Déverrouiller le calque** en cliquant sur le cadenas dans l’onglet **« Calques »**.![Déverrouiller le calque](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/reation-widget-jeedom3)
+  - **Choisir « Produit »** dans la liste déroulante du mode de fusion.![Choisir "Produit"](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/reation-widget-jeedom4)
   - **Choisir** l’outil **« Baguette magique »**.
   - **Sélectionner** le **fond blanc** autour de la lampe. Si besoin ajuster la **« Tolérance »** et utiliser l’outil **« Gomme »**.
   - **Supprimer la sélection** avec la touche **« Suppr »** ou **« Edition / Effacer »**.
-  - **Recommencez** l’opération pour **l’autre image**.![Baguette magique](./creation-widget-jeedom1.png)
+  - **Recommencez** l’opération pour **l’autre image**.![Baguette magique](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/creation-widget-jeedom1)
 
 - **Superposer les images**
   - **Sélectionner** une des images. **« CTRL+A »** ou **« Sélection / Tout sélectionner »**.
   - **Copier** l’image. **« CTRL + C »** ou **« Edition / Copier »**.
   - **Aller** sur l’autre image.
   - **Coller** l’image.  **« CTRL + V »** ou **« Edition / Coller »**.
-  - Un **second calque** est créé avec l’image collée.![second calque](./reation-widget-jeedom5.png)
+  - Un **second calque** est créé avec l’image collée.![second calque](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/reation-widget-jeedom5)
   - **Cliquer** sur un des calques.
   - Faire **« CTRL + T »** ou **« Edition / Transformation manuelle »**.
-  - **Ajuster l’image** pour que les bords se **superposent** parfaitement à celle en transparence .![Transformation manuelle](./reation-widget-jeedom7.png)
+  - **Ajuster l’image** pour que les bords se **superposent** parfaitement à celle en transparence .![Transformation manuelle](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/reation-widget-jeedom7)
   - **Enregistrer le fichier** au format PSD.
   - **Saisir un nom**, exemple : **« Widget_Bedside.psd »**.
 - **Enregistrer deux images distinctes,** une pour chaque état.
-  - **Cacher un des calques** avec l’icone **« Oeil »**.![Cacher un des calques](./reation-widget-jeedom6.png)
+  - **Cacher un des calques** avec l’icone **« Oeil »**.![Cacher un des calques](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/reation-widget-jeedom6)
   - Faire **« Enregistrer sous »** au format PNG.
   - **Saisir un nom**, exemple : **« Widget_Bedside_OFF.png »**.
   - **Afficher l’autre calque** en inversant les icônes **« Oeil »**.
@@ -128,19 +128,19 @@ _Si vous voulez utiliser la méthode officielle allez directement au paragraphe 
     - **Mot de passe** : Votre mot de passe SSH.
     - **Connexion** : Cliquez sur « **Connexion** ».
 
-![WinSCP ](./Install-Jeedom-18.png)
+![WinSCP ](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/install-jeedom-18)
 
 - - - **Aller** dans :
       -  **« /var/www/html/plugins/widget/core/ »**
     - **Faire** : clique droit **« Propriétés »**
-      - **Ajouter** les droits en **lecture écriture**.![](./creation-widget-jeedom20.png)
+      - **Ajouter** les droits en **lecture écriture**.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/creation-widget-jeedom20)
     - **Aller** dans :
       - **« /var/www/html/plugins/widget/core/images ».**
 
-![var/www/html/plugins/widget/core/images](./creation-widget-jeedom8.png)
+![var/www/html/plugins/widget/core/images](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/creation-widget-jeedom8)
 
 - - - **Copier les images** avec un simple glisser déposer.
-    - **Cliquer sur OK** pour valider.![Copier les images](./creation-widget-jeedom9.png)
+    - **Cliquer sur OK** pour valider.![Copier les images](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/creation-widget-jeedom9)
 
 ### Ajouter un Widget personnalisé à Jeedom
 
@@ -152,18 +152,18 @@ Il faut maintenant aller dans **Jeedom** et **ouvrir** le plugin **Widget** depu
       - **Version** : Dashboard
       - **Type** : Action
       - **Sous-type** : Défaut
-    - **Cliquer** sur **« Ajouter »**.![Ajouter un Widget personnalisé Jeedom](./creation-widget-jeedom10.png)
+    - **Cliquer** sur **« Ajouter »**.![Ajouter un Widget personnalisé Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/creation-widget-jeedom10)
 
 Votre **widget est créé**, mais il est **vierge.** Il va maintenant falloir lui **ajouter du code** pour qu’il fonctionne, c’est a dire, **afficher la bonne image** en fonction de l’état de la commande **« On/Off »**. Pour cela, on va **récupérer** un exemple de **code officiel** pour un widget destiné à la **gestion de la lumière** sur le Github de Jeedom.
 
 - - - **Aller** sur : [https://github.com/jeedom/core/tree/stable/core/template/dashboard](https://github.com/jeedom/core/tree/stable/core/template/dashboard).
     - **Chercher** et **cliquer** sur [cmd.action.other.light.html](https://github.com/jeedom/core/blob/stable/core/template/dashboard/cmd.action.other.light.html "cmd.action.other.light.html").
     - **Sélectionner** le code qui ce trouve dans la fenêtre. _(Les lignes avec des numéros)._
-    - Faire **« Clique droit »** et  **« Copier »**.![Copier](./creation-widget-jeedom11.png)
-    - **Retourner** dans Jeedom et **coller le code** dans la fenêtre noire. ![coller le code](./creation-widget-jeedom12.png)
+    - Faire **« Clique droit »** et  **« Copier »**.![Copier](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/creation-widget-jeedom11)
+    - **Retourner** dans Jeedom et **coller le code** dans la fenêtre noire. ![coller le code](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/creation-widget-jeedom12)
     - **Sauvegarder**.
 
-A ce stade vous avez créé **un widget identique au widget light par défaut**, vous pouvez voir le résultat dans l’aperçu en haut à droite. ![ l’aperçu en haut à droit.](./creation-widget-jeedom13.png)
+A ce stade vous avez créé **un widget identique au widget light par défaut**, vous pouvez voir le résultat dans l’aperçu en haut à droite. ![ l’aperçu en haut à droit.](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/creation-widget-jeedom13)
 
 Nous allons le **modifier** pour qu’il affiche les **images** que nous avons **copié** précédemment dans le **répertoire images de Jeedom**. Il suffit de donner le **chemin des images** pour l’état **« On »** et pour l’état **« Off »**.
 
@@ -179,7 +179,7 @@ Nous allons le **modifier** pour qu’il affiche les **images** que nous avons *
       - **`<i class="icon jeedom-lumiere-off"></i>`** 
       - par le **chemin** de l’image correspondant à l’état **« Off »**.
       - **`<img src="plugins/widget/core/images/Widget_Bedside_OFF.png">`**
-    - **Sauvegarder**.![<img src="plugins/widget/core/images/Widget_Bedside_OFF.png">](./creation-widget-jeedom14.png)
+    - **Sauvegarder**.![<img src="plugins/widget/core/images/Widget_Bedside_OFF.png">](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/creation-widget-jeedom14)
 
 ### Associer le Widget personnalisé à une commande Jeedom
 
@@ -189,13 +189,13 @@ Il ne reste plus qu’à **associer** le widget aux **commandes « On »** et
     - **Rechercher** les commandes à l’aide des filtres si besoin.
     - **Cocher** les cases à gauche des commandes **« On »** et **« Off »**.
     - **Valider**.
-    - **Sauvegarder**.![Associer le Widget personnalisé à une commande Jeedom](./creation-widget-jeedom15.png)
+    - **Sauvegarder**.![Associer le Widget personnalisé à une commande Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/creation-widget-jeedom15)
 
 ## Dupliquer un Widget personnalisé dans Jeedom
 
 Maintenant que vous avez créé votre premier **Widget personnalisé** pour Jeedom, vous pouvez le **dupliquer** pour créer **facilement** d’autres widgets.
 
-![Exemple pour la lampe de bureau](./creation-widget-jeedom19.png)
+![Exemple pour la lampe de bureau](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/creation-widget-jeedom19)
 
 Exemple pour la lampe de bureau Xiaomi Mijia Desk Lamp.
 
@@ -210,13 +210,13 @@ Exemple pour la lampe de bureau Xiaomi Mijia Desk Lamp.
         - **Version** : Dashboard
         - **Type** : Action
         - **Sous-type** : Défaut
-      - **Cliquer** sur **« Ajouter »**.![Dupliquer](./creation-widget-jeedom17.png)
+      - **Cliquer** sur **« Ajouter »**.![Dupliquer](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/creation-widget-jeedom17)
     - **Modifier** le nom des fichiers **« On »** et **« Off »**.
       - **Chercher** la ligne :
         - `` `$('.cmd[data-cmd_id=#id#] .iconCmd').empty().append(` ``**‘<img src= »plugins/widget/core/images/Widget\_Bedside\_ON.png »>’**`);`
       - **Remplacer** simplement **« Bedside »** par **« MiDesk »**.
       - **Modifier** aussi le **chemin** pour l’image de l’état **« Off »**.
-    - **Sauvegarder**.![Modifier le nom des fichiers ](./creation-widget-jeedom18.png)
+    - **Sauvegarder**.![Modifier le nom des fichiers ](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/creation-widget-jeedom18)
 
 ## Conclusion
 
@@ -226,12 +226,12 @@ Cet **article** n’est pas très **long** à lire, \[rt_reading_time\] min
 
 J’utilise cette technique depuis le passage de **Jeedom en version 3.2**, car les **anciens widgets** ne fonctionnent plus, ils se **dédoublent** à chaque action.
 
-N’hésitez pas à **chercher** des [**sources d’images**](/articles/banque-dimages-widgets-et-designs) sur les **sites des constructeurs**, par exemple les notices **Ikea** sont très **pratiques** pour **créer des images** comme la lampe [BAROMETER](https://www.ikea.com/fr/fr/assembly_instructions/barometer-lampadaire-liseuse__AA-233210-6_pub.pdf).[![BAROMETER off](./LampOff.png)](/articles/banque-dimages-widgets-et-designs)
+N’hésitez pas à **chercher** des [**sources d’images**](/articles/banque-dimages-widgets-et-designs) sur les **sites des constructeurs**, par exemple les notices **Ikea** sont très **pratiques** pour **créer des images** comme la lampe [BAROMETER](https://www.ikea.com/fr/fr/assembly_instructions/barometer-lampadaire-liseuse__AA-233210-6_pub.pdf).[![BAROMETER off](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/lampoff)](/articles/banque-dimages-widgets-et-designs)
 
-Un petit coup de **pinceau** et votre image **s’allume.** 😉[![BAROMETER on](./LampOn.png)](/articles/banque-dimages-widgets-et-designs)
+Un petit coup de **pinceau** et votre image **s’allume.** 😉[![BAROMETER on](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/lampon)](/articles/banque-dimages-widgets-et-designs)
 
-[![ Prise allumé, prise éteinte.](./41YpCFJQkSL.jpg)](https://amzn.to/2r4Aa1w)
+[![ Prise allumé, prise éteinte.](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/41ypcfjqksl)](https://amzn.to/2r4Aa1w)
 
-![](./fibaro-prise-off.jpg) Prise allumée, prise éteinte.
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/fibaro-prise-off) Prise allumée, prise éteinte.
 
 Sinon en prenant une **image couleur** et en la **transformant** en **noir et blanc**, vous pouvez facilement avoir une image **superposable** avec les **2 états**.

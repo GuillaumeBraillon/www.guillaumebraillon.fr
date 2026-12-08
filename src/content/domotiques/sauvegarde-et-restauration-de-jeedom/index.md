@@ -20,7 +20,7 @@ thumbnail: Backup-Jeedom-floppy-disk.png
 > Mais je n’ai pas tout perdu, car j’avais heureusement **déporté** par précaution, la copie des **sauvegardes** sur un **autre** **support** de stockage.
 > Voilà donc quelques **conseils** pour **configurer** et **restaurer** une **sauvegarde,** de manière sûre. A la fin de l’article, je vous propose pour information, un retour d’expérience sur des **problèmes** rencontrés lors de mes **restaurations**.
 
-![](./Backup-Jeedom-floppy-disk.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/sauvegarde-et-restauration-de-jeedom/backup-jeedom-floppy-disk)
 
 ## Enregistrer automatiquement les sauvegardes sur un NAS Synology.
 
@@ -41,7 +41,7 @@ Dans le cas ou vous n’avez **pas** de **solution** matériel pour déporter le
   - Attention il n’y a **pas** **de « / »** au debut et à la fin du chemin.
 - **Sauvegarder** en bas à gauche.
 
-![](./install-Raspbian-Jeedom-6.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/sauvegarde-et-restauration-de-jeedom/install-raspbian-jeedom-6)
 
 ### Activer l’envoi des sauvegardes
 
@@ -50,7 +50,7 @@ Dans le cas ou vous n’avez **pas** de **solution** matériel pour déporter le
 - **Cocher la case** « Envoi des sauvegardes ».
 - **Cliquer** sur : Sauvegarder. (Et pas sur Restaurer :))
 
-![](./install-Raspbian-Jeedom-9.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/sauvegarde-et-restauration-de-jeedom/install-raspbian-jeedom-9)
 C’est ici également que vous pourrez **lancer** la **restauration** d’une sauvegarde stockée sur votre NAS, en **cliquant** sur **Restaurer** (cette fois ci).
 
 ## Faire une sauvegarde manuellement
@@ -64,7 +64,7 @@ Si vous avez **activé** le stockage déporté des **sauvegardes,** Jeedom se c
 - **Attendre**…
 - **C’est Prêt !**
 
-![](./install-Raspbian-Jeedom-7.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/sauvegarde-et-restauration-de-jeedom/install-raspbian-jeedom-7)
 Dans la **fenêtre** de **droite,** vous allez voir **l’avancement** de la sauvegarde.
 Vous n’êtes **pas** obligés de **rester** sur cette **fenêtre.** La sauvegarde se fait en **arrière plan.** Mais évitez cependant de trop solliciter Jeedom à ce moment la.
 `[START BACKUP]   ***************Start of Jeedom backup at 2017-09-01 23:09:38***************   Send begin backup event...OK   Check database...   OK   Backup database...   OK   Persist cache :   OK   Create archive...   OK   Clean old backup...OK   Limit the total size of backups to 500 Mo...   Remove : /var/www/html/core/php/../../backup/backup-Jeedom_Lyon-3.0.11-2017-08-25-05h33.tar.gz   OK   Send backup Samba...   Domain=[WORKGROUP] OS=[Unix] Server=[Samba 4.1.18]   putting file backup-Jeedom_Lyon-3.0.11-2017-09-01-23h09.tar.gz as \Logiciels\Jeedom\Backupackup-Jeedom_Lyon-3.0.11-2017-09-01-23h09.tar.gz (7018.2 kb/s) (average 7018.2 kb/s)   Domain=[WORKGROUP] OS=[Unix] Server=[Samba 4.1.18]   Domain=[WORKGROUP] OS=[Unix] Server=[Samba 4.1.18]   OK   Name of backup : /var/www/html/core/php/../../backup/backup-Jeedom_Lyon-3.0.11-2017-09-01-23h09.tar.gz   Send end backup event...OK   Backup duration : 129s   ***************Fin de la sauvegarde de Jeedom***************   [END BACKUP SUCCESS]`
@@ -80,7 +80,7 @@ La **restauration** est possible depuis une **sauvegarde** présente en **local*
 - **Sélectionner** une sauvegarde dans la liste « Sauvegardes disponibles ».
 - **Cliquer** sur « Restaurer ».
 
-![](./install-Raspbian-Jeedom-8.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/sauvegarde-et-restauration-de-jeedom/install-raspbian-jeedom-8)
 C’est ici que vous pourrez **envoyer**, **supprimer** ou **télécharger** des **sauvegardes** locales.
 
 ### Sauvegardes sur NAS
@@ -90,7 +90,7 @@ C’est ici que vous pourrez **envoyer**, **supprimer** ou **télécharger** des
 - **Sélectionner** une sauvegarde dans la liste « Sauvegardes disponibles ».
 - **Cliquer sur** « Restaurer ».
 
-![](./install-Raspbian-Jeedom-9.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/sauvegarde-et-restauration-de-jeedom/install-raspbian-jeedom-9)
 C’est le **même principe** dans le cas ou vous stockez vos **sauvegarde** sur le Jeedom **Market**, il faut juste aller dans l’onglet : « Sauvegardes Market »
 
 ## Problèmes suite à une restauration de Jeedom
@@ -128,7 +128,7 @@ L’intitulé du **message** n’est pas très juste, car les **plugins** sont b
 
 - La solution :
   - **Aller dans** : Roue crantée / Centre de mise à jour.
-  - **Cliquer** sur « Réinstaller » en face des plugins ayant le problème, afin de forcer la réinstallation.![](./install-Raspbian-Jeedom-10.png)
+  - **Cliquer** sur « Réinstaller » en face des plugins ayant le problème, afin de forcer la réinstallation.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/sauvegarde-et-restauration-de-jeedom/install-raspbian-jeedom-10)
 
 ### Message d’erreur lors de la connexion
 

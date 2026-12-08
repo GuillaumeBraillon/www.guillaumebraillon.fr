@@ -33,7 +33,7 @@ Pour disposer de plus de fonctions, il faut installer les applications Yeelight
 
 Pour pousser la « connectivité » encore plus loin, associez un bracelet connecté Mi-band et la lampe s’éteindra lorsque vous serez endormi. 🙂
 
-![](./Yeelight-Bedside.jpg)_**Quelques informations technique pour les puristes :**_
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-chevet-xiaomi-yeelight/yeelight-bedside)_**Quelques informations technique pour les puristes :**_
 
 - **Température de couleur de 1700K à 6500K.**
 - **Puissance: 10W.**
@@ -57,7 +57,7 @@ La lampe est dans une boite en carton épais, avec, en petite impression le logo
 
 La surface tactile, sur la partie supérieure de la lampe, est protégé par une pastille autocollante avec quelques indication en chinois. Une fois retirée, on se rend compte de la qualité de finition de cette lampe, aussi bien au niveau du socle en alu brossé que du plexiglas qui enveloppe cette lampe, très beau design.
 
-![](./IMG_20170510_181005-1024x768.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-chevet-xiaomi-yeelight/img_20170510_181005-1024x768)
 
 Comme toujours, le mode d’emploi est en chinois, donc inutile. En même temps, personne (ou presque) ne lit les modes d’emplois et mon site est fait pour ça.
 Pour les fans de mode d’emploi, j’ai fait la traduction avec google translate mais je n’ai rien trouvé de bien intéressant.
@@ -99,25 +99,25 @@ Comme je vous le disais précédemment, cette lampe se connecte en bluetooth. Il
 - Si ce n’est pas déjà le cas, vous devez **activer le wifi sur le smartphone**, puis cliquer sur « **Scan »**.
 - Votre lampe devrait être reconnue très rapidement.
 
-L’installation se fait extrêmement rapidement. Installez le plugin et/ou les mises à jour si besoin.![](./Screenshot_20170510-181437.png)
+L’installation se fait extrêmement rapidement. Installez le plugin et/ou les mises à jour si besoin.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-chevet-xiaomi-yeelight/screenshot_20170510-181437)
 
 Dans Mi-Home, on retrouve la lampe sur la première page, dans la partie « **Bluetooth device**« . Il suffit de cliquer dessus pour se connecter.
 
-![](./Screenshot_20170511-012128-576x1024.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-chevet-xiaomi-yeelight/screenshot_20170511-012128-576x1024)
 
 Un check se lance au démarrage. Ma lampe étant dans la chambre, lorsque je veux me connecter depuis le bureau qui est un peu loin, il m’est arrivé de devoir faire « **Retry** » pour que la connexion se fasse. Néanmoins, j’ai toujours pu me connecter.
 
-![](./Screenshot_20170511-012139-576x1024.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-chevet-xiaomi-yeelight/screenshot_20170511-012139-576x1024)
 
 Une fois démarré, on se retrouve sur un écran animé qui représente un ciel de nuit avec des étoiles filantes. On dispose d’un bouton pour entrer dans le **menu de configuration,** représenté par les **3 petits points dans un cercle** en haut à droite et d’un bouton **Power** en bas.
 
-![](./Screenshot_20170514-023307-576x1024.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-chevet-xiaomi-yeelight/screenshot_20170514-023307-576x1024)
 
 #### Le menu de configuration
 
 C’est très intuitif et simple à utiliser :
 
-![](./Screenshot_20170514-023314-576x1024.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-chevet-xiaomi-yeelight/screenshot_20170514-023314-576x1024)
 
 - **Nom** (Name) : Nom de votre lampe.
 - **Planning** (Schedules) : Programmer l’allumage et l’extinction à heures fixe et répétitivement (une fois, tous les jours, les jours de la semaine ou libre).
@@ -134,7 +134,7 @@ Par contre, je trouve que la gestion des blancs est un vrai plus. La nuit, on pe
 
 Là encore, l’application est simple à utiliser et très intuitive.
 
-L’écran se divise en 2 parties :![](./Screenshot_20170514-031310-576x1024.png)
+L’écran se divise en 2 parties :![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-chevet-xiaomi-yeelight/screenshot_20170514-031310-576x1024)
 
 1.  La partie inférieure permet de choisir les différents modes, l’équivalent du petit bouton sur le dessus de la lampe.
     - **Hue** (Teinte) : Gestion des couleurs.
@@ -151,7 +151,7 @@ L’écran se divise en 2 parties :![](./Screenshot_20170514-031310-576x1024.png
       - **Colors** : Permet de choisir les 4 couleurs à alterner.
       - **Color Picker** : Permet de sélectionner les couleurs à alterner depuis une image.
 
-![](./Screenshot_20170514-045535.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-chevet-xiaomi-yeelight/screenshot_20170514-045535)
 
 ### Jeedom.
 
@@ -159,17 +159,17 @@ Pour utiliser la lampe de chevet Xiaomi Yeelight dans Jeedom, il faut installer 
 
 **_Edit : La nouvelle lampe Xiaomi Mijia Bedside Lamp WiFi remplace le modèle bluetooth. Elle est 100% compatible Jeedom, grâce au plugin Xiaomi home._**
 
-![](./Blea-scan-1024x514.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-chevet-xiaomi-yeelight/blea-scan-1024x514)
 
 Une fois la lampe trouvée par Jeedom, il est possible de la configurer suivant vos besoins. Vous pouvez cocher « Garder la connexion », car la lampe étant sur secteur, elle ne devrait normalement pas sortir de votre logement.
 
 **Attention ! à ce stade, votre lampe est reconnue par Jeedom, mais pas encore appairée.** C’est comme sur un smartphone lorsque l’appareil est visible, il faut encore l’appairer pour pouvoir l’utiliser.
 
-![](./Blea-bedside-1024x475.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-chevet-xiaomi-yeelight/blea-bedside-1024x475)
 
 Pour appairer la lampe, il faut cliquer sur le bouton « Test » de la commande « Pair »et appuyer sur le petit bouton du dessus de la lampe, elle doit alors se mettre à clignoter.
 
-![](./Blea-appairage-1024x602.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-chevet-xiaomi-yeelight/blea-appairage-1024x602)
 
 #### Contrôle de la lampe
 
@@ -179,7 +179,7 @@ Contrairement au Gateway, il n’est pas possible d’éteindre la lumière en m
 
 Une dernière chose à savoir, sur le contrôle via Jeedom, la lampe **doit** être allumée pour que les réglages soient pris en compte. Si, lorsque j’ai éteint la lumière, elle était verte et que je veux l’allumer en bleu, je dois l’allumer, elle sera verte, puis la je peu la passer au bleu. Cela veut dire que les changements sont visibles.
 
-![](./bedside-widget.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-chevet-xiaomi-yeelight/bedside-widget)
 
 #### Retour d’état
 

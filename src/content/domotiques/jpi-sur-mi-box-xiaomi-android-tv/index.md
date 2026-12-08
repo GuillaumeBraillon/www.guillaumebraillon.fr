@@ -27,74 +27,74 @@ thumbnail: IMG_20170923_164122.jpg
 >
 > **_Attention ! il existe plusieurs modèles sous le nom de Mi-Box, je vous suggère fortement de passer par les liens de l’article pour ne pas avoir de mauvaises surprises._**
 
-![](./IMG_20170923_164122-1024x768.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/img_20170923_164122-1024x768)
 
 ## Déballage
 
 Xiaomi nous a habitué à des emballages **plus classe** et très **plus sobre**. Là, on est plus sur une boite que l’on pourrait trouver sur des marques **entrée de gamme**, mais bon, ce n’est pas le plus important.
 
-![](./IMG_20170923_164019-768x1024.jpg) ![](./IMG_20170923_164122-1024x768.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/img_20170923_164019-768x1024) ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/img_20170923_164122-1024x768)
 
 La version testée est livrée avec une **prise Europe**, donc, pas besoin d’adaptateur secteur.
 
-Pensez bien à passer par les **liens de l’article** pour commander la **version** Xiaomi Mi TV Box – Version International Officiel – Prise EU, car il y a **plusieurs modèles,** dont certains ne sont destinés qu’à la **chine**.  ![](./IMG_20170923_164230-1024x768.jpg)
+Pensez bien à passer par les **liens de l’article** pour commander la **version** Xiaomi Mi TV Box – Version International Officiel – Prise EU, car il y a **plusieurs modèles,** dont certains ne sont destinés qu’à la **chine**.  ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/img_20170923_164230-1024x768)
 
-Un câble HDMI est **fourni.** Il ne fait qu’**un mètre** de long, ce qui pourrait être court pour certaines installations.![](./IMG_20170923_164313-1024x768.jpg)
+Un câble HDMI est **fourni.** Il ne fait qu’**un mètre** de long, ce qui pourrait être court pour certaines installations.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/img_20170923_164313-1024x768)
 
-Les **piles** ne sont **pas fournies** il faudra donc penser à commander des [LR03-AAA](http://amzn.to/2glcvFb).![](./IMG_20170923_164406-768x1024.jpg)
+Les **piles** ne sont **pas fournies** il faudra donc penser à commander des [LR03-AAA](http://amzn.to/2glcvFb).![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/img_20170923_164406-768x1024)
 
 Niveau connexion, rien de bien compliqué, on retrouve :
 
 1.  La **prise secteur** pour brancher l’alimentation fournie.
 2.  Le **port USB** que l’on n’utilisera pas pour le moment, mais qui permet de brancher une clé USB, ou un clavier et une souris.
 3.  Le **port HDMI** pour le relier à votre TV, ou un ampli Home Cinéma.
-4.  Une sortie audio **Jack 3,5**. ![](./IMG_20170923_164604-1024x768.jpg)
+4.  Une sortie audio **Jack 3,5**. ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/img_20170923_164604-1024x768)
 
 ## Installation
 
 Une fois branchée, vous allez être guidé **pas à pas** par l’interface d’installation, en **Français,** avec des dessins très simples à comprendre.
 
-![](./IMG_20170923_164947-1024x639.jpg) ![](./IMG_20170923_165005-1024x574.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/img_20170923_164947-1024x639) ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/img_20170923_165005-1024x574)
 
 Une fois la télécommande associée, vous devez **choisir** la **langue** de l’interface.
-![](./IMG_20170923_165215-1024x379.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/img_20170923_165215-1024x379)
 
 Si vous avez un téléphone Android, **l’installation** sera grandement **facilitée.** Sinon, il faudra faire des réglages et saisir vos identifiants **manuellement**.
 
-Voila les différentes étapes de configuration : ![](./IMG_20170923_165224-1024x530.jpg)
+Voila les différentes étapes de configuration : ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/img_20170923_165224-1024x530)
 
-![](./IMG_20170923_165238-1024x731.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/img_20170923_165238-1024x731)
 
-![](./IMG_20170923_165322-1024x720.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/img_20170923_165322-1024x720)
 
-Là, on passe sur le **smartphone Android**.![](./Screenshot_20170923-165511-576x1024.png)
+Là, on passe sur le **smartphone Android**.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/screenshot_20170923-165511-576x1024)
 
 Sur l’écran de la **TV,** les étapes avancent en même temps.
-![](./IMG_20170923_165751-1024x776.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/img_20170923_165751-1024x776)
 
-![](./Screenshot_20170923-165404-576x1024.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/screenshot_20170923-165404-576x1024)
 
-![](./Screenshot_20170923-165355-576x1024.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/screenshot_20170923-165355-576x1024)
 
-![](./Screenshot_20170923-165506-576x1024.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/screenshot_20170923-165506-576x1024)
 
-![](./Screenshot_20170923-165613-576x1024.png) Configurez le **wifi** depuis votre smartphone, pour que la box se connecte au wifi.![](./Screenshot_20170923-165606.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/screenshot_20170923-165613-576x1024) Configurez le **wifi** depuis votre smartphone, pour que la box se connecte au wifi.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/screenshot_20170923-165606)
 
-![](./Screenshot_20170923-165554.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/screenshot_20170923-165554)
 
-![](./Screenshot_20170923-165621-576x1024.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/screenshot_20170923-165621-576x1024)
 
 La configuration est **terminée**.
 
-Dans la foulée, vous pouvez installer l’[application télécommande Android](https://play.google.com/store/apps/details?id=com.google.android.tv.remote&hl=fr) sur votre smartphone, pour contrôler la box. (facultatif)![](./Screenshot_20170923-165653-576x1024.png)
+Dans la foulée, vous pouvez installer l’[application télécommande Android](https://play.google.com/store/apps/details?id=com.google.android.tv.remote&hl=fr) sur votre smartphone, pour contrôler la box. (facultatif)![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/screenshot_20170923-165653-576x1024)
 
-![](./Screenshot_20170923-165743-576x1024.png) Une fois l’installation terminée, il faut évidement **accepter les conditions d’utilisation Google,** en cliquant sur « ACCEPTER » avec la télécommande.![](./IMG_20170923_165911-1024x455.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/screenshot_20170923-165743-576x1024) Une fois l’installation terminée, il faut évidement **accepter les conditions d’utilisation Google,** en cliquant sur « ACCEPTER » avec la télécommande.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/img_20170923_165911-1024x455)
 
 Comme toujours, je vous conseille fortement de faire une **mise à jour de la box TV,** pour être certains d’avoir un fonctionnement optimum.
 
 - Paramètres > A propos > Mise à niveau du système.
 
-![](./IMG_20170923_170257-1024x436.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/img_20170923_170257-1024x436)
 
 ## Accéder au disque dur de la Mi-Box TV Xiaomi depuis un ordinateur
 
@@ -113,18 +113,18 @@ Vous pouvez aussi installer l’application sur votre Mi-Box TV, en passant par 
 - Choisir « **Xiaomi MIBOX3 No carrier** » dans le liste.
 - Cliquer sur « **Installer**« .
 
-![](./JPI-MiBox.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/jpi-mibox)
 
 - Quelques instant plus tard, l’application est **disponible sur votre Mi-Box TV**.
 
-![](./MiBox-1.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/mibox-1)
 
 - Ouvrir l’application.
-- Aller sur « **Affichage sur le PC**« .![](./MiBox-2.png)
-- Cliquer sur « **Démarrer**« .![](./MiBox-3.png)
+- Aller sur « **Affichage sur le PC**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/mibox-2)
+- Cliquer sur « **Démarrer**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/mibox-3)
 - Votre Mi-Box TV est désormais un serveur FTP. Il ne vous reste plus qu’à vous connecter **depuis** votre **PC,** avec **l’adresse** et le **port** affichés à l’écran.
-- Attention le port FTP n’est pas « **21** » mais « **3721**« .![](./MiBox-4.png)
-- Vous pouvez utiliser n’importe quel logiciel FTP, comme **FileZila,** ou le logiciel **WinSCP** que nous avons déjà utilisé pour accéder au [Raspberry PI.](/articles/installation-de-jeedom-netinstall-sur-raspberry-3#Connexion_en_SSH_sous_Jeedom)  Pas besoin de **nom d’utilisateur** ni de **mot de passe**.![](./MiBox-5.png)
+- Attention le port FTP n’est pas « **21** » mais « **3721**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/mibox-4)
+- Vous pouvez utiliser n’importe quel logiciel FTP, comme **FileZila,** ou le logiciel **WinSCP** que nous avons déjà utilisé pour accéder au [Raspberry PI.](/articles/installation-de-jeedom-netinstall-sur-raspberry-3#Connexion_en_SSH_sous_Jeedom)  Pas besoin de **nom d’utilisateur** ni de **mot de passe**.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/mibox-5)
 
 **Es Explorer** permet aussi d’accéder au **disque dur** de votre **PC** **depuis** la **Mi-Box TV,** mais il est beaucoup plus simple de faire l’inverse.
 
@@ -150,20 +150,20 @@ JPI va nous permettre d’ajouter plusieurs fonctions liées à Jeedom, comme p
 ### Depuis votre PC
 
 - **Télécharger** l’APK disponible sur le site de dJuL : [http://rulistaff.free.fr/JPI/getJPI/](http://rulistaff.free.fr/JPI/getJPI/)
-- **Copier** le fichier sur la Mi-Box, via **WinSCP,** dans le répertoire Download, par exemple.![](./MiBox-6.png)
+- **Copier** le fichier sur la Mi-Box, via **WinSCP,** dans le répertoire Download, par exemple.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/mibox-6)
 
 ### Depuis la Mi Box TV
 
 - **Ouvrir** ES Explorer.
-- Chercher « **Téléchargement** » dans la partie de gauche et cliquer sur « **fr.djul.JPI…apk** » dans la partie de droite.![](./MiBox-7.png)
-- Cliquer sur « **Installer** » sur les 2 prochaines fenêtres.![](./MiBox-8.png)![](./MiBox-9.png)
-- A la fin de l’installation, cliquer sur « **Ouvrir**« .![](./MiBox-10.png)
-- L’installation de **PAW Server** vous sera demandée, cliquer sur OK.![](./MiBox-11.png)
-- Vous allez être redirigé vers le Google Store et cliquer sur « **Installer**« .![](./MiBox-12.png)
+- Chercher « **Téléchargement** » dans la partie de gauche et cliquer sur « **fr.djul.JPI…apk** » dans la partie de droite.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/mibox-7)
+- Cliquer sur « **Installer** » sur les 2 prochaines fenêtres.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/mibox-8)![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/mibox-9)
+- A la fin de l’installation, cliquer sur « **Ouvrir**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/mibox-10)
+- L’installation de **PAW Server** vous sera demandée, cliquer sur OK.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/mibox-11)
+- Vous allez être redirigé vers le Google Store et cliquer sur « **Installer**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/mibox-12)
 - Si vous ne pouvez pas installer PAW il faudra le télécharger depuis votre ordinateur : [paw-server-for-android](https://apkpure.com/fr/paw-server-for-android/de.fun2code.android.pawserver)
 - Une fois PAW Server installé, il faut **relancer JPI.** Comme ce n’est pas une application officielle de Google, il n’est pas présent dans les applications de la page principale. Il faut donc aller dans :
-  - Paramètres > Applications > JPI > Ouvrir.![](./MiBox-13.png)
-- Il y a plusieurs autorisations à accepter, en cliquant sur « **Autoriser**« , pour pouvoir utiliser JPI.![](./MiBox-14.png)
+  - Paramètres > Applications > JPI > Ouvrir.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/mibox-13)
+- Il y a plusieurs autorisations à accepter, en cliquant sur « **Autoriser**« , pour pouvoir utiliser JPI.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/mibox-14)
 - Il faut ensuite **valider** les différents messages qui s’affichent à l’écran, mise à jour, lancement de Paw, etc…
 
 Pour la **configuration,** je vous renvoie vers **l’article** [Jeedom Paw Interface (JPI) APK et Plugin](/articles/jeedom-jeedom-paw-interface-jpi-apk-et-plugin), car à partir de maintenant, vous pouvez utiliser JPI comme sur un smartphone sans carte SIM, donc plutôt comme une tablette.
@@ -182,7 +182,7 @@ Le plus sympa c’est d’activer la **reconnaissance vocale avancée,** car il 
   - **Vous** : Allume la lumière du salon.
   - _**MiBox**_ : La lumière du salon est allumée.
 
-![](./mibox-JPI.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/mibox-jpi)
 
 Le problème, c’est que cette option n’est **pas compatible avec la commande vocale Google** et donc, lorsque vous allez cliquer sur le micro de la télécommande, vous ne pourrez plus faire de recherche vocale.
 
@@ -201,7 +201,7 @@ Pour utiliser la commande vocale sans les problèmes vu précédemment, il est p
 
 Depuis le plugin JPI, il y a une commande appelée « **Reconnaissance Vocale** » qui déclenche le processus comme le ferait un mot clé, par exemple « Jarvis ».
 
-![](./JPI-Plugin-4.png)Vous pouvez l’essayer en cliquant sur le bouton « **Tester**« . La Mi-Box devrait vous demander : « **Que puis-je faire pour vous ?**« .
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/jpi-plugin-4)Vous pouvez l’essayer en cliquant sur le bouton « **Tester**« . La Mi-Box devrait vous demander : « **Que puis-je faire pour vous ?**« .
 
 C’est vrai que c’est moins sympa que la détection automatique, mais c’est une alternative au problème de télécommande.
 
@@ -243,7 +243,7 @@ Pour démarrer KODI sur la Mi-Box TV, on va utiliser la commande « **LaunchApp
 - Dans « **packageName »** choisir « **Kodi**« .
 - **Sauvegarder**.
 
-![](./JPI-Plugin-5.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/jpi-plugin-5)
 
 **2) Plugin Script :**
 

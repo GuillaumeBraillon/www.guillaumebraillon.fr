@@ -23,7 +23,7 @@ thumbnail: primevideo1.png
 >
 > Je vais vous présenter le service [**Primevideo**](https://www.primevideo.com/?tag=guilbraimespa-21) et tenter de vous convaincre de **devenir membre d’[Amazon Premium](https://www.amazon.fr/essayerpremium?tag=guilbraimespa-21).**
 
-[![Primevideo le Streaming Gratuit d'Amazon Premium](./primevideo1.png)](https://www.primevideo.com/?tag=guilbraimespa-21)
+[![Primevideo le Streaming Gratuit d'Amazon Premium](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/primevideo-com-le-streaming-gratuit-damazon-premium/primevideo1)](https://www.primevideo.com/?tag=guilbraimespa-21)
 
 ## Amazon Prime Vidéo, qu’est-ce que c’est ?
 
@@ -37,7 +37,7 @@ Si vous voulez avoir accès à toutes les **séries phares,** ou aux **derniers 
 
 Comme les autres, [**Primevideo**](https://www.primevideo.com/?tag=guilbraimespa-21) propose des **séries originales**, donc produites par « **Amazon Studios** » et disponibles uniquement sur leur propre plateforme. Je ne vais pas vous faire un **comparatif** des disponibilités sur les différents **catalogues** de **Streaming,** mais si vous voulez savoir sur quel catalogue regarder un film ou une série, il y a le site **[www.justwatch.com](https://www.justwatch.com/fr)** qui vous donnera toutes les informations que vous souhaitez.
 
-[![](./primevideo3.png)](https://www.primevideo.com/?tag=guilbraimespa-21)
+[![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/primevideo-com-le-streaming-gratuit-damazon-premium/primevideo3)](https://www.primevideo.com/?tag=guilbraimespa-21)
 
 Mais soyons lucides, le service [**Primevideo**](https://www.primevideo.com/?tag=guilbraimespa-21) est jeune et il n’y a pas encore beaucoup de **super productions** récentes. Laissons lui le temps de **faire sa place**.
 
@@ -47,7 +47,7 @@ Par contre, je regarde beaucoup de **films** et j’aime bien pouvoir en regarde
 
 Il ne faut **pas** non plus s’attendre à avoir les **derniers films** du box office et bon nombre de vos films fétiches ne seront **pas disponibles,** mais ça permet tout de même d’avoir un petit catalogue sympa de **films sous la main**.
 
-[![Primevideo le Streaming Gratuit d'Amazon Premium](./primevideo2.png)](https://www.primevideo.com/?tag=guilbraimespa-21)
+[![Primevideo le Streaming Gratuit d'Amazon Premium](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/primevideo-com-le-streaming-gratuit-damazon-premium/primevideo2)](https://www.primevideo.com/?tag=guilbraimespa-21)
 
 ## Amazon PrimeVidéo combien ça coûte ?
 
@@ -72,6 +72,6 @@ Si avec tout ça vous n’arrivez toujours pas à vous décider, sachez que vous
 
 _**Info** : Pour ne profiter que de l’**offre gratuite,** il suffit de cliquer sur « **Fin adhésion** » avant les **30 jours**._
 
-![](./primevideo4.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/primevideo-com-le-streaming-gratuit-damazon-premium/primevideo4)
 
 [![](https://images-eu.ssl-images-amazon.com/images/G/08/associates/mariti/banner/VXD-257-House-728x90-FR.jpg)](https://www.amazon.fr/essayerpremium?tag=guilbraimespa-21)

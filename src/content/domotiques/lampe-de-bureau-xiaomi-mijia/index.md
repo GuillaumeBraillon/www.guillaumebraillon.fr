@@ -21,30 +21,30 @@ thumbnail: IMG_20171113_190523.jpg
 >
 > **A noter** : Elle doit être **connectée** au réseau **wifi** de votre logement pour **fonctionner,** par contre, elle n’a **pas** besoin de la **gateway** Xiaomi.
 
-![](./midesk.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-bureau-xiaomi-mijia/midesk)
 
 ## Présentation
 
-La lampe de bureau est très **fine** et de **bonne qualité**. Je trouve que le câble rouge qui relie les 2 parties de la lampe n’est **pas** des plus **élégant** et elle est plus **grande** que ce que je pensais.![](./IMG_20171019_201754-1024x576.jpg)
+La lampe de bureau est très **fine** et de **bonne qualité**. Je trouve que le câble rouge qui relie les 2 parties de la lampe n’est **pas** des plus **élégant** et elle est plus **grande** que ce que je pensais.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-bureau-xiaomi-mijia/img_20171019_201754-1024x576)
 
 La prise n’est pas au **format européen**. Il faudra donc un **adaptateur** secteur de ce type : [Adaptateurs secteur prise électrique US Chine vers Europe France](http://amzn.to/2zSAovY)
 
-[![](./IMG_20171019_201616-1024x576.jpg)![](./IMG_20171019_201631-1024x576.jpg)](http://amzn.to/2zSAovY)
+[![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-bureau-xiaomi-mijia/img_20171019_201616-1024x576)![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-bureau-xiaomi-mijia/img_20171019_201631-1024x576)](http://amzn.to/2zSAovY)
 
 Le bouton sur le **socle** est très pratique. Il permet **d’allumer** la lampe avec un clique, de **régler la luminosité** en tournant le bouton, de **régler la température des blancs** en appuyant et en tournant le bouton. Pour finir, le double clique sur le bouton, permet de **lancer une scène** qui aura été prédéfinie via l’application.
 
-![](./IMG_20171019_201644-1024x576.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-bureau-xiaomi-mijia/img_20171019_201644-1024x576)
 
 Dessins explicatif à retirer sur le socle.
 
-![](./IMG_20171019_201717-1024x576.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-bureau-xiaomi-mijia/img_20171019_201717-1024x576)
 
 **L’application** permet de **choisir** parmi des **scènes** pré-enregistrées :
 
-- **Mode Focus** : Il est possible de définir un « **temps de travail** » et une « **période de repos**« , la lampe clignotera au moment de se reposer afin d’améliorer l’efficacité du travail et de réduire la fatigue oculaire.![](./Screenshot_20171106-002919-576x1024.jpg)
+- **Mode Focus** : Il est possible de définir un « **temps de travail** » et une « **période de repos**« , la lampe clignotera au moment de se reposer afin d’améliorer l’efficacité du travail et de réduire la fatigue oculaire.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-bureau-xiaomi-mijia/screenshot_20171106-002919-576x1024)
 - **Mode lecture** : La lampe se règle sur une température de blanc plus neutre (4000K) et une luminosité à 100%, ce qui permet d’**améliorer l’attention des lecteurs**, ainsi que de prolonger le temps de lecture sans se fatiguer.
-- **Mode PC** : La lumière bleue des ordinateurs peut être dommageable pour les yeux. Avec une temperature à 2700K  la proportion de **lumière bleue** des écrans d’ordinateur est réduite.![](./Screenshot_20171106-003306-576x1024.jpg)
-- **Mode enfant** : Puisque les yeux des enfants ne se sont pas encore complètement développés, ils peuvent facilement être blessés. La lampe de bureau a passé la certification de sécurité biologique pour répondre aux dernières normes de sécurité, **protéger les enfants**.![](./Screenshot_20171106-003633-576x1024.jpg)
+- **Mode PC** : La lumière bleue des ordinateurs peut être dommageable pour les yeux. Avec une temperature à 2700K  la proportion de **lumière bleue** des écrans d’ordinateur est réduite.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-bureau-xiaomi-mijia/screenshot_20171106-003306-576x1024)
+- **Mode enfant** : Puisque les yeux des enfants ne se sont pas encore complètement développés, ils peuvent facilement être blessés. La lampe de bureau a passé la certification de sécurité biologique pour répondre aux dernières normes de sécurité, **protéger les enfants**.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-bureau-xiaomi-mijia/screenshot_20171106-003633-576x1024)
 
 _**Quelques informations techniques pour les puristes :**_
 
@@ -67,10 +67,10 @@ La lampe de bureau n’a **pas** besoin de la **Gateway** pour fonctionner, car
 Il faut, dans un premier temps, **activer** le **mode** **développeur** dans l’application **Yeelight.** Ce n’est **pas possible avec l’application Mi-Home**.
 
 - **Cliquer sur :** Flèche en bas à droite.
-- **Sélectionner** : « Contrôle sur réseau local » et activer l’option.![](./Screenshot_20171106-003614-576x1024.jpg)
+- **Sélectionner** : « Contrôle sur réseau local » et activer l’option.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-bureau-xiaomi-mijia/screenshot_20171106-003614-576x1024)
 - **Aller dans** : Plugin Xiaomi Home, cliquer sur « **Scan Yeelight**« .
 
-![](./yeelight.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-bureau-xiaomi-mijia/yeelight)
 
 - **Aller dans** : Mes Yeelight et votre ampoule devrait apparaître, cliquer dessus pour plus de réglages.
 
@@ -84,11 +84,11 @@ Il est possible de **contrôler** les ampoules via les **dashboard** et via les 
 
 Les commandes sur le **dashboard** sont **paramétrables** via l’onglet **commande** de l’ampoule. Il y a **2 boutons ON et OFF**, puis un **curseur** pour la **température** des **blancs** (2700 à 6500) et de **luminosité** (0 à 100).
 
-![](./lampe-bureau-1-1.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-bureau-xiaomi-mijia/lampe-bureau-1-1)
 
 _Personnellement, je règle la **luminosité** minimum **à 1** pour ne **pas** que l’ampoule **s’éteigne** complètement lorsqu’elle est au **minimum**._
 
-![](./yeelight-2.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-bureau-xiaomi-mijia/yeelight-2)
 
 Il n’est pas **possible** **d’allumer** la **lumière** en changeant la **luminosité,** mais par contre, le changement de la **température** des blancs allume bien la lampe.
 
@@ -108,7 +108,7 @@ Pour le **virtuel** rien de bien sorcier, il suffit de faire un **bouton On / Of
 
 Au niveau des **valeurs** de la **luminosité**, je mets un **minimum** de **« 1 »** pour ne **pas** pouvoir **éteindre** l’ampoule complètement via la commande Luminosité.
 
-![](./lampe-bureau-2.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-bureau-xiaomi-mijia/lampe-bureau-2)
 
 #### Widget
 
@@ -116,7 +116,7 @@ Pour le **widget**, je crée un **widget On /Off** avec les images suivantes.
 
 Et pour le même prix, je vous **partage** le fichier **PSD** pour **Photoshop** : [Widget Yeelight Bureau.](./Widget-Yeelight-Bureau.psd)
 
-![](./lampe-bureau-4.png) ![](./lampe-bureau-3.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-bureau-xiaomi-mijia/lampe-bureau-4) ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-bureau-xiaomi-mijia/lampe-bureau-3)
 
 Si vous n’êtes **pas à l’aise** avec les **virtuels** et **Widgets**, je vous invite à (re)**lire** l’article **[Lumières & Bouton Switch Xiaomi](/articles/jeedom-scenario-lumieres-bouton-switch-xiaomi),** dans lequel je détaille la marche à suivre.
 

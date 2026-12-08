@@ -17,7 +17,7 @@ thumbnail: IMG_20170806_164415-e1537304164433.jpg
 
 ## **Les fonctions liées à Jeedom.**
 
-Le plugin reprend les **informations** et **actions** principales de l’application **Mi-home**, mais grâce aux **scénarios** de Jeedom, on peut facilement **reproduire** et même **améliorer** certaines fonctions. ![](./mirobot-widget.png)![](./mirobot-widget-1.png)
+Le plugin reprend les **informations** et **actions** principales de l’application **Mi-home**, mais grâce aux **scénarios** de Jeedom, on peut facilement **reproduire** et même **améliorer** certaines fonctions. ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot/mirobot-widget)![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot/mirobot-widget-1)
 
 - **Les informations** :
   - **L’état** : En marche, En charge…
@@ -55,7 +55,7 @@ Contrairement aux **autres** composants qui sont **automatiquement** détectés 
 
 Personnellement je n’ai **pas** eu de fenêtre avec les **tokens**, mais un **message** en allemand :
 
-![](./mitoolkit2.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot/mitoolkit2)
 
 Il semble y avoir une erreur, la sauvegarde est trop petite.
 
@@ -66,33 +66,33 @@ J’ai donc **recommencé** plusieurs fois la manipulation **sans succès**. Je 
 
 J’ai donc **abandonné** la doc et j’ai cherché sur **différents** sites comment faire pour **récupérer** le token de l’aspirateur. J’ai trouvé un **tuto** qui utilise MiToolKit et j’ai donc décidé de **retenter** ma chance.
 
-1.  J’ai **télécharger** [Mi Toolkit](https://github.com/ultrara1n/MiToolkit).![](./mitoolkit-3.png)
-2.  Il n’y a pas d’installation, il faut juste **dézipper** le fichier.![](./mitoolkit-0.png)
+1.  J’ai **télécharger** [Mi Toolkit](https://github.com/ultrara1n/MiToolkit).![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot/mitoolkit-3)
+2.  Il n’y a pas d’installation, il faut juste **dézipper** le fichier.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot/mitoolkit-0)
 3.  Il faut maintenant **brancher** votre téléphone **Android** au PC via le port **USB**.
 4.  **Activer** le mode **débogage**  USB.
-    1.  Aller dans les **paramètres** du téléphone et « **A propos du téléphone**« . ![](./Screenshot_20170825-005017-576x1024.png)
-    2.  **Cliquez** plusieurs fois sur « **Numéro de build**« , jusqu’au message d’information. ![](./Screenshot_20170825-005031-576x1024.png)
-    3.  Aller dans le **nouveau** menu : « **Options pour les développeurs**« .![](./Screenshot_20170825-005038-576x1024.png)
-    4.  **Cocher** « Débogage USB ».![](./Screenshot_20170825-005052-576x1024.png)
-    5.  **Cliquer** sur « OK ».![](./Screenshot_20170825-005057-576x1024.png)
-5.  Sur le PC, lancer l’application **MiToolKit** en mode **Administrateur**.![](./mitoolkit0.png)
-6.  Cliquer sur « **Verbindung prufen** » (Vérifier la connexion).![](./mitoolkit01.png)
-7.  Cliquer sur « **Token auslesen** » (Lecture des Token).![](./mitoolkit02.png)
-8.  Le message « **Bei der Sicherung KEIN Passwort vergeben** » (NE PAS attribuer de mot de passe à la sauvegarde) apparaît, cliquer sur OK. ![](./mitoolkit03.png)
+    1.  Aller dans les **paramètres** du téléphone et « **A propos du téléphone**« . ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot/screenshot_20170825-005017-576x1024)
+    2.  **Cliquez** plusieurs fois sur « **Numéro de build**« , jusqu’au message d’information. ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot/screenshot_20170825-005031-576x1024)
+    3.  Aller dans le **nouveau** menu : « **Options pour les développeurs**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot/screenshot_20170825-005038-576x1024)
+    4.  **Cocher** « Débogage USB ».![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot/screenshot_20170825-005052-576x1024)
+    5.  **Cliquer** sur « OK ».![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot/screenshot_20170825-005057-576x1024)
+5.  Sur le PC, lancer l’application **MiToolKit** en mode **Administrateur**.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot/mitoolkit0)
+6.  Cliquer sur « **Verbindung prufen** » (Vérifier la connexion).![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot/mitoolkit01)
+7.  Cliquer sur « **Token auslesen** » (Lecture des Token).![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot/mitoolkit02)
+8.  Le message « **Bei der Sicherung KEIN Passwort vergeben** » (NE PAS attribuer de mot de passe à la sauvegarde) apparaît, cliquer sur OK. ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot/mitoolkit03)
 9.  Mi Home **s’ouvre** sur votre téléphone.
 10. **Cliquer** sur « Sauvegarder mes données »
-11. Le message « **Backup erfolgreich, wird jetzt entpackt** » (Sauvegarde réussie et décompressée) apparaît, **cliquer** sur OK.![](./mitoolkit.png)
-12. Une **fenêtre** appelée **Token** apparaît, récupérer le token à la ligne « **rockrobo.vacuum.v1 – Mi Robot Vacuum** » ![](./mitoolkit-1.png)
-13. Allez dans **Jeedom** et depuis le **plugin** Xiaomi cliquer sur **Ajouter**.![](./mirobot-1-300x135.png)
-14.  **Sélectionner** « Robot Aspirateur ».![](./mirobot-2.png)
-15. **Saisir** l’IP et le Token et **sauvegarder**.![](./mirobot-0-1024x444.png)
+11. Le message « **Backup erfolgreich, wird jetzt entpackt** » (Sauvegarde réussie et décompressée) apparaît, **cliquer** sur OK.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot/mitoolkit)
+12. Une **fenêtre** appelée **Token** apparaît, récupérer le token à la ligne « **rockrobo.vacuum.v1 – Mi Robot Vacuum** » ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot/mitoolkit-1)
+13. Allez dans **Jeedom** et depuis le **plugin** Xiaomi cliquer sur **Ajouter**.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot/mirobot-1-300x135)
+14.  **Sélectionner** « Robot Aspirateur ».![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot/mirobot-2)
+15. **Saisir** l’IP et le Token et **sauvegarder**.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot/mirobot-0-1024x444)
 16. Cliquer sur « **Récupérer les infos**« . _Merci à François pour la remarque._
 
-Si à l**’étape 11** vous avez le message « **Il semble y avoir une erreur, la sauvegarde est trop petite.** » pas de bol ça ne marchera pas. 🙂 ![](./mitoolkit2.png) Je ne saurai pas vous dire **ni comment, ni pourquoi**, j’ai réussi **une fois** et pas les autres… Essayez de **refaire** la manipulation depuis le **début**, aussi bien les **étapes** du **PC** que du **téléphone**. A Priori, je n’ai vu personne qui n’y arrivait pas, donc ça devrait aller pour vous. N’oubliez pas qu’il y a **2 autres méthodes** sur la **doc** **officielle** du plugin.
+Si à l**’étape 11** vous avez le message « **Il semble y avoir une erreur, la sauvegarde est trop petite.** » pas de bol ça ne marchera pas. 🙂 ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot/mitoolkit2) Je ne saurai pas vous dire **ni comment, ni pourquoi**, j’ai réussi **une fois** et pas les autres… Essayez de **refaire** la manipulation depuis le **début**, aussi bien les **étapes** du **PC** que du **téléphone**. A Priori, je n’ai vu personne qui n’y arrivait pas, donc ça devrait aller pour vous. N’oubliez pas qu’il y a **2 autres méthodes** sur la **doc** **officielle** du plugin.
 
 ## Réinitialisation et réglages d’usine de l’Aspirateur Robot Xiaomi Mi-Robot
 
-![](./boutons-mirobot.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot/boutons-mirobot)
 
 1.  Si vous n’arrivez pas à récupérer le token vous pouvez **réinitialiser l’aspirateur**, ce qui va **effacer** tous vos **réglages**, y compris le **wifi**.
     - **Appuyer** avec une pointe sur le bouton « **Reset** » se trouvant sous le capot jusqu’au **redémarrage** de l’aspirateur.

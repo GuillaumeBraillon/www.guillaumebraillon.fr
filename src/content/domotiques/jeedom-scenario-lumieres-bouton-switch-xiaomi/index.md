@@ -30,7 +30,7 @@ thumbnail: lumiereON.jpg
 > 3.  Les deux
 > 4.  Aucunes.
 
-![bouton switch Xiaomi](./Jeedom-scenarios-lumieres-interrupteur-1.png)
+![bouton switch Xiaomi](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-lumieres-bouton-switch-xiaomi/jeedom-scenarios-lumieres-interrupteur-1)
 
 ## MODE DU SCENARIO = PROVOQUÉ.
 
@@ -48,7 +48,7 @@ Je vérifie si les 2 lumières sont éteintes.
 
 J’allume seulement ma petite lampe.
 
-![widgets et designs](./lumiereON.jpg)
+![widgets et designs](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-lumieres-bouton-switch-xiaomi/lumiereon)
 
 ON
 
@@ -78,7 +78,7 @@ Je vérifie si la petite lampe est éteinte et la grosse allumée.
 
 J’allume ma petite lampe sans éteindre la grosse, j’ai donc les 2 allumées.
 
-![widgets et designs](./lumiereON.jpg)
+![widgets et designs](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-lumieres-bouton-switch-xiaomi/lumiereon)
 
 ON
 
@@ -104,41 +104,41 @@ Voila un pas à pas rapide pour créer un widget simple, avec un état On et Off
 
 ### Aller dans Plugin / Programmation / Widget
 
-![](./Jeedom-widget-1.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-lumieres-bouton-switch-xiaomi/jeedom-widget-1)
 
 ### Cliquer sur Mode création facile
 
-![](./Jeedom-widget-2.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-lumieres-bouton-switch-xiaomi/jeedom-widget-2)
 
 ### Ajouter 2 images. Une pour l’état On et une pour l’état Off.
 
-![](./Jeedom-widget-3.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-lumieres-bouton-switch-xiaomi/jeedom-widget-3)
 
 ### Cliquer sur « Widget On/Off »
 
-![](./Jeedom-widget-4.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-lumieres-bouton-switch-xiaomi/jeedom-widget-4)
 
 ### Aller dans Bibliothèques Widget
 
-![](./Jeedom-widget-5.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-lumieres-bouton-switch-xiaomi/jeedom-widget-5)
 
 ### Choisir les images en commençant par l’état Off
 
-![](./Jeedom-widget-6.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-lumieres-bouton-switch-xiaomi/jeedom-widget-6)
 
 ### Cliquer à nouveau sur « Widget On/Off
 
-![](./Jeedom-widget-7.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-lumieres-bouton-switch-xiaomi/jeedom-widget-7)
 
 Le code se crée automatiquement dans la fenêtre, il ne reste plus qu’à valider.
 
 ### Cliquer dans Appliquer sur des commandes
 
-![](./Jeedom-widget-8.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-lumieres-bouton-switch-xiaomi/jeedom-widget-8)
 
 ### Cocher les commandes à associer aux images
 
-![](./Jeedom-widget-9.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-lumieres-bouton-switch-xiaomi/jeedom-widget-9)
 
 ## Conclusion
 

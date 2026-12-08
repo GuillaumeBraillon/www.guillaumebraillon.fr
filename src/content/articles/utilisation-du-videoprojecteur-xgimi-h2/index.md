@@ -48,29 +48,29 @@ Au moment où j’écris cet article (Janvier 2019) la dernière mise à jour es
 
 ### Changer la langue
 
-![](./XGIMI-H2-40.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/utilisation-du-videoprojecteur-xgimi-h2/xgimi-h2-40)
 
 Aller dans « Settings »
 
-![](./XGIMI-H2-41.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/utilisation-du-videoprojecteur-xgimi-h2/xgimi-h2-41)
 
 Descendre jusqu’à « Language ».
 
-![](./XGIMI-H2-42.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/utilisation-du-videoprojecteur-xgimi-h2/xgimi-h2-42)
 
 Choisir la langue « Français ».
 
 ### Régler le fuseau horaire
 
-![](./XGIMI-H2-67-1.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/utilisation-du-videoprojecteur-xgimi-h2/xgimi-h2-67-1)
 
 Aller dans « Réglages » anciennement « Settings ».
 
-![](./XGIMI-H2-43.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/utilisation-du-videoprojecteur-xgimi-h2/xgimi-h2-43)
 
 Descendre jusqu’à « Fuseau horaire » dans « Réglage généraux ».
 
-![](./XGIMI-H2-44jpg.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/utilisation-du-videoprojecteur-xgimi-h2/xgimi-h2-44jpg)
 
 Choisir « France (Paris) GMT +1:00 ».
 
@@ -80,11 +80,11 @@ L’avantage de cette fonction c’est qu’on est sûr de toujours avoir une im
 
 - Aller dans « **Réglages** ».
 
-![](./XGIMI-H2-45.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/utilisation-du-videoprojecteur-xgimi-h2/xgimi-h2-45)
 
 Descendre jusqu’à « Focalisation » dans « Réglage ».
 
-![](./XGIMI-H2-46.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/utilisation-du-videoprojecteur-xgimi-h2/xgimi-h2-46)
 
 Sélectionner « Ouvrir » pour activer ou « Fermer » pour désactiver.
 
@@ -124,19 +124,19 @@ La correction trapézoïdale peut aussi être réglée indépendamment de maniè
 
 - Aller dans « **Réglages** ».
 
-![](./XGIMI-H2-52.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/utilisation-du-videoprojecteur-xgimi-h2/xgimi-h2-52)
 
 Descendre jusqu’à « Correction trapézoïdale » dans « Réglage Image ».
 
-![](./XGIMI-H2-53-1.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/utilisation-du-videoprojecteur-xgimi-h2/xgimi-h2-53-1)
 
 « Correction auxiliaire intelligente » réglage automatique.
 
-![](./XGIMI-H2-54-1.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/utilisation-du-videoprojecteur-xgimi-h2/xgimi-h2-54-1)
 
 « Mode commode » réglage manuel simplifié.
 
-![](./XGIMI-H2-55-1.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/utilisation-du-videoprojecteur-xgimi-h2/xgimi-h2-55-1)
 
 « Correction trapézoïdale avancée » réglage manuel avancé.
 
@@ -146,15 +146,15 @@ Cette fonction n’est pas automatisée, mais permet d’affiner la taille de l�
 
 - Aller dans « **Réglages** ».
 
-![](./XGIMI-H2-56.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/utilisation-du-videoprojecteur-xgimi-h2/xgimi-h2-56)
 
 Descendre jusqu’à « Zooming réglable » dans « Réglage Image ».
 
-![](./XGIMI-H2-57-2.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/utilisation-du-videoprojecteur-xgimi-h2/xgimi-h2-57-2)
 
 Aller dans « Zooming réglable ».
 
-![](./XGIMI-H2-94.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/utilisation-du-videoprojecteur-xgimi-h2/xgimi-h2-94)
 
 « Zooming réglable ».
 
@@ -162,7 +162,7 @@ Aller dans « Zooming réglable ».
 - « **Zooming vert…** » : permet de réduire la taille verticalement.
 - « **Zooming hori…** » : permet de réduire la taille horizontalement.
 
-![](./XGIMI-H2-95.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/utilisation-du-videoprojecteur-xgimi-h2/xgimi-h2-95)
 
 Ratio de Zooming permet de choisir entre 16 :9 ou 16 :10.
 
@@ -172,11 +172,11 @@ L’image peut être inversée où retournée en fonction du mode d’installati
 
 - Aller dans « **Réglages** ».
 
-![](./XGIMI-H2-96.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/utilisation-du-videoprojecteur-xgimi-h2/xgimi-h2-96)
 
 Descendre jusqu’à « Position du projecteur » dans « Réglage Image ».
 
-![](./XGIMI-H2-97.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/utilisation-du-videoprojecteur-xgimi-h2/xgimi-h2-97)
 
 « Position du projecteur »
 
@@ -191,11 +191,11 @@ Ce réglage n’est pas spécifique à l’image vidéo projetée, mais à la lu
 
 - Aller dans « **Réglages** ».
 
-![](./XGIMI-H2-98.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/utilisation-du-videoprojecteur-xgimi-h2/xgimi-h2-98)
 
 Descendre jusqu’à « Luminosité » dans « Réglage Image ».
 
-![](./XGIMI-H2-99.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/utilisation-du-videoprojecteur-xgimi-h2/xgimi-h2-99)
 
 « Luminosité »
 
@@ -203,7 +203,7 @@ Descendre jusqu’à « Luminosité » dans « Réglage Image ».
 - « **Haute luminosité** »
 - « **Personnalisation** »
 
-![](./XGIMI-H2-100.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/utilisation-du-videoprojecteur-xgimi-h2/xgimi-h2-100)
 
 « Personnalisation »
 
@@ -215,11 +215,11 @@ Je ne sais pas pourquoi, mais ce réglage ne se trouve pas dans « **Réglage I
 
 - Aller dans « **Réglages** ».
 
-![](./XGIMI-H2-101.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/utilisation-du-videoprojecteur-xgimi-h2/xgimi-h2-101)
 
 Descendre jusqu’à « Renforcement du contraste » dans « Réglage ».
 
-![](./XGIMI-H2-102.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/utilisation-du-videoprojecteur-xgimi-h2/xgimi-h2-102)
 
 Sélectionner « Ouvrir » pour activer ou « Fermer » pour désactiver.
 
@@ -248,13 +248,13 @@ Ce menu spécifique à l’image vidéo projetée permet de choisir le ratio d�
 
 Pour installer des applications on ne passe pas par le Google store officiel comme sur la Mi Box, mais par Apoïde qui est un store alternatif au Google Store. Il permet d’installer des applications qui ne sont pas officiellement disponibles pour un appareil Android spécifique, comme le H2. Son fonctionnement est similaire au store officiel, il suffit de faire une recherche et d’installer l’application que l’on souhaite.
 
-![](./XGIMI-H2-70.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/utilisation-du-videoprojecteur-xgimi-h2/xgimi-h2-70)
 
 Aptoide
 
 ### Installation d’AptoideTV
 
-![](./XGIMI-H2-76.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/utilisation-du-videoprojecteur-xgimi-h2/xgimi-h2-76)
 
 AptoideTV
 
@@ -270,7 +270,7 @@ Ceci ne met pas à jour la version d’Aptoide préinstallée, mais installe la 
 
 ### Accéder au Google Play Store officiel.
 
-![](./XGIMI-H2-77.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/utilisation-du-videoprojecteur-xgimi-h2/xgimi-h2-77)
 
 Google Play Store
 
@@ -284,7 +284,7 @@ Google Play Store
 
 ## [Ne ratez pas :](/videoprojecteur-xgimi-h2)
 
-[![](./XGIMI-H2-10-284x160.jpg)](/articles/videoprojecteur-xgimi-h2-global-version)
+[![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/utilisation-du-videoprojecteur-xgimi-h2/xgimi-h2-10-284x160)](/articles/videoprojecteur-xgimi-h2-global-version)
 
 J'ai testé le Vidéoprojecteur Xgimi H2
 

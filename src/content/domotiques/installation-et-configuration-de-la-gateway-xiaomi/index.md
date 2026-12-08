@@ -36,7 +36,7 @@ Une fois installée et fonctionnelle, l’application demande la zone géographi
 
 ## Installation de la box domotique appelé Gateway Xiaomi.
 
-![](./IMG_20170125_163924-1024x768.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-de-la-gateway-xiaomi/img_20170125_163924-1024x768)
 
 Xiaomi Smart Home Box Domotique et les composants.
 
@@ -44,25 +44,25 @@ Xiaomi Smart Home Box Domotique et les composants.
 
 Dans un premier temps, il faut savoir que les produits Xiaomi ne fonctionnent pas avec des prises Européennes, mais Chinoises, il faut donc un adaptateur.
 
-![](./IMG_20170125_164343-1024x768.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-de-la-gateway-xiaomi/img_20170125_164343-1024x768)
 
 Prise Asie => EU
 
 Lorsque j’ai passé commande sur le site Gearbest, j’ai demandé qu’ils me fournissent un adaptateur ASIE => EU, mais ils m’ont envoyé un adaptateur US => EU.
 
-![](./IMG_20170125_164321-1024x768.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-de-la-gateway-xiaomi/img_20170125_164321-1024x768)
 
 Prise US => EU
 
 Heureusement, j’ai vu que les prises chinoises étaient les mêmes qu’en [Australie](/voyages/road-trip-en-australie-2005-2006) et j’ai un adaptateur qui me reste de mon [Road-Trip en Australie en 2005 – 2006](/voyages/road-trip-en-australie-2005-2006), sinon j’aurais dû laisser la box dans son carton…
 
-![](./IMG_20170125_164536-e1485553732746-1024x768.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-de-la-gateway-xiaomi/img_20170125_164536-e1485553732746-1024x768)
 
 Smart Box Xiaomi sur l’adaptateur pour prise Française.
 
 Avant de brancher, j’ai cherché le mode d’emploi qui était un peu caché. Il est le long de la boîte dans un petit étuis. Une fois trouvé, je me suis rendu compte qu’il était tout en chinois, donc inutile.
 
-![](./IMG_20170125_164744-768x1024.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-de-la-gateway-xiaomi/img_20170125_164744-768x1024)
 
 Le mode d’emploi de la Smart Box Xiaomi est bien caché.
 
@@ -84,7 +84,7 @@ Je clique sur le lien « **Comment faire un Reset de la Gateway Xiaomi ?** » 
 
 Je testes plusieurs trucs et finit par appuyer environ 5 secondes sur le bouton et là, le reset se lance. Ça parle chinois, ça clignote et ensuite, un scan se lance mais ne trouve rien. Je fini par faire retour et la ma Gateway Xiaomi à réapparaît avec tous ses composants. Back to Normal !
 
-![](./screenshot-1-576x1024.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-de-la-gateway-xiaomi/screenshot-1-576x1024)
 
 ## Réglage de la Gateway Xiaomi.
 
@@ -92,7 +92,7 @@ Lorsque l’on ouvre l’application Mi-Home on arrive sur « **My devices**«�
 
 Cliquez sur « **Gateway** » pour arriver aux réglages.
 
-![](./screenshot-8-576x1024.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-de-la-gateway-xiaomi/screenshot-8-576x1024)
 
 Menu principal My Device
 
@@ -127,7 +127,7 @@ Les sons enregistrés peuvent être utilisés dans tous les scénarios. Par exem
 
 Pour vous aidez à bien paramétrer vos scénarios, voila un tableau de correspondance des heures françaises (Je veux) et chinoises (Je sélectionne).
 
-![](./Correspond-horaire-chine-France.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-de-la-gateway-xiaomi/correspond-horaire-chine-france)
 
 Correspond-horaire-chine-France
 
@@ -168,7 +168,7 @@ _**Les plus gros avantages sont :**_
 
 Je trouve que pour 25 € la box domotique et 55 € la box plus des composants Xiaomi propose un produit d’un rapport qualité / prix exceptionnel et permet de mettre un premier pied dans le monde de la domotique. Cette solution à un gros potentiel, surtout avec le nouveau plugin Jeedom qui permet d’utiliser les composants Xiaomi.
 
-![](./IMG_20170125_163924.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-de-la-gateway-xiaomi/img_20170125_163924)
 
 Xiaomi Smart Home Box Domotique et les composants.
 

@@ -29,7 +29,7 @@ Le scénario utilise le Gateway Xiaomi, un détecteur de mouvement Xiaomi et u
 - En dehors de cette plage horaire, la **lumière** s’allume dès qu’un **mouvement** est détecté et **s’éteint** lorsqu’il n’y a **plus de mouvement,** avec un minimum de **3 minutes** pour éviter que la lumière ne clignote trop.
 - Lors des **extinctions,** j’ai ajouté une **double vérification,** car il m’est arrivé que l’**action** « **Off** » ne soit pas reçue correctement par la prise et donc la **lumière** restait **allumée**.
 
-![](./Scenarios-Lumiere-presence-1.png)![](./Scenarios-Lumiere-presence-2.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-lumiere-sur-presence-corrige-optimise/scenarios-lumiere-presence-1)![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-lumiere-sur-presence-corrige-optimise/scenarios-lumiere-presence-2)
 
 ## Mode du scénario = Provoqué.
 
@@ -49,7 +49,7 @@ Et on a le « **Good way** » qui consiste à lancer le scénario directement
 - Choisir « **Start** » dans action.
 - **Sauvegarder**.
 
-![](./Scenarios-Lumiere-presence-3.png)Nous avions déjà utilisé cette technique dans l’article [Alertes Monitoring](/articles/jeedom-scenario-alertes-monitoring).
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-lumiere-sur-presence-corrige-optimise/scenarios-lumiere-presence-3)Nous avions déjà utilisé cette technique dans l’article [Alertes Monitoring](/articles/jeedom-scenario-alertes-monitoring).
 
 ## Création du scénario
 

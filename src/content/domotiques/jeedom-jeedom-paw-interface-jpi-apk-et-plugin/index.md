@@ -30,7 +30,7 @@ _Lors de l’installation de JPI, si vous n’avez pas préalablement installé 
 
 - **Lancer** l’application en cliquant sur le **bouton Play**.
 
-![](./Screenshot_2017-02-27-19-43-43-169x300.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/screenshot_2017-02-27-19-43-43-169x300)
 
 #### Changer le port de PAW
 
@@ -60,7 +60,7 @@ Le **téléchargement** de l’APK peut se faire depuis votre **ordinateur**, ma
 - **JPI** redémarrera **automatiquement** après le reboot.
 
 Si **l’installation** de PAW et JPI s’est bien déroulée, vous devriez avoir **l’écran** suivant sur votre **smartphone**.
-![](./Screenshot_PAW.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/screenshot_paw)
 _**Attention**: l’APK n’est pas compatible avec les téléphones Android sous Gingerbread. Il est possible d’installer des Custom ROM, mais cette technique demande quelques connaissances techniques que je ne détaillerai pas ici._
 
 ## Configuration de l’application JPI
@@ -68,18 +68,18 @@ _**Attention**: l’APK n’est pas compatible avec les téléphones Android s
 Maintenant, nous allons pouvoir **configurer** **JPI** depuis un ordinateur, connecté sur le **même réseau** que le smartphone.
 
 - Aller sur **http://\[IP de l’appareil mobile\]:\[Port\]** (Normalement le port est 8080 sauf si vous l’avez changé lors de l’installation de PSA.)
-- Saisir les identifiant et mot de passe : « **admin** » et « **JPI**« .![](./JPI-APK-1.png)
+- Saisir les identifiant et mot de passe : « **admin** » et « **JPI**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/jpi-apk-1)
 
 ### Association avec Jeedom
 
-- Aller dans **Configuration, Réglages de base, Contrôleurs actifs** et **cocher Jeedom**.![](./JPI-APK-2.png)
+- Aller dans **Configuration, Réglages de base, Contrôleurs actifs** et **cocher Jeedom**.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/jpi-apk-2)
 - Aller dans **Configuration, Réglages de base,** entrer dans le nouveau menu **Jeedom.**
-- Saisir l’**IP, le Port et le répertoire de votre Jeedom**.![](./JPI-APK-3-1024x786.png)
-- Saisir la **Clé API de Jeedom** que l’on retrouve sur Jeedom dans **Roue dentée, Configuration, API, Clef API**.![](./JPI-APK-4.png)
-- Pour finir faire **Sauvegarder**.![](./JPI-5-1.png)
+- Saisir l’**IP, le Port et le répertoire de votre Jeedom**.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/jpi-apk-3-1024x786)
+- Saisir la **Clé API de Jeedom** que l’on retrouve sur Jeedom dans **Roue dentée, Configuration, API, Clef API**.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/jpi-apk-4)
+- Pour finir faire **Sauvegarder**.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/jpi-5-1)
 
 Si la **configuration** de Jeedom à **réussi**, vous devriez avoir ça :
-![](./JPI-APK-5.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/jpi-apk-5)
 
 ### Configuration Réseau
 
@@ -94,11 +94,11 @@ Il se peut que des **menus** soient **différents** entre mes copies d’écran 
   - **Vérifier l’état du réseau GSM** : JPI vérifie que le smartphone est connecté au réseau 3G / 4G.
   - **Vérifier l’état de la passerelle** : JPI vérifie que le smartphone est bien connecté a votre box / Routeur.
   - **Vérifier l’état d’internet** : JPI vérifie que le smartphone est effectivement connecté a internet.
-  - **Vérifier l’état d’appareils personnalisés** : JPI vérifie si le smartphone est bien connecté à un autre appareil. Dans mon cas une Mi-Box TV sous Android avec JPI.![](./JPI-APK-6.png)
-- Pour configurer un appareil personnalisé, il faut aller dans le menu « **Appareil(s) personnalisé(s)** » puis entrer les informations nécessaires.![](./JPI-APK-7.png)
+  - **Vérifier l’état d’appareils personnalisés** : JPI vérifie si le smartphone est bien connecté à un autre appareil. Dans mon cas une Mi-Box TV sous Android avec JPI.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/jpi-apk-6)
+- Pour configurer un appareil personnalisé, il faut aller dans le menu « **Appareil(s) personnalisé(s)** » puis entrer les informations nécessaires.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/jpi-apk-7)
 - Pour finir faire **Sauvegarder**.
 
-Si la **configuration** de surveillance du réseau à **réussi**, vous devriez avoir ça : ![](./JPI-APK-8.png)
+Si la **configuration** de surveillance du réseau à **réussi**, vous devriez avoir ça : ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/jpi-apk-8)
 
 ### Les autres réglages de base
 
@@ -116,7 +116,7 @@ Malgré les **nombreuses** fonctions que propose à présent JPI, sa fonction pr
 
 - Aller dans **Configuration.**
 - Puis dans **Mots clefs perso.**
-- Saisir son numéro de téléphone, en cliquant sur l’icone stylo au bout de la ligne **{MY_NUMBER}**.![](./JPI-7.png)
+- Saisir son numéro de téléphone, en cliquant sur l’icone stylo au bout de la ligne **{MY_NUMBER}**.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/jpi-7)
 - Vous pouvez ainsi saisir d’autres numéros, si besoin. (Pro, conjoint, enfants…)
 
 ## Interactions Jeedom par SMS via JPI
@@ -128,7 +128,7 @@ Vous pouvez **envoyer** simplement le mot « **test** » et vous devriez avoi
 Le fait d’avoir une **réponse** montre bien que **l’échange** entre **JPI** et **Jeedom** fonctionne.
 
  
-![](./screenshot-36-576x1024.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/screenshot-36-576x1024)
 Si vous avez un message du style « **Jeedom ERREUR ! Jeedom ne répond pas…** » il peut alors être nécessaire **d’augmenter** le délai d’attente lors des requêtes vers Jeedom. (**Timeout**).
 
 - Aller dans **Configuration, Réglages de base.**
@@ -152,7 +152,7 @@ Le développeur de JPI, **dJuL**, à déjà **pré-configuré** un certain nombr
 - …
 
 Vous pouvez à votre tour **créer** des **scenarios** comme bon vous semble. N’hésitez pas à lire le post dédié sur le **forum** de Jeedom pour trouver de **l’aide** au près des utilisateurs et de **dJuL** le développeur qui est très à **l’écoute** des utilisateurs et **passionné** par ce qu’il fait. Il ajoute d’ailleurs de **nouvelles fonctions** et **optimise** l’application très **régulièrement**.
-![](./JPI-APK-9.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/jpi-apk-9)
 
 ### Exemple de scénario
 
@@ -167,27 +167,27 @@ Le but de ce **scénario** est de faire une **action** (ouvrir l’application K
 - Depuis le menu « **Événements / Scénarios** » aller dans : « **Application** » et « **Démarrage OK**« .
 
 Donc là, on souhaite créer un événement, ou un scénario, dès que le démarrage de JPI est fini (OK).
-![](./JPI-APK-10.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/jpi-apk-10)
 On voit qu’il y a déjà une action « **Toast**« , pré-configurée. Alors nous allons ajouter une autre action.
 
 - Cliquer sur le **« + »** en bas à gauche puis choisir « **Une action**« .
 
-![](./JPI-APK-12.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/jpi-apk-12)
 
 - Dans la fenêtre, cliquer sur **l’icone baguette magique**, puis « **Système** » et choisir « **launchApp**« .
 
-![](./JPI-APK-11.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/jpi-apk-11)
 C’est là que vous pouvez maintenant **choisir** parmi les nombreuses **actions** disponibles.
 
 - Un champ « **paramètre** » apparaît alors, en dessous de l’action choisie.
 - Cliquer sur l’**icône baguette magique**, puis sélectionner l’application (Kodi).
 
-![](./JPI-APK-13.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/jpi-apk-13)
 
-- Vous pouvez **tester** l’action en cliquant sur le bouton « **Exécuter**« .![](./JPI-APK-14.png)
+- Vous pouvez **tester** l’action en cliquant sur le bouton « **Exécuter**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/jpi-apk-14)
 - Cliquer sur **Ok** pour ajouter l’action au scénario.
 
-![](./JPI-APK-15.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/jpi-apk-15)
 Voila pour cet **exemple** très **simple**, mais qui a pour seul but de vous montrer le **principe** de fonctionnement des **scénarios** dans **JPI**. Je vous invite comme toujours à vous balader dans les menus, pour **découvrir** les nombreuses fonctions que propose JPI.
 
 ## Utilisation du Plugin JPI
@@ -197,7 +197,7 @@ Voila pour cet **exemple** très **simple**, mais qui a pour seul but de vous mo
 La doc officiel se trouve ici : [jeedom.github.io/documentation](https://jeedom.github.io/documentation/third_plugin/JPI/fr_FR/index.html) elle sera mise à jour avec le plugin.
 Le **plugin** s’installe normalement depuis le **market**, il est **gratuit**. Une fois installé il suffit de l’activer, il n’y a **pas de dépendance** à installer.
 Le plugin se trouve dans **Plugin / Objets connectés / JPI Plugin.**
-![](./jpiplugin.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/jpiplugin)
 
 ### Ajouter un téléphone
 
@@ -209,7 +209,7 @@ Le plugin se trouve dans **Plugin / Objets connectés / JPI Plugin.**
 6.  Le port **8080**, si vous ne l’avez pas changé lors de l’installation de PAW.
 7.  **Sauvegarder**.
 
-![](./JPI-plugin.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/jpi-plugin)
 
 ### Commandes système
 
@@ -230,7 +230,7 @@ Il y a aussi des commandes **actions** de base qui n’ont **pas** besoin de **p
 - Stop
 - …
 
-![](./JPI-plugin.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/jpi-plugin)
 
 ### Commandes
 
@@ -242,9 +242,9 @@ Pour **créer** facilement une **commande**, cliquer sur :
 3.  Dans le champ Action chercher **sendSMS**.
 4.  Dans le champ **number**, saisir le **numéro** du destinataire.
 5.  Ne **rien** mettre dans les **Paramètres** **optionnels**.
-6.  **Sauvegarder**.![](./JPI-plugin-2.png)
+6.  **Sauvegarder**.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/jpi-plugin-2)
 7.  Une fois la commande créée, il faut mettre le type de commande sur **Message**.
-8.  **Sauvegarder**.![](./JPI-plugin-3.png)
+8.  **Sauvegarder**.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/jpi-plugin-3)
 
 ## Utilisation du Plugin Script
 
@@ -264,11 +264,11 @@ Le plugin se trouve dans **Plugin / Programmation/ Script**.
 8.  Dans type Script, choisir : **HTTP**.
 9.  Dans Type, choisir : « **Action** & **Message »**.
 10. Aller sur **l’APK** et se **connecter**.
-11. Aller dans « **Outils**« , « **Exécuter action / Générer URL**« .![](./JPI-SMS-1.png)
-12. Cliquer sur « **Action** » puis aller dans « **Téléphonie**« , « **SendSms**« .![](./JPI-SMS-2.png)
-13. Cliquer sur « **Mots clefs**« , puis aller dans « **Personnalisés**« , « **{MY_NUMBER}**« .![](./JPI-SMS-3.png)
+11. Aller dans « **Outils**« , « **Exécuter action / Générer URL**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/jpi-sms-1)
+12. Cliquer sur « **Action** » puis aller dans « **Téléphonie**« , « **SendSms**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/jpi-sms-2)
+13. Cliquer sur « **Mots clefs**« , puis aller dans « **Personnalisés**« , « **{MY_NUMBER}**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/jpi-sms-3)
 14. Dans la partie « **message** » saisissez ce que vous voulez. (Salut Bob)
-15. Cliquer sur « **Générer le lien**« .![](./JPI-SMS-5.png)
+15. Cliquer sur « **Générer le lien**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/jpi-sms-5)
 16. Dans la partie « **URL**« , cliquer sur « **Tout sélectionner** » et copier le lien.
 17. Retourner dans Jeedom.
 18. Dans Requête : **Coller l’URL** générée dans JPI.
@@ -276,7 +276,7 @@ Le plugin se trouve dans **Plugin / Programmation/ Script**.
 20. Dans le champ **TimeOut**, il faut entrer **5** pour ne pas recevoir **plusieurs fois le SMS** et ne pas avoir de message d’erreur.
 21. Pensez à **sauvegarder**.
 
-![](./JPI-SMS-7.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/jpi-sms-7)
 
 ## Conclusion
 
@@ -287,7 +287,7 @@ Sachez que **dJuL** pour **l’APK** (l’application installé sur le smartphon
 Pour finir, je me permets de vous **rappeler** que les développeurs **travaillent** sur leur **temps libre** pour nous proposer ce genre **d’applications** et **plugins** et que cela représente un travail **énorme** qui n’est **pas rémunéré** de la part de Jeedom. En tant que passionnés ils ont fait le choix de proposer **gratuitement** le fruit de leur travail dans un esprit de **communauté** et de **partage**.
 Si vous voulez les **remercier,** les **soutenir,** leur payer un café**,** un Carambar, ou autre, vous pouvez cliquer sur leurs **liens donations Paypal**.
 
-- Pour **Djul** il se trouve dans **JPI** dans le menu « **DIVERS / A propos** » ou vous pouvez aussi cliquer sur ce lien  : [![](./btn_donate_LG.gif)](https://paypal.me/dJuL)
-- Pour **Jérome84** vous pouvez **cliquer** sur ce lien : [![](./btn_donate_LG.gif)](https://www.paypal.me/jmz84)
+- Pour **Djul** il se trouve dans **JPI** dans le menu « **DIVERS / A propos** » ou vous pouvez aussi cliquer sur ce lien  : [![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/btn_donate_lg)](https://paypal.me/dJuL)
+- Pour **Jérome84** vous pouvez **cliquer** sur ce lien : [![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin/btn_donate_lg)](https://www.paypal.me/jmz84)
 
 _Sachez que je ne touche évidement rien sur ces dons et qu’il n’y a pas de lien commerciaux sur cet article, mon but étant simplement de **mettre à l’honneur leur travail, merci à eux.**_

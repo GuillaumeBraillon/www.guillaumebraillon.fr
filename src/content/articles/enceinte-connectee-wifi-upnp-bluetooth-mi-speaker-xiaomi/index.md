@@ -25,7 +25,7 @@ thumbnail: mi-speaker-e1537302121171.jpeg
 >
 > **Mise à jour du 02/07/2017** : Une **mise à jour** de **l’application** et du **firmware** est disponible. Aller dans « **Upgrade** » et cliquer sur « **Check for update**« .
 
-![](./mi-speaker-1.jpeg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/enceinte-connectee-wifi-upnp-bluetooth-mi-speaker-xiaomi/mi-speaker-1)
 
 ## Présentation
 
@@ -183,17 +183,17 @@ Icone Airplay
 
 - Il faut ouvrir le **menu inférieur** en faisant glisser l’écran **vers le haut** et aller dans la partie de droite pour choisir « **Mi speaker**« .
 
-![](./IMG_0211-1024x768.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/enceinte-connectee-wifi-upnp-bluetooth-mi-speaker-xiaomi/img_0211-1024x768)
 
 - Certaines applications permettent de sélectionner directement le **périphérique Airplay**, comme par exemple l’application « **Google Music**« .
 
-![](./IMG_0210-1024x768.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/enceinte-connectee-wifi-upnp-bluetooth-mi-speaker-xiaomi/img_0210-1024x768)
 
 #### Avec Itunes (Mac et PC).
 
 - Il est aussi possible d’envoyer la **musique présente sur votre PC** en passant par **Itunes** et en cliquant sur l’**l’icône Airplay** à droite des boutons de contrôle.
 
-![](./airplay-1.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/enceinte-connectee-wifi-upnp-bluetooth-mi-speaker-xiaomi/airplay-1)
 
 _**Info : Vous pouvez synchroniser la lecture sur plusieurs périphériques en cliquant sur les « + ».**_
 
@@ -233,7 +233,7 @@ Comme nous avons pu le voir dans l’article [Multiroom Audio-Vidéo – Instal
 
 Je vous invite à lire l’article si vous avez des questions à ce sujet.
 
-![](./lms-upnp.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/enceinte-connectee-wifi-upnp-bluetooth-mi-speaker-xiaomi/lms-upnp)
 
 ## Utilisation depuis Jeedom.
 

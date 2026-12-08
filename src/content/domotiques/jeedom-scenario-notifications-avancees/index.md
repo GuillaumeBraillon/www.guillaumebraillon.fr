@@ -47,7 +47,7 @@ Il y a une autre variable, « **NotifTitre** » qui est utilisée pour les mai
 
 Le scénario sera provoqué par les autres scénarios. Donc, on ne choisit pas de déclencheur.
 
-## ![Jeedom Gestion des Notifications avancées](./Jeedom-scenarios-Notification-1.png)Action
+## ![Jeedom Gestion des Notifications avancées](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-notifications-avancees/jeedom-scenarios-notification-1)Action
 
 ### #\[Informations\]\[Google\]\[Rafraîchir\]#
 
@@ -80,7 +80,7 @@ Si la variable « **NotifPriorite** » n’est pas 6 (TTS Music), alors on en
 - On ne veut pas envoyer de message avec le nom d’un fichier TTS Music correspondant à la priorité 6.
 - Un message est envoyé dans tous les autres cas. Si on veut envoyer un message seulement pour la priorité 7 on remplace « **!= 6** » par « **\== 7**« .
 
-## ![Jeedom Gestion des Notifications avancées](./Jeedom-scenarios-Notification-2.png)SI #\[Informations\]\[Google\]\[Statut\]# == 1 ALORS
+## ![Jeedom Gestion des Notifications avancées](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-notifications-avancees/jeedom-scenarios-notification-2)SI #\[Informations\]\[Google\]\[Statut\]# == 1 ALORS
 
 On fait un ping vers Google et si la connexion internet est active, alors on entre dans la boucle.
 
@@ -117,11 +117,11 @@ Alors maintenant, on teste la priorité. Si elle est **inférieure ou égale** �
 
 On affecte le titre et le message pour le Mail.
 
-On continue de la même manière pour les autres médias de notifications, en changeant les priorités. [Voir l’image precedente](./Jeedom-scenarios-Notification-2.png).
+On continue de la même manière pour les autres médias de notifications, en changeant les priorités. [Voir l’image precedente](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-notifications-avancees/jeedom-scenarios-notification-2).
 
 ## Gestion du volume pour les TTS Vocal et TTS Audio
 
-![Jeedom Gestion des Notifications avancées](./Jeedom-scenarios-Notification-3.png)
+![Jeedom Gestion des Notifications avancées](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-notifications-avancees/jeedom-scenarios-notification-3)
 
 ## SI variable(NotifPriorite) <= 5 ALORS
 
@@ -158,7 +158,7 @@ Si on est en journée, entre 6:30 et 21:00, on joue la notification avec le volu
 
 **Rappel** : On arrive ici, s’il n’y a pas de connexion internet suite au test « [SI #InformationsGoogleStatut#== 1_ALORS](#siinformationsgooglestatut-1-alors)« .
 
-![Jeedom Gestion des Notifications avancées](./Jeedom-scenarios-Notification-5.png)
+![Jeedom Gestion des Notifications avancées](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-notifications-avancees/jeedom-scenarios-notification-5)
 
 Là, on recommence sur le même principe, sauf qu’on supprime tous les médias de notification qui ont besoin d’internet pour fonctionner. Mail, Push IFTTT, SMS Free, etc…
 
@@ -170,7 +170,7 @@ Si vous voulez personnaliser la variable « **NotifTitre**« , il faudra la ra
 
 Je vais utiliser le scénario qui me donne diverses informations le matin, pour vous montrez le fonctionnement. Mais pour faire simple, il faut remplir les variables et lancer le scénario Notification.
 [
-](./Jeedom-scenarios-Notification-7.png)![Jeedom Gestion des Notifications avancées](./Jeedom-scenarios-Notification-7.png)
+](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-notifications-avancees/jeedom-scenarios-notification-7)![Jeedom Gestion des Notifications avancées](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-notifications-avancees/jeedom-scenarios-notification-7)
 
 ### Eviter le chevauchement des notifications.
 

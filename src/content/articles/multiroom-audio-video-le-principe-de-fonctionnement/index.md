@@ -25,7 +25,7 @@ thumbnail: lmskodisynojeedom.png
 
 ## Diffusion des films et séries.
 
-![](./kodi.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/multiroom-audio-video-le-principe-de-fonctionnement/kodi)
 
 Les vidéos sont diffusées via Kodi. C’est un lecteur multimédia, lié à une base de données SQL, stockée sur le serveur, ce qui permet de gérer l’état des vidéos (films et séries) titres, genre, saison, nombres de vues, positions, pochettes, etc…
 
@@ -43,7 +43,7 @@ Il est aussi possible de lire les vidéos depuis l’extérieur de la maison, si
 
 ## Diffusion de la musique.
 
-![](./LMS.jpg)La musique est diffusée via Logitech Media Server (LMS) sur (presque) tous les appareils multimédias connectés au réseau local. TV (Boxes), PC, Tablettes, Téléphones…
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/multiroom-audio-video-le-principe-de-fonctionnement/lms)La musique est diffusée via Logitech Media Server (LMS) sur (presque) tous les appareils multimédias connectés au réseau local. TV (Boxes), PC, Tablettes, Téléphones…
 
 LMS est un système de diffusion de musique sans fils, distribué par Logitech, mais ce dernier a décidé de l’abandonner. Heureusement ils ont eu la bonne idée de diffuser le code en open source pour pouvoir le réutiliser.
 

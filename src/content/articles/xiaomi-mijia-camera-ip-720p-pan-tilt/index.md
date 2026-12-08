@@ -17,7 +17,7 @@ thumbnail: IMG_20180208_004220.jpg
 
 ## Description de la Xiaomi mijia Camera IP 720P
 
-![Xiaomi mijia Camera IP 720P WiFi Pan-tilt](./IMG_20180208_004220-1024x576.jpg)
+![Xiaomi mijia Camera IP 720P WiFi Pan-tilt](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-camera-ip-720p-pan-tilt/img_20180208_004220-1024x576)
 
 La caméra Xiaomi mijia Camera IP 720P WiFi Pan-tilt mesure **11 cm par 8 cm**, pour un poids de **240 gr.** Elle est fournie avec un **câble USB relativement long**, car il mesure 192 cm et un **adaptateur** secteur **format US**, il faudra donc penser à **acheter** un adaptateur [Us vers Europe](http://amzn.to/2H8zWxn).
 
@@ -48,25 +48,25 @@ Le **contrôle** de la **rotation** se fait depuis l’application.
 
 - En **mode réduit** il faut utiliser le **joystick**.
 
-  ![XIAOMI MIJIA SMART 720P](./Screenshot_20180213-174644-576x1024.jpg)
+  ![XIAOMI MIJIA SMART 720P](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-camera-ip-720p-pan-tilt/screenshot_20180213-174644-576x1024)
 
   Mode réduit avec le joystick pour contrôler la caméra.
 
 - En **mode plein écran** il suffit de faire **glisser le doigt sur l’écran**. Écartez vos doigts pour effectuer un zoom sur la vidéo.
 
-  ![XIAOMI MIJIA SMART 720P](./Screenshot_20180213-174637-1024x576.jpg)
+  ![XIAOMI MIJIA SMART 720P](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-camera-ip-720p-pan-tilt/screenshot_20180213-174637-1024x576)
 
   Mode plein écran avec la barre chronologique des enregistrements.
 
 Si vous installez une **carte micro SD**, la caméra **enregistrera** une **vidéo avec le son** à chaque détection de mouvement, l’enregistrement dure **environ une minute**. Il est possible de la **visionner** grâce à la **barre chronologique**.
 
-![XIAOMI MIJIA SMART 720P](./Screenshot_20180213-175147-576x1024.jpg)
+![XIAOMI MIJIA SMART 720P](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-camera-ip-720p-pan-tilt/screenshot_20180213-175147-576x1024)
 
 Mode réduit avec la barre chronologique.
 
 Il est possible d’avoir une **miniature** de l’image en **superposition** sur votre **téléphone.** Vous pouvez la déplacer n’importe où, en la faisant glisser avec le doigt.
 
-![XIAOMI MIJIA SMART 720P](./Screenshot_20180213-181641-576x1024.jpg)
+![XIAOMI MIJIA SMART 720P](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-camera-ip-720p-pan-tilt/screenshot_20180213-181641-576x1024)
 
 Miniature de la vidéo en superposition.
 

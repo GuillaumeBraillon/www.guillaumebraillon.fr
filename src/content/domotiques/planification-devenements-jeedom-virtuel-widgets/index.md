@@ -58,7 +58,7 @@ Depuis **Jeedom** pour créer ce virtuel :
 
 - Cliquer 2 fois sur « **Ajouter une commande virtuelle** » puis créer une commande « **On et Off**« .
 - Cliquer sur « **Enregistrer** » pour créer la commande info « **Etat**« .
-- Sélectionner « **Etat** » dans la liste « **Valeur par défaut** » sous le « **On et le Off** » des commandes.![Planification d’événements dans Jeedom [virtuel et widget]](./Scenario-programmation-1-1.png)
+- Sélectionner « **Etat** » dans la liste « **Valeur par défaut** » sous le « **On et le Off** » des commandes.![Planification d’événements dans Jeedom [virtuel et widget]](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-jeedom-virtuel-widgets/scenario-programmation-1-1)
 
 ### Création de la commande « Minuteur » du virtuel
 
@@ -91,7 +91,7 @@ Nous allons **créer une commande action de type message** pour chaque jour, ce 
   - Cliquer sur « **Enregistrer**« , la commande info se crée.
 - Sélectionner « **Lundi** » dans la liste « **Valeur par défaut** » sous le nom de la commande action « **Lundi_action**« .
 
-![](./Scenario-programmation-2.png)![Planification d’événements dans Jeedom [virtuel et widget]](./Scenario-programmation-3.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-jeedom-virtuel-widgets/scenario-programmation-2)![Planification d’événements dans Jeedom [virtuel et widget]](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-jeedom-virtuel-widgets/scenario-programmation-3)
 
 - **Recommencer** la même procédure pour chaque **jour** de la semaine.
 
@@ -101,7 +101,7 @@ Nous allons **créer une commande action de type message** pour chaque jour, ce 
 
 Maintenant que notre **virtuel** est **fini**, nous allons **ajouter** des **widgets** aux **commandes** de saisie des **horaires journaliers,** au bouton d’état « **On/Off**« , ainsi qu’au curseur de réglage du « **Minuteur**« , pour qu’ils correspondent mieux à l’utilisation que nous voulons en faire.
 
-Pour le moment votre virtuel doit ressembler à ça, pas terrible.![Planification d’événements dans Jeedom [virtuel et widget]](./Scenario-programmation-4.png)
+Pour le moment votre virtuel doit ressembler à ça, pas terrible.![Planification d’événements dans Jeedom [virtuel et widget]](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-jeedom-virtuel-widgets/scenario-programmation-4)
 
 **_Édit : Pour télécharger un widget sur le market Jeedom il faut passer pas le plugin Widget._**
 
@@ -110,7 +110,7 @@ Depuis Jeedom  :
 - Aller dans : **Plugins**
 - Puis dans  : **Programmation**
 - Sélectionner : **Widget.**
-- Cliquer sur : **Market.![](./Scenario-programmation-14.png)**
+- Cliquer sur : **Market.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-jeedom-virtuel-widgets/scenario-programmation-14)**
 
 ### Widget pour les commandes « Jours de la semaine » du virtuel
 
@@ -123,7 +123,7 @@ Vous pouvez télécharger le widget **« Horaires Type Time »** sur le **Mar
 - **Installer** le widget en cliquant sur « **Installer stable**« .
 - **Ouvrir** le widget et l’appliquer aux commandes « **Action**« . [Associer des Widgets aux commandes.](#associer-des-widgets-aux-commandes)
 
-![](./Horaires_Time-1.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-jeedom-virtuel-widgets/horaires_time-1)
 
 #### Créer le widget Jeedom « Horaires Type Time »
 
@@ -145,7 +145,7 @@ Votre **widget est créé**, mais il est **vierge.** Il va maintenant falloir
 - **Aller** sur : [https://github.com/jeedom/core/tree/beta/core/template/dashboard](https://github.com/jeedom/core/tree/beta/core/template/dashboard).
 - **Chercher** et **cliquer** sur [cmd.action.message.default.html](https://github.com/jeedom/core/blob/beta/core/template/dashboard/cmd.action.message.default.html "cmd.action.message.default.html").
 - **Sélectionner** le code qui se trouve dans la fenêtre. *(Les lignes avec des numéros.)*
-- Faire **« Clic droit »** et  **« Copier »**.![Planification d’événements dans Jeedom [virtuel et widget]](./creation-widget-jeedom11.png)
+- Faire **« Clic droit »** et  **« Copier »**.![Planification d’événements dans Jeedom [virtuel et widget]](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-jeedom-virtuel-widgets/creation-widget-jeedom11)
 - **Retourner** dans Jeedom et **coller le code** dans la fenêtre noire.
 - **Sauvegarder**.
 
@@ -178,7 +178,7 @@ Pour que le **widget** nous permette de **saisir** des horaires, nous allons le 
 
 ### Widget de la commande « Etat On/Off » du virtuel
 
-**_Édit : Le widget « Slider ON/OFF Animé » n’étant plus compatible avec Jeedom V3  j’ai mis en ligne un nouveau widget appelé : « Slider On Off »._**![programmation ](./Scenario-programmation-15.png)
+**_Édit : Le widget « Slider ON/OFF Animé » n’étant plus compatible avec Jeedom V3  j’ai mis en ligne un nouveau widget appelé : « Slider On Off »._**![programmation ](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-jeedom-virtuel-widgets/scenario-programmation-15)
 
 Ce widget n’est **pas indispensable pour le bon fonctionnement** de la planification d’événements, mais je l’utilise pour ma mise en forme.
 
@@ -186,7 +186,7 @@ Ce widget n’est **pas indispensable pour le bon fonctionnement** de la planifi
 - **Installer** le widget en cliquant sur « **Installer stable**« .
 - **Ouvrir** le widget et l’appliquer aux commandes « **On Off**« .
 
-![Planification d’événements dans Jeedom [virtuel et widget]](./Scenario-programmation-5-1024x749.png)
+![Planification d’événements dans Jeedom [virtuel et widget]](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-jeedom-virtuel-widgets/scenario-programmation-5-1024x749)
 
 ### Widget de la commande « Minuteur » du virtuel
 
@@ -196,7 +196,7 @@ Ce widget n’est **pas indispensable pour le bon fonctionnement** de la planifi
 - **Installer** le widget en cliquant sur « **Installer stable**« .
 - **Ouvrir** le widget et l’appliquer aux commandes « **Minuteur**« .
 
-![Planification d’événements dans Jeedom [virtuel et widget]](./Scenario-programmation-6.png)
+![Planification d’événements dans Jeedom [virtuel et widget]](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-jeedom-virtuel-widgets/scenario-programmation-6)
 
 _**Info : Ce n’est pas moi qui ai créé ces widgets, c’est un hasard si les deux sont développés par la même personne, merci à lui pour son travail.**_
 
@@ -210,7 +210,7 @@ Depuis le widget **« Horaires Type Time »** :
 - **Rechercher** les commandes action à l’aide des filtres si besoin.
 - **Cocher** les cases, à gauche des commandes.
 - **Valider**.
-- **Sauvegarder**.![Planification d’événements dans Jeedom [virtuel et widget]](./Scenario-programmation-7.png)
+- **Sauvegarder**.![Planification d’événements dans Jeedom [virtuel et widget]](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-jeedom-virtuel-widgets/scenario-programmation-7)
 
 ## Mise en forme Tableau du Virtuel dans Jeedom
 
@@ -230,13 +230,13 @@ Pour ne pas avoir le nom du virtuel, c’est un peu la même chose.
 - Décocher les cases en face de « Afficher le nom ».
 - Enregistrer.
 
-Normalement vous **aviez** ça : ![Planification d’événements dans Jeedom [virtuel et widget]](./Scenario-programmation-4.png)
+Normalement vous **aviez** ça : ![Planification d’événements dans Jeedom [virtuel et widget]](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-jeedom-virtuel-widgets/scenario-programmation-4)
 
-Et **maintenant** vous avez ça : ![Planification d’événements dans Jeedom [virtuel et widget]](./Scenario-programmation-8.png)
+Et **maintenant** vous avez ça : ![Planification d’événements dans Jeedom [virtuel et widget]](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-jeedom-virtuel-widgets/scenario-programmation-8)
 
 Nous allons faire en sorte **d’avoir** ça :
 
-![Planification d’événements dans Jeedom [virtuel et widget]](./Scenario-programmation-9-1.png)
+![Planification d’événements dans Jeedom [virtuel et widget]](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-jeedom-virtuel-widgets/scenario-programmation-9-1)
 
 - Aller dans « **Plugins**« .
 - Aller dans « **Programmation**« .
@@ -261,7 +261,7 @@ Nous allons faire en sorte **d’avoir** ça :
   - Permets de **régler la largueur** de la case à **110 pixels** et de **gérer la transparence**.
 - **Saisir** « Réveil » dans la **première** case du **tableau**. _(À remplacer par le nom de votre événement, Mode Matin, Mode journée…)_
 
-![Planification d’événements dans Jeedom [virtuel et widget]](./Scenario-programmation-10.png)
+![Planification d’événements dans Jeedom [virtuel et widget]](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-jeedom-virtuel-widgets/scenario-programmation-10)
 
 _**Info : Pour plus de détails sur le CSS,  je vous invite à regarder ce site :** [https://www.w3schools.com/css/default.asp](https://www.w3schools.com/css/default.asp)_
 
@@ -273,7 +273,7 @@ Il est par la suite facile **d’ajouter** plusieurs **événements** programmab
 
 On peut voir dans l’image plus bas que l’**on peut** programmer le **changement** automatique des **modes**, le **réveil** pour les parents, des rappels aux enfants pour les **taches de fin de journée**, des rappels pour **récupérer les enfants** à l’école et à la crèche… à vous d’imaginer la planification d’événements en fonction de vos besoins.
 
-![Planification d’événements dans Jeedom [virtuel et widget]](./Scenario-programmation-11.png)
+![Planification d’événements dans Jeedom [virtuel et widget]](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-jeedom-virtuel-widgets/scenario-programmation-11)
 
 On peut voir que **certains événements** n’ont pas de **minuteur** ou de **saisie les weekends**. Il suffit pour cela de **décocher** les cases « **Afficher** » des commandes du virtuel.
 

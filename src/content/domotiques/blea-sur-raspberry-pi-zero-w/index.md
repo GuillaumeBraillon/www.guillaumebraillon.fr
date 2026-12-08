@@ -40,7 +40,7 @@ thumbnail: RPIZeroW-0.jpg
 >
 > Les antennes BLEA permettent d’**augmenter la portée du bluetooth**, car cette dernière n’est que de quelques mètres. C’est un **défaut**, mais qui peut aussi être un **avantage** pour la **précision** lorsqu’on veut gérer la **présence** d’une personne avec un bracelet Mi-Band, par exemple.
 
-_Dans cet article je reprends des passages de l’article [Installation de Raspbian et Jeedom sur Raspberry](/jeedom-installation-de-raspbian-et-jeedom-sur-raspberry) en adaptant la configuration au Raspberry Zero W qui n’a pas de port ethernet._[![](./RPIZeroW-0-300x300.jpg)](http://amzn.to/2E6FQBq)
+_Dans cet article je reprends des passages de l’article [Installation de Raspbian et Jeedom sur Raspberry](/jeedom-installation-de-raspbian-et-jeedom-sur-raspberry) en adaptant la configuration au Raspberry Zero W qui n’a pas de port ethernet._[![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/blea-sur-raspberry-pi-zero-w/rpizerow-0-300x300)](http://amzn.to/2E6FQBq)
 
 ## Installation de Raspbian
 
@@ -91,9 +91,9 @@ Comme il n’y a **pas de port Ethernet** sur le Raspberry Pi Zero W, il faut po
 
 Vous n’avez rien à faire de particulier pour **démarrer**, si ce n’est de **mettre** la **carte SD** dans le **Raspberry** Pi.
 
-![](./IMG_20180205_174254-1.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/blea-sur-raspberry-pi-zero-w/img_20180205_174254-1)
 
-Si vous utilisez le **boîtier officiel**, il n’y a pas de fente pour la carte SD. Il faut donc l’installer **avant** de placer le raspberry dans le boîtier (Voir photo). Il suffit en suite de **clipser** la carte dans la partie rouge du boitier, **pas** besoin **d’outils**.![Raspberry Pi Zero W](./IMG_20180205_172326-1024x576.jpg)
+Si vous utilisez le **boîtier officiel**, il n’y a pas de fente pour la carte SD. Il faut donc l’installer **avant** de placer le raspberry dans le boîtier (Voir photo). Il suffit en suite de **clipser** la carte dans la partie rouge du boitier, **pas** besoin **d’outils**.![Raspberry Pi Zero W](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/blea-sur-raspberry-pi-zero-w/img_20180205_172326-1024x576)
 
 Pour finir, **brancher** l’alimentation électrique sur le **port USB Power**.
 
@@ -142,7 +142,7 @@ La configuration est la même pour les **autres modèles de Raspberry** disposan
 
 Pour **ajouter** une antenne **Blea** il faut bien sûr avoir installé le **plugin Blea**. Faites le si ce n’est pas déjà fait.
 
-![](./RPIZeroW-2.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/blea-sur-raspberry-pi-zero-w/rpizerow-2)
 
 - Aller dans : **Plugins / Protocol domotique / Bluetooth Advertisement.**
 - Cliquer sur : **Antennes.**
@@ -156,7 +156,7 @@ Pour **ajouter** une antenne **Blea** il faut bien sûr avoir installé le **plu
   - **Device** : *hci0.* C’est l’identifiant du bluetooth. Si vous avez un doute, taper « *hciconfig* » en SSH.
 - **Sauvegarder**.
 
-![](./RPIZeroW-1.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/blea-sur-raspberry-pi-zero-w/rpizerow-1)
 
 A ce niveau, l’antenne **Blea** est **créée** dans Jeedom, mais **pas** encore **active**.
 
@@ -180,13 +180,13 @@ Maintenant, il va falloir **envoyer** les fichiers et **installer** les **dépen
     running install_scriptsInstalling blescan script to /usr/local/binInstalling thingy52 script to /usr/local/binInstalling sensortag script to /usr/local/binEverything is successfullyinstalled!
     ```
 
-  - Si ce n’est pas le cas et que vous n’avez **pas** un message d’erreur, **patientez** encore, **fermez** la fenêtre et retournez dans « **Antennes** » et **recommencez** l’opération**.![](./RPIZeroW-5.png)**
+  - Si ce n’est pas le cas et que vous n’avez **pas** un message d’erreur, **patientez** encore, **fermez** la fenêtre et retournez dans « **Antennes** » et **recommencez** l’opération**.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/blea-sur-raspberry-pi-zero-w/rpizerow-5)**
   - Lorsque que vous avez le message « **`Everything is successfully installed!`** » vous pouvez continuer.
 
 - Cliquer sur : **Lancer**.
 - **Sauvegarder**.
-- Vous devriez voir apparaître la **date et l’heure** en face de « **Communication**« . N’hésitez pas à **fermer** et **rouvrir** la fenêtre, ou à cliquer sur **Sauvegarder** si besoin.![](./RPIZeroW-3.png)
-- Une fois que le **cœur** de votre antenne **bat**, c’est que ça **fonctionne !**![](./RPIZeroW-4.png)
+- Vous devriez voir apparaître la **date et l’heure** en face de « **Communication**« . N’hésitez pas à **fermer** et **rouvrir** la fenêtre, ou à cliquer sur **Sauvegarder** si besoin.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/blea-sur-raspberry-pi-zero-w/rpizerow-3)
+- Une fois que le **cœur** de votre antenne **bat**, c’est que ça **fonctionne !**![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/blea-sur-raspberry-pi-zero-w/rpizerow-4)
 
 ### Dépannage
 

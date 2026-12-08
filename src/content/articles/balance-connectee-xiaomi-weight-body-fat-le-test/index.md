@@ -21,7 +21,7 @@ thumbnail: IMG_20170619_190834-e1537304360187.jpg
 >
 > Le modèle **Weight Body Fat** remplace l’ancienne version **Smart Weight Scale** qui elle, ne proposait principalement que les mesures de poids et l’IMC.
 
-![](./IMG_20170619_190834.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/balance-connectee-xiaomi-weight-body-fat-le-test/img_20170619_190834)
 
 ## Présentation
 
@@ -44,7 +44,7 @@ La V1 compatible Jeedom est disponible sur [Amazon en Prime à 38 €](http://am
 J’ai reçu la balance dans une **boite en carton** blanche, avec la **photo de la balance** et le **logo MI**, le tout enveloppé dans du **papier bulle** et dans une **enveloppe** **matelassée**.
 Le **transport** s’est très bien passé, car il n’y avait **aucune** **marque** de **choc** sur la boite.
 
-![](./IMG_20170619_190459.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/balance-connectee-xiaomi-weight-body-fat-le-test/img_20170619_190459)
 
 La **boite** avait été **ouverte,** mais c’est parce que les **piles** ont été **retirées** pour le **transport**, conformément à la nouvelle **réglementation** du transport aérien.
 
@@ -58,7 +58,7 @@ Si c’est la **première fois** que vous vous connectez au **Mi Fit**, il vous 
 
 Vous allez maintenant pouvoir **associer** votre **balance** à **Mi-Fit**, **activez** le **bluetooth** si ce n’est pas déjà fait.
 
-1.  Aller dans le menu « **Profil** » puis dans la section « **Mes appareils** » cliquer sur « **\+ Ajouter un appareil**« .![](./Screenshot_20170619-192144.png)
+1.  Aller dans le menu « **Profil** » puis dans la section « **Mes appareils** » cliquer sur « **\+ Ajouter un appareil**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/balance-connectee-xiaomi-weight-body-fat-le-test/screenshot_20170619-192144)
 2.  Choisir « **Balance de graisse corporelle / Balance**« . Oui « **Body Fat** » ça veut dire « **Graisse Corporelle »** c’est pas très sexy comme nom, les anglicismes ça a du bon parfois.
 3.  Pour **Associer** la balance il suffit de **monter** **dessus** et l’application **Mi-Fit** va **automatiquement** la **reconnaître**.
 4.  Il vous est demandé de **choisir** **l’unité** de mesure, **Métrique** (Kg) chez nous en général, mais d’autres unités sont disponible.
@@ -75,18 +75,18 @@ Les **mesures** sont **récupérées** et **affichées** en direct sur l’appli
 
 On retrouve en haut de l’application les **informations** de **bases**.
 
-![](./Screenshot_20170622-235055.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/balance-connectee-xiaomi-weight-body-fat-le-test/screenshot_20170622-235055)
 
 - **Les profils** : Il est simple de passer d’un profil à l’autre en cliquant sur la photo et lorsqu’une personne monte sur la balance, elle est automatiquement reconnue.
 - **Le poids** : Sous forme de graphique, il suffit de faire glisser le doigt pour remonter dans le temps et voir les évolutions.
 
-Dans la partie basse, on trouve un **résumé** des différentes **mesures**, il suffit de **cliquer** sur l’une d’elles pour avoir **plus** de **détails** sous forme de **graphique** et **d’explications**.![](./Screenshot_20170622-235105.png)
+Dans la partie basse, on trouve un **résumé** des différentes **mesures**, il suffit de **cliquer** sur l’une d’elles pour avoir **plus** de **détails** sous forme de **graphique** et **d’explications**.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/balance-connectee-xiaomi-weight-body-fat-le-test/screenshot_20170622-235105)
 
 - **IMC** : L’indice de masse corporelle est une grandeur qui permet d’estimer la corpulence d’une personne, il se calcule en fonction de la taille et de la masse corporelle.
-- **Score Total** : L’application compile plusieurs éléments pour donner un score accompagné d’explications et de conseils pour comprendre et améliorer votre condition physique.![](./Screenshot_20170623-000119.png)
+- **Score Total** : L’application compile plusieurs éléments pour donner un score accompagné d’explications et de conseils pour comprendre et améliorer votre condition physique.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/balance-connectee-xiaomi-weight-body-fat-le-test/screenshot_20170623-000119)
 - **Graisse corporelle :** L’indice de masse grasse (IMG) est un indice, exprimé en pourcentage, permettant de juger de la proportion de tissus adipeux d’une personne adulte, qui rend compte de la disproportion entre la masse de graisse et celles des muscles.
 - **Muscle:** La masse musculaire indique le poids du muscle dans votre corps. La masse musculaire se compose de 3 types de muscles: muscle squelettique, lisse et cardiaque.
-- **Morphologie :** C’est la forme de votre corps en fonction de votre taux de graisse et de muscle.![](./Screenshot_20170623-004044.png)
+- **Morphologie :** C’est la forme de votre corps en fonction de votre taux de graisse et de muscle.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/balance-connectee-xiaomi-weight-body-fat-le-test/screenshot_20170623-004044)
 - **Eau :** La masse hydrique totale du corps représente la quantité totale de fluide dans le corps. Elle comprend l’eau intracellulaire et l’eau extracellulaire, c’est-à-dire la quantité d’eau contenue dans les cellules et les tissus.
 - **Métabolisme de base :** Le métabolisme de base (MB), ou métabolisme basal, correspond aux besoins énergétiques « incompressibles » de l’organisme, c’est-à-dire la dépense d’énergie minimum quotidienne permettant à l’organisme de survivre.
 - **Taux de graisse viscérale :** Le niveau de graisse viscérale représente la graisse accumulée dans l’espace des organes internes. Le niveau élevé de graisse viscérale augmentera le risque de maladie cardiaque, d’hypertension, d’hyperlipidémie et d’autres maladies chroniques.

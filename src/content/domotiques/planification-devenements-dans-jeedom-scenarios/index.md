@@ -64,7 +64,7 @@ Les déclencheurs programmation vont nous permettre de **programmer** les évén
 - Choisir une **heure d’exécution** par exemple **00:30** 00:30.
 - **Valider**
 
-Cette première commande va **exécuter** le **scénario** tous les **lundis matin à 0:30**, c’est à ce moment-là que les **événements** de la journée du lundi seront **programmés**. _Vous pouvez changer l’horaire si besoin, il faut juste que ce soit avant le premier événement._![](./Scenario-programmation-16.png)
+Cette première commande va **exécuter** le **scénario** tous les **lundis matin à 0:30**, c’est à ce moment-là que les **événements** de la journée du lundi seront **programmés**. _Vous pouvez changer l’horaire si besoin, il faut juste que ce soit avant le premier événement._![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-dans-jeedom-scenarios/scenario-programmation-16)
 
 Nous allons maintenant **ajouter** une seconde **commande Programmation,** pour **réinitialiser** les événements.
 
@@ -98,17 +98,17 @@ Il va donc falloir créer 2 commandes par événement et même **3 s’il y a un
 - Cliquer sur l’icône **Choisir une commande** de la première commande.
 - Rechercher votre **Virtuel Réveil**.
 - Sélectionner la commande **Etat**.
-- **Valider![](./Scenario-programmation-17.png)**
+- **Valider![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-dans-jeedom-scenarios/scenario-programmation-17)**
 - Cliquer sur l’icône **Choisir une commande** de la seconde commande.
 - Rechercher votre **Virtuel Réveil**.
 - Sélectionner la commande **Lundi**.
 - Cliquer sur l’icône **Choisir une commande** de la troisième commande.
 - Rechercher votre **Virtuel Réveil**.
-- Sélectionner la commande **Minuteur**.![](./Scenario-programmation-18.png)
+- Sélectionner la commande **Minuteur**.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-dans-jeedom-scenarios/scenario-programmation-18)
 
 _Info : J’utilise le système de déclencheur de scénario pour pouvoir, par la suite, facilement dupliquer le scénario pour chaque jour. On pourrait exécuter le scénario depuis les commandes actions du virtuel, mais il faudrait le faire pour chaque événement, pour chaque jour et pour chaque commande. Trop long et trop de risques d’erreurs._
 
-![](./Scenario-programmation-19.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-dans-jeedom-scenarios/scenario-programmation-19)
 
 Exemple pour une commande Action du Virtuel trop long et trop risqué.
 
@@ -138,7 +138,7 @@ Pour déplier le Sinon :
 
 ### Initialisation et variables
 
-![](./Scenario-programmation-20.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-dans-jeedom-scenarios/scenario-programmation-20)
 
 **ACTION remove_inat**
 
@@ -164,7 +164,7 @@ Le test important ici c’est ***#sjour# != « Lundi »*** qui **vérifie** l
 
 Par contre, si on est bien Lundi, alors on affecte les valeurs à des variables, pour les afficher dans un virtuel récapitulatif que je rafraîchis ensuite. Si vous ne souhaitez pas ce type de virtuel, vous pouvez laisser le *SINON* vide.
 
-![](./Scenario-programmation-24-1.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-dans-jeedom-scenarios/scenario-programmation-24-1)
 
 Virtuel récapitulatif journalier
 
@@ -172,13 +172,13 @@ Virtuel récapitulatif journalier
 
 Pour continuer notre exemple sur le réveil, je vais vous détailler le scénario. Mais pour un événement du genre Mode matin par exemple, c’est la même structure.
 
-![](./Scenario-programmation-22.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-dans-jeedom-scenarios/scenario-programmation-22)
 
 **SI str_replace(‘:’, »,#\[Appartement\]\[Virtuel Réveil\]\[Lundi\]#) != » » ET #\[Appartement\]\[Virtuel Réveil\]\[Etat\]# == 1  ALORS**
 
 Pour commencer, on vérifie qu’un horaire est bien saisi pour l’événement réveil du lundi. Cela permet de ne pas exécuter l’événement s’il n’y a pas d’horaire. Il suffit de cliquer sur la croix dans le widget pour supprimer les horaires. On vérifie aussi que l’événement réveil soit activé, c’est le bouton On/Off du virtuel.
 
-![](./Scenario-programmation-25.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-dans-jeedom-scenarios/scenario-programmation-25)
 
 **À (Hmm) « time_op(str_replace(‘:’, »,#\[Appartement\]\[Virtuel Réveil\]\[Lundi\]#),-#\[Appartement\]\[Virtuel Réveil\]\[Minuteur\]#) » FAIRE**
 
@@ -220,7 +220,7 @@ Il me faut donc :
 - Un minuteur me permettant de préciser combien de temps avant de partir je commencerai à avoir des rappels.
 - Il me faut 5 minutes pour aller de mon domicile à l’école. Il est possible d’utiliser un plugin comme Waze in Time pour rendre ce temps dynamique en fonction de votre distance avec l’école, mais nous n’en parlerons pas dans cet article pour ne pas trop le complexifier.
 
-![](./Scenario-programmation-23.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-dans-jeedom-scenarios/scenario-programmation-23)
 
 **SI str_replace(‘:’, »,#\[Appartement\]\[Virtuel Programmation Ecole\]\[Lundi\]#) != » » ET #\[Appartement\]\[Virtuel Programmation Ecole\]\[Etat\]# == 1 ALORS**
 
@@ -273,7 +273,7 @@ La technique pour dupliquer le scénario est très simple et très rapide, sous 
 - _**Je vous conseille de bien garder la même structure pour le nom des commandes (Lundi_action et Lundi) pour vous faciliter le travail lors de la duplication du scénario.**_
 
 C’est parti, vous avez vu la fonction **Dupliquer** en haut à droite des scénarios ? Et bien ce n’est **pas** là  ! la fonction **Exporter** ? Ce n’est **pas** là non plus !
-Nous allons plutôt utiliser la fonction Template.![](./Scenario-programmation-26.png)
+Nous allons plutôt utiliser la fonction Template.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-dans-jeedom-scenarios/scenario-programmation-26)
 
 La fonction exportée permet d’avoir le code du scénario. Ça pourrait être utile de faire la modification dans un éditeur de texte, mais il n’y a pas de fonction Importer, donc pas très utile, et la fonction dupliquer fait une copie identique du scénario et après il faut le parcourir et modifier chaque commande avec « Lundi » par « Mardi » et ça peut être très long si vous avez beaucoup d’événements.
 
@@ -286,7 +286,7 @@ Depuis votre scénario avec vos différents événements du jour, Lundi dans not
 - Cliquer sur le bouton +.
 - Le message : « Création du template réussie » devrait s’afficher.
 - Fermer la fenêtre « Template de scénario ».
-- Fermer le scénario Lundi.![](./Scenario-programmation-27.png)
+- Fermer le scénario Lundi.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-dans-jeedom-scenarios/scenario-programmation-27)
 
 À ce stade nous avons une copie de notre scénario du Lundi. Nous allons maintenant créer un nouveau scénario pour le Mardi.
 
@@ -303,7 +303,7 @@ Depuis votre scénario avec vos différents événements du jour, Lundi dans not
 - Cliquer sur D’accord lorsque vous aurez le message « Êtes-vous sûr de vouloir appliquer le template ? Cela écrasera votre scénario ».
 - Fermer la fenêtre « Template de scénario ».
 
-![](./Scenario-programmation-28.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-dans-jeedom-scenarios/scenario-programmation-28)
 
 On a presque fini, il reste quelques modifications à faire sur le scénario.
 
@@ -313,11 +313,11 @@ On a presque fini, il reste quelques modifications à faire sur le scénario.
   - Au passage on voit que Jeedom à bien remplacé les commandes Lundi par Mardi.
   - Sauvegarder.
 
-![](./Scenario-programmation-29.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-dans-jeedom-scenarios/scenario-programmation-29)
 
 - Dans l’onglet Scénario :
   - Modifier le Lundi par Mardi dans la première condition. `#sjour# != "Lundi"` en `#sjour# != "Mardi"`.
-  - Sauvegarder.![](./Scenario-programmation-30.png)
+  - Sauvegarder.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/planification-devenements-dans-jeedom-scenarios/scenario-programmation-30)
 
 Ça peut vous paraître un peu être long, car vous découvrez la technique, mais honnêtement, il faut moins de 30 secondes pour dupliquer un scénario même avec plus de 10 événements.
 

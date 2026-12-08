@@ -54,7 +54,7 @@ Pour la configuration de base suivez la doc du site [ICI](https://www.jeedom.co
 Pour commencer, j’ai créé des objets. C’est à dire les pieces de mon appartement (Salon, Chambre, SdeB, Cuisine…). Rien de plus simple il faut aller dans _**Outils / Objets/ Ajouter**_, saisir un nom, pour moi se sera ***Appartement*** et cliquer sur _**Sauvegarder**_.
 Recommencez la manipulation pour chacune des pieces de votre logement, avec juste une petite manipulation supplémentaire avant de cliquer sur ***Sauvegarder,***  il faut choisir un « ***Parent »*** . Un parent c’est pour savoir où se trouve la piece dans le logement.
 Pour moi le parent est toujours ***Appartement,*** mais pour une maison, on peut imaginer que la **_Maison_** est le parent du **_Rez-de-chaussée_** et du ***1er Etages***, que le **_RdC_** est le parents du **_Salon_** et que **_1er Etage_** est le parent de **_Chambre enfants, etc_**… vous avez compris le principe.
-![jeedom_objet](./jeedom_objet.jpg)
+![jeedom_objet](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-sur-pc-et-test-de-jeedom/jeedom_objet)
 
 ### Les plugins.
 
@@ -67,7 +67,7 @@ Donc, à vous de voir si vous préférez payer une box domotique, clé en main, 
 
 > Je n’utilise pas de plugins payant car je suis toujours dans une phase de test comparatif des différentes solutions domotiques.
 
-![jeedom_plugins](./jeedom_plugins-1.jpg)
+![jeedom_plugins](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-sur-pc-et-test-de-jeedom/jeedom_plugins-1)
 
 #### Liste des plugins Gratuits :
 
@@ -83,7 +83,7 @@ Ce sont les plugins que j’ai installé pour tester [Jeedom](http://amzn.to/2hK
 - [FreeboxOS](https://market.jeedom.fr/index.php?v=d&p=market&type=plugin&compatibility=DIY&status=stable&cost=free&timeState=popular&name=FreeboxOS&) : Permet de récupérer les informations disponibles sur votre Freebox Serveur.
 - [ImperiHome Standard System API](https://market.jeedom.fr/index.php?v=d&p=market&type=plugin&compatibility=DIY&status=stable&cost=free&timeState=popular&name=imperihome&) : Permet à Imperihome de piloter [Jeedom](http://amzn.to/2hKyeJM). Imperihome est une application gratuite disponible pour IOS et Android qui permet de contrôler vos systèmes domotiques et objets connectés. ~**4.00 € TTC.**~  **Gratuit.**
 
-#### ![jeedom_dashboard](./jeedom_dashboard.jpg)
+#### ![jeedom_dashboard](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-sur-pc-et-test-de-jeedom/jeedom_dashboard)
 
 #### Liste des plugins Payants :
 

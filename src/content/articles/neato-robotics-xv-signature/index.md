@@ -15,7 +15,7 @@ thumbnail: MG_1086.jpg
 
 > Cela fait quelques temps que je fais des recherches sur les aspirateurs robots et j’ai enfin jeté mon dévolu sur le [Neato Robotics XV signature](http://www.amazon.fr/gp/product/B00FN7Q79I/ref=as_li_tl?ie=UTF8&camp=1642&creative=19458&creativeASIN=B00FN7Q79I&linkCode=as2&tag=guilbraimespa-21&linkId=RHK2VDHJQBYMKZA5)![](http://ir-fr.amazon-adsystem.com/e/ir?t=guilbraimespa-21&l=as2&o=8&a=B00FN7Q79I), voilà comment j’ai fait mon choix et mon retour après quelques jours d’utilisation.
 
-![IMG_0211](./IMG_0211.jpg)
+![IMG_0211](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/neato-robotics-xv-signature/img_0211)
 
 - ### Les besoins.
 
@@ -66,7 +66,7 @@ Là il faut trouver l’emplacement pour la base de recharge avec, dans l’idé
 
 Une fois l’emplacement trouvé il faut le recharcher 12 heures, encore un peu frustré.
 
-![IMG_0212](./IMG_0212-1024x768.jpg)
+![IMG_0212](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/neato-robotics-xv-signature/img_0212-1024x768)
 
 J’en profite pour programmer les heures de nettoyage automatique. Un jeu d’enfant grâce à l’écran LCD.
 

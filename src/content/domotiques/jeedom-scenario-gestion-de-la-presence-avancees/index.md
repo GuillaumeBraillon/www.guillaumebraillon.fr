@@ -25,7 +25,7 @@ La gestion de la présence est une **fonction** très **intéressante** en **dom
 - _Lancer l’aspirateur robot lorsque l’on sort et le mettre en pause lorsque l’on rentre pour qu’il finisse lorsque l’on repart._
 - _Ouvrir la porte du garage et allumer les lumières lorsque l’on est en approche du logement._
 
-![Gestion de la présence avancées](./Scenario-Presence-2.png)
+![Gestion de la présence avancées](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-gestion-de-la-presence-avancees/scenario-presence-2)
 
 ## Les prérequis pour la gestion de la présence dans Jeedom
 
@@ -146,7 +146,7 @@ _**Info** : Je vous conseille de faire d’abord un scénario pour vous et une f
 
 ### Scénario : **\[Présent Membre\]**
 
-![Gestion de la présence avancées](./Scenario-Presence-1.png)
+![Gestion de la présence avancées](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-gestion-de-la-presence-avancees/scenario-presence-1)
 
 Le scénario sur l’image et un peu différent de celui de l’article.
 
@@ -202,7 +202,7 @@ La variable **« NbAbsMembre »** est mise à 0, elle sera utile dans le scén
 
 ### Scénario : **\[Absent Membre\]**
 
-![Gestion de la présence avancées](./Scenario-Presence-3.png)
+![Gestion de la présence avancées](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-gestion-de-la-presence-avancees/scenario-presence-3)
 
 Le scénario sur l’image et un peu différent de celui de l’article.
 
@@ -320,7 +320,7 @@ Théoriquement, on ne devrait jamais arriver ici, car le scénario déclencheur�
 
 ### Scénario : **\[\*\***Géolocalisation\*\* **Membre\]**
 
-![Gestion de la présence avancées](./Scenario-Presence-4-1.png)
+![Gestion de la présence avancées](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-gestion-de-la-presence-avancees/scenario-presence-4-1)
 
 Ce scénario permet de définir **l’éloignement** d’un membre par rapport au **logement.** C’est le test qui va **confirmer** l’absence **réelle** d’un membre, après le **bluetooth** et le **wifi**. Il va aussi indiquer à Jeedom qu’un **membre** est en **approche** du logement.
 
@@ -370,7 +370,7 @@ Si le membre est à une distance de plus de 150 mètres, alors on modifie l’é
 
 ### Scénario : **\[\*\***Scène Membre\]\*\*
 
-![Gestion de la présence avancées](./Scenario-Presence-5.png)
+![Gestion de la présence avancées](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-gestion-de-la-presence-avancees/scenario-presence-5)
 
 Ce scénario permet de lancer des actions personnalisées lors de la présence, ou de l’absence, d’un membre. Pour les actions communes à tout les membres, on utilisera le scénario [**\[Scène Famille\]**](#scène-famille).
 
@@ -428,7 +428,7 @@ Pour ce dernier exemple, on ne vérifie pas la présence d’un autre membre. L�
 
 ### Scénario : \[**Scène Famille\]**
 
-![Gestion de la présence avancées](./Scenario-Presence-6.png)
+![Gestion de la présence avancées](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-gestion-de-la-presence-avancees/scenario-presence-6)
 
 Ce scénario permet de lancer des actions en fonction de la présence, ou de l’absence, de tous les membres.
 
@@ -550,13 +550,13 @@ _Il faut faire bien attention de mettre les actions aux bons endroits, pour ne p
 
 ## Virtuels et Widgets Jeedom
 
-![](./Oneplus5-7.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-gestion-de-la-presence-avancees/oneplus5-7)
 
 Pour les virtuels et les widgets, c’est vraiment un choix personnel, en fonction de son design et de ce que l’on veut avoir comme informations sur le dashboard.
 
 ### Virtuel : \[Virtuel Présence Membre\]
 
-![Gestion de la présence avancées](./Scenario-Presence-7.png)
+![Gestion de la présence avancées](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-gestion-de-la-presence-avancees/scenario-presence-7)
 
 Vous avez vu tout au long des scénarios que le virtuel **\[Virtuel Présence Membre\]** est souvent utilisé. Il permet d’avoir **l’état de présence et de géolocalisation des membres.**
 

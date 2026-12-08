@@ -20,7 +20,7 @@ thumbnail: JPI.png
 > **Lien pour l’installation :[http://rulistaff.free.fr/JPI/fr.djul.JPI-0.958-minAPI19.apk](http://rulistaff.free.fr/JPI/fr.djul.JPI-0.958-minAPI19.apk).** Je vous invite à vérifier sur le [post Jeedom](https://www.jeedom.com/forum/viewtopic.php?f=27&t=18283&p=469610#p469388) si une nouvelle version est disponible. **\[datedermaj\]**
 > Du coup, je me suis dit que j’allais noter toutes les étapes qui m’auront permis de faire fonctionner JPI.
 
-![](./JPI.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-installation-et-configuration-de-jeedom-paw-interface/jpi)
 Les prérequis :
 
 - Avoir un telephone ou une tablette Android, avec un port pour carte SIM.
@@ -39,7 +39,7 @@ Les prérequis :
 
 - Lancer l’application en cliquant sur le bouton Play.
 
-![](./Screenshot_2017-02-27-19-43-43-169x300.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-installation-et-configuration-de-jeedom-paw-interface/screenshot_2017-02-27-19-43-43-169x300)
 
 ### Installation de Jeedom Paw Interface (JPI)
 
@@ -55,22 +55,22 @@ JPI va redémarrer automatiquement après le reboot.
 Quand l’installation est terminée, il faut configurer JPI depuis un ordinateur connecté sur le même réseau.
 
 - Aller sur **http://\[IP de l’appareil mobile\]:\[Port\]** (Normalement le port est 8080 sauf si vous l’avez changé lors de l’installation de PSA.)
-- Sélectionner : « **Jeedom Paw Interface**« .![](./JPI-1-300x119.png)
-- Se connecter avec « **Admin** » et « **Jeedom**« .![](./JPI-2-300x232.png)
-- Aller dans **Configuration, Réglages de base, Jeedom**.![Jeedom Paw Interface](./JPI-4.png)
+- Sélectionner : « **Jeedom Paw Interface**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-installation-et-configuration-de-jeedom-paw-interface/jpi-1-300x119)
+- Se connecter avec « **Admin** » et « **Jeedom**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-installation-et-configuration-de-jeedom-paw-interface/jpi-2-300x232)
+- Aller dans **Configuration, Réglages de base, Jeedom**.![Jeedom Paw Interface](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-installation-et-configuration-de-jeedom-paw-interface/jpi-4)
 - Saisir l’**IP, le Port et le répertoire de votre Jeedom**.
-- Saisir la **Clé API de Jeedom** que l’on retrouve sur Jeedom dans **Roue dentée, Configuration, Configuration générale**.![](./JPI-3-1024x263.png)
-- Il faut ensuite faire **Sauvegarder** dans JPI![](./JPI-5-1.png)
-- A ce stade, si je retourne sur la page d’accueil, je constate que Jeedom est passé à « **EN LIGNE »**.![](./JPI-6.png)
-- Retour dans **Configuration,** puis « **Mots clefs perso**« , et entrer son numéro de téléphone. C’est le numéro de son téléphone perso par exemple, mais pas celui de l’appareil mobile avec JPI.![](./JPI-7.png)
+- Saisir la **Clé API de Jeedom** que l’on retrouve sur Jeedom dans **Roue dentée, Configuration, Configuration générale**.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-installation-et-configuration-de-jeedom-paw-interface/jpi-3-1024x263)
+- Il faut ensuite faire **Sauvegarder** dans JPI![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-installation-et-configuration-de-jeedom-paw-interface/jpi-5-1)
+- A ce stade, si je retourne sur la page d’accueil, je constate que Jeedom est passé à « **EN LIGNE »**.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-installation-et-configuration-de-jeedom-paw-interface/jpi-6)
+- Retour dans **Configuration,** puis « **Mots clefs perso**« , et entrer son numéro de téléphone. C’est le numéro de son téléphone perso par exemple, mais pas celui de l’appareil mobile avec JPI.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-installation-et-configuration-de-jeedom-paw-interface/jpi-7)
 
 _**Info :** Malgré tout, mon numéro de téléphone n’était pas dans les numéros autorisé j’ai donc du l’ajouté dans « **Événement /Scénarios / Téléphonie / SMS entrant** » puis cliquer sur « **Ajouter un numéro** » et ajouter son numéro de téléphone._
-![](./paw-1.png)
-~Info : A ce stade, pour ma part, GSM  est toujours  OFFLINE, apparemment c’est un problème avec certains téléphones, mais qui n’empêche pas le bon fonctionnement de l’application. Source : [Forum Jeedom](https://www.jeedom.com/forum/viewtopic.php?f=27&t=18283&&start=1480#p444898).~![](./JPI-8.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-installation-et-configuration-de-jeedom-paw-interface/paw-1)
+~Info : A ce stade, pour ma part, GSM  est toujours  OFFLINE, apparemment c’est un problème avec certains téléphones, mais qui n’empêche pas le bon fonctionnement de l’application. Source : [Forum Jeedom](https://www.jeedom.com/forum/viewtopic.php?f=27&t=18283&&start=1480#p444898).~![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-installation-et-configuration-de-jeedom-paw-interface/jpi-8)
 
 ## Test de fonctionnement avec Interactions.
 
 Pour voir si ça fonctionne, rien de plus simple. Envoyez depuis votre mobile un message à l’appareil qui contient JPI. Si vous avez des interactions configurées, vous pouvez envoyer une phrase clé, sinon, envoyez juste « test » et vous devriez avoir un message en retour « Jeedom: Désolé je ne comprends pas la demande ».
-![](./screenshot-36-576x1024.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-installation-et-configuration-de-jeedom-paw-interface/screenshot-36-576x1024)
 
 ## Conclusion

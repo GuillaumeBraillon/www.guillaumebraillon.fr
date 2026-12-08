@@ -34,7 +34,7 @@ Retrouvez les **lampes de chevet Xiaomi Yeelight et Mijia** ici : [Lampes de ch
 
 Le scénario sera déclenché lors de la **détection d’un mouvement**. À ce moment-là, on vérifie l’**état des lumières** et la présence d’un **mouvement**. Si les lumières sont éteintes et qu’un mouvement est détecté, **on** les **allume** puis on programme une **minuterie de 10 minutes**. Au bout de ces 10 minutes on **relance la vérification** de l’état des lumières et des mouvements. S’il y a des **mouvements** on repart pour **10 minutes**, s’il n’y en a **pas on éteint**. Voilà le principe de base que nous allons voir dans ce tutoriel.
 
-![Gestion des lumières dans Jeedom](./Gestion-automatique-des-lumieres-dans-Jeedom.png)
+![Gestion des lumières dans Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/gestion-des-lumieres-dans-jeedom/gestion-automatique-des-lumieres-dans-jeedom)
 
 Gestion des lumières dans Jeedom
 
@@ -245,15 +245,15 @@ Si vous avez suivi le tutoriel **« [Réglage automatique des lumières et des 
 
 Grâce à cela, vous pourrez avoir un **délai réduit** pour la **nuit** puis **plus élevé** le **matin** ou le **soir**.
 
-![Gestion des lumières dans Jeedom](./Gestion-automatique-des-lumieres-dans-Jeedom.png)
+![Gestion des lumières dans Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/gestion-des-lumieres-dans-jeedom/gestion-automatique-des-lumieres-dans-jeedom)
 
 Gestion des lumières dans Jeedom
 
-![Gestion des lumières dans Jeedom exemple complexe](./Gestion-des-lumieres-dans-Jeedom-exemple-complexe.png)
+![Gestion des lumières dans Jeedom exemple complexe](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/gestion-des-lumieres-dans-jeedom/gestion-des-lumieres-dans-jeedom-exemple-complexe)
 
 Exemple Gestion des lumières du Salon
 
-![Gestion automatique des lumières dans Jeedom](./Gestion-automatique-des-lumieres-dans-Jeedom-1.png)
+![Gestion automatique des lumières dans Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/gestion-des-lumieres-dans-jeedom/gestion-automatique-des-lumieres-dans-jeedom-1)
 
 Exemple de virtuel de Gestion des lumières
 

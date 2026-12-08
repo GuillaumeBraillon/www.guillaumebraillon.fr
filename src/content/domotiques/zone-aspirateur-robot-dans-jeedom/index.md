@@ -32,11 +32,11 @@ Grâce à **une carte représentant votre logement**, mais aussi grâce à Googl
 
 Le virtuel contient **les commandes** pour chacune **des zones** que vous aurez prédéfinies. Deux commandes, **« Base Horizontale »** et **« Base Verticale »** permettent de définir l’emplacement de la base de chargement. Deux commandes **« Test Horizontal »** et **« Test Vertical »** permettent de tester l’exactitude des valeurs lors de la création des zones. Une commande **«** **rotation_map »** qui permet d’ajuster l’orientation des zones en cas de recréation de la carte dans Mi-Home. 
 
-![Zone Aspirateur Robot dans Jeedom](./Zone-Aspirateur-Robot-19.png)
+![Zone Aspirateur Robot dans Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/zone-aspirateur-robot-dans-jeedom/zone-aspirateur-robot-19)
 
 Virtuel Zone Aspirateur Robot (Avant mise en forme)
 
-![Zone Aspirateur Robot dans Jeedom](./Zone-Aspirateur-Robot-1.png)
+![Zone Aspirateur Robot dans Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/zone-aspirateur-robot-dans-jeedom/zone-aspirateur-robot-1)
 
 Virtuel Zone Aspirateur Robot (Après mise en forme)
 
@@ -47,7 +47,7 @@ Virtuel Zone Aspirateur Robot (Après mise en forme)
 - Sélectionner un Objet parent, une Catégorie et cocher Activer & Visible.
 - **Sauvegarder.**
 
-![Virtuel Zone Aspirateur Robot dans Jeedom](./Zone-Aspirateur-Robot-20.png)
+![Virtuel Zone Aspirateur Robot dans Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/zone-aspirateur-robot-dans-jeedom/zone-aspirateur-robot-20)
 
 Virtuel Zone Aspirateur Robot dans Jeedom
 
@@ -65,7 +65,7 @@ Virtuel Zone Aspirateur Robot dans Jeedom
 - Sélectionner le Sous-Type : **« Autre »** pour la commande info **« Zone ».**
 - **Sauvegarder.**
 
-![Virtuel Zone Aspirateur Robot dans Jeedom](./Zone-Aspirateur-Robot-4.png)
+![Virtuel Zone Aspirateur Robot dans Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/zone-aspirateur-robot-dans-jeedom/zone-aspirateur-robot-4)
 
 Création des Zones
 
@@ -84,7 +84,7 @@ La commande info **«Zone**», correspond à la **zone sélectionnée pour le ne
   - Dans Min Max, saisir **« 0 »** et **« 360 ».**
 - **Sauvegarder.**
 
-![Virtuel Zone Aspirateur Robot dans Jeedom](./Zone-Aspirateur-Robot-5.png)
+![Virtuel Zone Aspirateur Robot dans Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/zone-aspirateur-robot-dans-jeedom/zone-aspirateur-robot-5)
 
 Rotation de la carte
 
@@ -108,7 +108,7 @@ La commande info **« rotation-map »** correspond à **l’angle de rotation 
 - Sélectionner les Sous-Types : **« Autre ».**
 - **Sauvegarder.**
 
-![Virtuel Zone Aspirateur Robot dans Jeedom](./Zone-Aspirateur-Robot-6.png)
+![Virtuel Zone Aspirateur Robot dans Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/zone-aspirateur-robot-dans-jeedom/zone-aspirateur-robot-6)
 
 Testeur de coordonnées
 
@@ -127,7 +127,7 @@ Les commandes action **« Test Horizontal »** et **« Test Vertical »** pe
 - Sélectionner les Sous-Types : **« Autre ».**
 - **Sauvegarder.**
 
-![Virtuel Zone Aspirateur Robot dans Jeedom](./Zone-Aspirateur-Robot-7.png)
+![Virtuel Zone Aspirateur Robot dans Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/zone-aspirateur-robot-dans-jeedom/zone-aspirateur-robot-7)
 
 Commandes pour la base de chargement
 
@@ -179,7 +179,7 @@ SINON
 Action : event Commande : #[Appartement][Home Capteurs][Etat_Aspirateur]# Valeur : 0
 ```
 
-![Virtuel Zone Aspirateur Robot dans Jeedom](./Zone-Aspirateur-Robot-8.png)
+![Virtuel Zone Aspirateur Robot dans Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/zone-aspirateur-robot-dans-jeedom/zone-aspirateur-robot-8)
 
 Tableau avec la majorité des statuts des l'aspirateurs robot Xiaomi
 
@@ -197,11 +197,11 @@ Cette fonction permet de **convertir les distances en centimètres** que vous au
 
 Par exemple, je veux que l’aspirateur aille vers la poubelle pour vider le bac à poussières. (_Cette bonne idée vient de [Sarakha63](http://sarakha63-domotique.fr/piloter-votre-aspirateur-xiaomi-zone-par-zone-meme-apres-une-rotation-de-la-carte/).)_
 
-![Zone Aspirateur Robot dans Jeedom](./Zone-Aspirateur-Robot-9.jpg)
+![Zone Aspirateur Robot dans Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/zone-aspirateur-robot-dans-jeedom/zone-aspirateur-robot-9)
 
 Je dois donc parcourir **250 cm horizontalement** et **200 cm verticalement** dans le cas où, le point se situe à **droite** et en **haut** de la **base de chargement**.
 
-![Zone Aspirateur Robot dans Jeedom](./Zone-Aspirateur-Robot-10.jpg)
+![Zone Aspirateur Robot dans Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/zone-aspirateur-robot-dans-jeedom/zone-aspirateur-robot-10)
 
 Dans le cas où le point se situe à **gauche** et en **haut** de la **base de chargement,** il aurait fallu parcourir – **250 cm horizontalement** et **200 cm verticalement.**
 
@@ -239,7 +239,7 @@ Cette fonction a le même but que la précédente sauf cette fois-ci nous aurons
 
 Par exemple, je veux que l’aspirateur aille nettoyer la zone sous la table de la cuisine (le rectangle rouge). On voit bien que pour le point en bas à gauche la valeur verticale est négative, car, sous la base de chargement.
 
-![Zone Aspirateur Robot dans Jeedom](./Zone-Aspirateur-Robot-11.jpg)
+![Zone Aspirateur Robot dans Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/zone-aspirateur-robot-dans-jeedom/zone-aspirateur-robot-11)
 
 ```
 function CleanZone($Bgx,$BGy,$HDx,$HDy,$baseH,$baseV,$Q) {
@@ -276,7 +276,7 @@ La fonction va renvoyer les **coordonnées pour le point en bas à gauche et le 
 
 (1 comme valeur par défaut modifiable plus bas si besoin.)
 
-![Zone Aspirateur Robot dans Jeedom](./Zone-Aspirateur-Robot-12.png)
+![Zone Aspirateur Robot dans Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/zone-aspirateur-robot-dans-jeedom/zone-aspirateur-robot-12)
 
 Scénario Zone Aspirateur Robot dans Jeedom, les fonctions.
 
@@ -319,7 +319,7 @@ $scénario->setData('zone',$zone);
 
 Pour finir le formatage, on met la valeur de la **zone en minuscule** puis on l’**enregistre** dans la **variable zone**.
 
-![Zone Aspirateur Robot dans Jeedom](./Zone-Aspirateur-Robot-21.png)
+![Zone Aspirateur Robot dans Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/zone-aspirateur-robot-dans-jeedom/zone-aspirateur-robot-21)
 
 Scénario Zone Aspirateur Robot dans Jeedom, le formatage.
 
@@ -398,7 +398,7 @@ Ce test permet de vérifier si la **zone** est égale à **« aucune »** ou �
 
 À ce stade, votre **scénario** est déjà **fonctionnel** pour la partie testeur de coordonnées, sous réserve que vous ayez **rempli** les valeurs **TestV** et **TestH** ainsi que **BaseH** et **BaseV** dans le virtuel.
 
-![Zone Aspirateur Robot dans Jeedom](./Zone-Aspirateur-Robot-22-1.png)
+![Zone Aspirateur Robot dans Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/zone-aspirateur-robot-dans-jeedom/zone-aspirateur-robot-22-1)
 
 Scénario Zone Aspirateur Robot dans Jeedom, testeur de coordonnées.
 
@@ -488,7 +488,7 @@ Action: stop;
 
 Pour finir on **stop le scénario** après l’exécution de la commande.
 
-![Zone Aspirateur Robot dans Jeedom](./Zone-Aspirateur-Robot-13.png)
+![Zone Aspirateur Robot dans Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/zone-aspirateur-robot-dans-jeedom/zone-aspirateur-robot-13)
 
 Scénario Zone Aspirateur Robot dans Jeedom, nettoyage ciblé.
 
@@ -608,7 +608,7 @@ Action: stop;
 
 Pour finir on **stoppe le scénario** après l’exécution de la commande.
 
-![Zone Aspirateur Robot dans Jeedom](./Zone-Aspirateur-Robot-14.png)
+![Zone Aspirateur Robot dans Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/zone-aspirateur-robot-dans-jeedom/zone-aspirateur-robot-14)
 
 Scénario Zone Aspirateur Robot dans Jeedom, nettoyage par zones.
 
@@ -679,7 +679,7 @@ Pour créer la carte, j’ai fait une copie d’écran de la carte générée pa
 
 Maintenant, il suffit de cliquer sur les zones pour démarrer le nettoyage dans la zone voulue. Vous pouvez aussi ajouter des commandes depuis le virtuel ou l’équipement Xiaomi en faisant clic droit puis **« Ajouter équipement »** ou **« Ajouter commande ».**
 
-![Zone Aspirateur Robot dans Jeedom](./Zone-Aspirateur-Robot-1-e1564579439609.png)
+![Zone Aspirateur Robot dans Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/zone-aspirateur-robot-dans-jeedom/zone-aspirateur-robot-1-e1564579439609)
 
 Virtuel Zone Aspirateur Robot (Après mise en forme)
 

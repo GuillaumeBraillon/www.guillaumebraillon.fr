@@ -68,11 +68,11 @@ thumbnail: IMG_20180302_123644.jpg
 
 <table id="bonplans"><tbody><tr><td colspan="2" height="20"><em><strong>Mijia Xiaomi Action cam 4k</strong></em></td></tr><tr><td width="240"><img decoding="async" src="./1522435820865527555.jpg" alt="https://www.gearbest.com/action cameras/pp_1175230.html?lkid=10415546" width="350"></td><td align="left" valign="top"><strong>En ce moment à : <span class="goodsIntro_price js-currency js-panelIntroPrice" data-currency="115.01">100.06</span>&nbsp;€</strong><p></p><p><strong>informations complémentaires :</strong></p><p>International Edition.</p></td></tr></tbody></table>
 
-![](./IMG_20180302_123644.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-action-cam-4k-en-francais/img_20180302_123644)
 
 _**Mijia Xiaomi Action cam 4k**_
 
-![](./IMG_20180302_123738.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-action-cam-4k-en-francais/img_20180302_123738)
 
 Étui étanche de plongée (45 m).
 
@@ -84,21 +84,21 @@ _**Une autre solution, passez par** [Amazon](http://amzn.to/2FR8Zy5) **car le 
 
 Comme toujours, la **qualité** des articles Xiaomi se retrouve dans les **emballages** qui sont toujours très **épurés**, **soignés** tout en **protégeant** très bien les produits.
 
-![](./IMG_20180302_123515-1024x576.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-action-cam-4k-en-francais/img_20180302_123515-1024x576)
 
 Par contre, pour le **caisson** **étanche**, on voit tout de suite que ce n’est **pas** du Xiaomi…
 
-![](./IMG_20180302_123442-1024x576.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-action-cam-4k-en-francais/img_20180302_123442-1024x576)
 
 A gauche l’emballage du caisson étanche, à droite la camera Xiaomi Mijia 4k.
 
 Caché **sous la** **caméra**, on retrouve la batterie, un câble USB et un manuel en chinois et anglais.
 
-![](./IMG_20180302_123620-1024x576.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-action-cam-4k-en-francais/img_20180302_123620-1024x576)
 
 C’est à ce moment là qu’on se rend compte de la **petitesse** de la caméra et aussi, de la **taille de l’écran** qui remplit presque complètement le dos de la camera.
 
-![](./IMG_20180302_123653-1024x576.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-action-cam-4k-en-francais/img_20180302_123653-1024x576)
 
 Le **bouton** sur le **dessus** permet **d’allumer** et **d’éteindre** la caméra (appui prolongé), mais aussi de **démarrer** l’enregistrement **vidéo,** ou de **prendre** une **photo** (appui bref).
 
@@ -110,23 +110,23 @@ Un **haut-parleur** se trouve sur le dessus (6 petits trous) pour diffuser le so
 
 Au dessous, il y a une **trappe** pour la **batterie** et l’emplacement pour la **carte** micro SD. On retrouve aussi le **pas de vis** pour trépied **1/4 de pouce**.
 
-![](./IMG_20180302_123843-1024x576.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-action-cam-4k-en-francais/img_20180302_123843-1024x576)
 
 Concernant la batterie, **attention** de ne pas **arracher** la **petite lamelle se trouvant sur le dessus**. Elle permettra de **retirer** facilement la batterie de son logement.
 
-![](./IMG_20180302_123933-1024x576.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-action-cam-4k-en-francais/img_20180302_123933-1024x576)
 
 Xiaomi conseille de mettre une **carte micro SD UHS-3 (min 30Mo/s)**. Les cartes doivent avoir une capacité de **16 Go à 64 Go**.
 
-![](./IMG_20180302_124122.jpg) ![](./IMG_20180302_124142-1024x576.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-action-cam-4k-en-francais/img_20180302_124122) ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-action-cam-4k-en-francais/img_20180302_124142-1024x576)
 
 **_Conseil :_** _Mieux vaut avoir plusieurs cartes de 32 ou 64 Go, car en cas de plantage, vous perdez moins d’images._
 
 Il existe des **étuis** pour cartes mémoire à moins de **10 €** sur [Amazon.](http://amzn.to/2oSWMB5)
 
-[![](./91QP3-xtkkL._SL1500_.jpg)](http://amzn.to/2oSWMB5)
+[![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-action-cam-4k-en-francais/91qp3-xtkkl._sl1500_)](http://amzn.to/2oSWMB5)
 Ou au **format carte de crédit**, aussi sur [Amazon](http://amzn.to/2FfajJR).
-[![](./610O85IAgWL._SL1000_.jpg)](http://amzn.to/2FfajJR)
+[![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-action-cam-4k-en-francais/610o85iagwl._sl1000_)](http://amzn.to/2FfajJR)
 
 ## L’application Mi-home
 
@@ -138,7 +138,7 @@ Sur la caméra :
 - Cliquez sur l’**icone Wifi** pour **l’activer**.
 - Sur l’écran de la caméra, le **nom** et le **mot de passe** apparaîtront.
 
-![](./IMG_20180302_124635.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-action-cam-4k-en-francais/img_20180302_124635)
 
 **Depuis** votre **smartphone** :
 
@@ -147,39 +147,39 @@ Sur la caméra :
 - **Cliquer** sur le **\+ en haut à droite.**
 - Rechercher et sélectionner « **Mi Action Camer…** » dans la liste.
 
-![](./Screenshot_20180302-124405.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-action-cam-4k-en-francais/screenshot_20180302-124405)
 
 - Cliquer sur « **ADD**« .
 
-![](./Screenshot_20180302-124412.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-action-cam-4k-en-francais/screenshot_20180302-124412)
 
 - La recherche est en cours.
 
-![](./Screenshot_20180302-124422.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-action-cam-4k-en-francais/screenshot_20180302-124422)
 
-Cliquer sur « **Connect to camera**« .![](./Screenshot_20180302-124432.jpg)
+Cliquer sur « **Connect to camera**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-action-cam-4k-en-francais/screenshot_20180302-124432)
 
 - **Attendre** la recherche du Wifi (de la caméra).
 
-![](./Screenshot_20180302-124531.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-action-cam-4k-en-francais/screenshot_20180302-124531)
 
 - **Sélectionner** la caméra.
 
-![](./Screenshot_20180302-124615.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-action-cam-4k-en-francais/screenshot_20180302-124615)
 
 - Saisir le **mot de passe** noté sur **l’écran** de la **caméra**.
 
-![](./Screenshot_20180302-124621.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-action-cam-4k-en-francais/screenshot_20180302-124621)
 
 - **Patienter** le temps de la connexion.
 
-![](./Screenshot_20180302-124658.jpg)Et voilà, vous pouvez **contrôler** votre caméra **depuis** votre **smartphone**, très pratique si vous fixez votre caméra à un endroit peu accessible.
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-action-cam-4k-en-francais/screenshot_20180302-124658)Et voilà, vous pouvez **contrôler** votre caméra **depuis** votre **smartphone**, très pratique si vous fixez votre caméra à un endroit peu accessible.
 
 Il n’est **pas** nécessaire de faire cette **manipulation** à chaque fois que vous voulez **connecter** votre **caméra** au **téléphone**. Par la suite, il suffira de cliquer, depuis l’**application Mi Home,** sur l’icone « **Nearby** » du menu de gauche et de **sélectionner** la caméra.
 
 _**Conseil** : N’activer le wifi de la caméra que si vous en avez besoin, car c’est très gourmand en batterie._
 
-![](./Screenshot_20180302-124715.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-action-cam-4k-en-francais/screenshot_20180302-124715)
 
 Après avoir **connecté** votre **téléphone** et votre **caméra**, vous accédez à l’écran de visualisation en **direct**. En haut à droite (icône ronde), vous accédez aux **paramètres** de l’appareil.
 

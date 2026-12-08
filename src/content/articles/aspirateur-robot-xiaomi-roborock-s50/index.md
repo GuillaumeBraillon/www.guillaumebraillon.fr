@@ -25,33 +25,33 @@ thumbnail: IMG_20180515_011702-e1537304240548.png
 
 ## Le déballage de l’aspirateur Robot Xiaomi Roborock S50
 
-![Aspirateur Robot Xiaomi Roborock S50](./IMG_20180514_155450.jpg)
+![Aspirateur Robot Xiaomi Roborock S50](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-roborock-s50/img_20180514_155450)
 
 L’aspirateur Robot Xiaomi Roborock S50 est envoyé dans un carton simple mais suffisamment épais pour amortir les chocs.
 
-![Aspirateur Robot Xiaomi Roborock S50](./IMG_20180514_155918.jpg)
+![Aspirateur Robot Xiaomi Roborock S50](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-roborock-s50/img_20180514_155918)
 
 A l’intérieur, il y a un second carton, avec la marque et la photo de l’aspirateur Robot Xiaomi Roborock S50. Aucune trace de la marque Xiaomi. Seulement Roborock.
 
-![Aspirateur Robot Xiaomi Roborock S50](./IMG_20180514_160231.jpg)
+![Aspirateur Robot Xiaomi Roborock S50](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-roborock-s50/img_20180514_160231)
 
 L’aspirateur est fourni avec une base de chargement (beaucoup plus petite que la V1). Un manuel d’utilisation, en Anglais. Un filtre supplémentaire. Un cordon électrique avec une prise au format Européen. C’est un cordon standard que vous pouvez facilement changer si vous n’achetez pas la version Europe. Un bac à eau avec 2 éponges. Des buses de rechange pour le système de nettoyage humide et une plaque de protection qui se fixe devant la base de chargement, surement pour protéger les éponges.
 
-![Aspirateur Robot Xiaomi Roborock S50](./IMG_20180514_164001.jpg)
+![Aspirateur Robot Xiaomi Roborock S50](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-roborock-s50/img_20180514_164001)
 
 Le bac à poussières est sous le capot. Il est plus petit que sur le Mi-robot V1. Un peigne de nettoyage de la brosse est fournis et se loge à coté du bac à poussière.
 
-![Aspirateur Robot Xiaomi Roborock S50](./IMG_20180514_164053.jpg)
+![Aspirateur Robot Xiaomi Roborock S50](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-roborock-s50/img_20180514_164053)
 
 Les 2 éponges pour le système de nettoyage humide. Elles se fixent au bac à eau par un système de glissière et de scratch.
 
-![Aspirateur Robot Xiaomi Roborock S50](./IMG_20180515_011702.png)
+![Aspirateur Robot Xiaomi Roborock S50](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-roborock-s50/img_20180515_011702)
 
 L’aspirateur Robot Xiaomi Roborock S50 sur sa station de recharge, avec la protection ventousé au sol.
 
 ## Utilisation de l’aspirateur Robot Xiaomi Roborock S50.
 
-Il est possible de **contrôler** l’aspirateur sans l’aide de l’application Mi-Home, **grâce aux trois boutons de contrôle** situés sur le dessus :![](./IMG_20180514_210659.jpg)
+Il est possible de **contrôler** l’aspirateur sans l’aide de l’application Mi-Home, **grâce aux trois boutons de contrôle** situés sur le dessus :![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-roborock-s50/img_20180514_210659)
 
 - **Bouton Spot cleaning :** 
   - Appuie court : Nettoyage d’une zone ciblée.
@@ -78,12 +78,12 @@ Pour finir le _Roborock_ dispose de **notifications** audio indiquant son état
 
 - **Arrêter ou démarrer** le nettoyage.
 - **Retour** à la station de recharge.
-- Nettoyage d’une **zone ciblée** autour de l’aspirateur.**![](./Screenshot_20180514-213747.jpg)**
+- Nettoyage d’une **zone ciblée** autour de l’aspirateur.**![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-roborock-s50/screenshot_20180514-213747)**
 - **Cartographie** du logement avec le tracé de nettoyage, le temps et la superficie nettoyée.
 - **Sélectionner** une ou plusieurs **zones** spécifiques à nettoyer, sur la **carte** du logement.
-- **Nettoyer** **plusieurs** **fois** les zones sélectionnées.![Aspirateur Robot Xiaomi Roborock S50](./Screenshot_20180514-213820.jpg)
+- **Nettoyer** **plusieurs** **fois** les zones sélectionnées.![Aspirateur Robot Xiaomi Roborock S50](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-roborock-s50/screenshot_20180514-213820)
 - Réglage de la **puissance** de nettoyage (Calme, Intermédiaire, Turbo, Vitesse maximum).
-- **Nettoyage** avec option **serpillère**.![Aspirateur Robot Xiaomi Roborock S50 Jeedom](./Screenshot_20180514-213729.jpg)
+- **Nettoyage** avec option **serpillère**.![Aspirateur Robot Xiaomi Roborock S50 Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-roborock-s50/screenshot_20180514-213729)
 - **Programmation** du nettoyage, unique ou répété (jours de la semaine, weekend ou personnalisé), avec choix de la puissance.
 - Mode « **Ne pas déranger** » pour autoriser le nettoyage et les notifications audio seulement à certaines heures.
 - **Notifications** push de début et de fin de nettoyage, ainsi que l’état et les alertes (bloqué, station non trouvée, nettoyage des capteurs…).
@@ -101,7 +101,7 @@ Il est maintenant possible d’avoir les **notifications vocales en Français,**
 - **Voice pack**
 - Cliquer sur **Use** en face de **Français**.
 
-![](./Screenshot_20180804-133941.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-roborock-s50/screenshot_20180804-133941)
 
 Rien de plus simple et maintenant votre **aspirateur** vous **préviendra** en **Français** pour vider le bac à poussières, nettoyage en cours, retour à la base de recharge…
 
@@ -114,9 +114,9 @@ L’aspirateur **fonctionne** avec l’application **Mi-Home**. N’hésitez pa
 - Cliquez sur « **Scan** » et attendre que l’aspirateur soit **détecté**.
   - Si vous ne voyez pas l’aspirateur cliquer sur « **Add manually** » et sélectionner « **Roborock Vacuum**« .
   - Si vous ne voyez toujours pas l’aspirateur, vous pouvez **réinitialiser le wifi en appuyant 3 secondes sur les boutons « Spot cleaning » et « Recharge »**.
-  - ![Aspirateur Robot Xiaomi Roborock S50 Jeedom](./Screenshot_20170824-224601-576x1024.png)
+  - ![Aspirateur Robot Xiaomi Roborock S50 Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-roborock-s50/screenshot_20170824-224601-576x1024)
   - Une fois l’aspirateur **trouvé**, vous pouvez **l’ajouter** à la liste des appareils connectés.
-  - Il faudra, bien sûr, **choisir** votre réseau **wifi** et saisir le **mot de passe** pour qu’il se **connecte** à votre réseau local.![Aspirateur Robot Xiaomi Roborock S50 Jeedom](./Screenshot_20180514-183043.png)
+  - Il faudra, bien sûr, **choisir** votre réseau **wifi** et saisir le **mot de passe** pour qu’il se **connecte** à votre réseau local.![Aspirateur Robot Xiaomi Roborock S50 Jeedom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-roborock-s50/screenshot_20180514-183043)
 
 ## Conclusion
 

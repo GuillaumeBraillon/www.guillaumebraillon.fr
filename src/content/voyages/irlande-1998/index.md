@@ -28,7 +28,7 @@ On reste sur le pont presque jusqu'à la nuit, avant de s'approcher du restauran
 
 Promenade digestive à tous les ponts du bateau pour repérer les secteurs sympas et notamment le bar avec sa salle de spectacle, où nous allons très vite nous installer pour un premier contact avec la musique et les danses irlandaises. On ne voit pas la nuit qui avance, et décidons d'aller dormir un peu, vers 2h30 du matin.
 
-![Trajet du 3 septembre 1998](./map1.png)
+![Trajet du 3 septembre 1998](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/voyages/irlande-1998/map1)
 
 ## Vendredi 4 Septembre 1998
 
@@ -60,7 +60,7 @@ Et hop, une bonne nuit là-dessus dans notre petite maison.
 
 > Un bon souvenir.
 
-![Trajet du 4 septembre 1998](./map2.png)
+![Trajet du 4 septembre 1998](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/voyages/irlande-1998/map2)
 
 ## Samedi 5 Septembre 1998
 
@@ -78,7 +78,7 @@ Direction SKIBBEREEN, BALLYDEHOB, TOORMORE, BANTRY, puis arrivée à GLENGARRIFF
 
 Pour le dîner, on décide de retourner vers BANTRY, où on choisit un petit restaurant sympa dans cette belle petite ville. On découvre alors **l'Irish stew**, excellente spécialité irlandaise. Très bien. Retour au B&B où nous passons une très bonne nuit malgré le vent et la pluie à l'extérieur, que l'on trouve quand même particulièrement forts.
 
-![Trajet du 5 septembre 1998](./map3.png)
+![Trajet du 5 septembre 1998](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/voyages/irlande-1998/map3)
 
 ## Dimanche 6 Septembre 1998
 
@@ -102,7 +102,7 @@ Nous dînons dans un pub où je m'offre une bonne **Guinness**.
 
 L'ambiance n'étant pas au top, nous rentrons à notre Youth Hostel pour nous coucher de bonne heure.
 
-![Trajet du 6 septembre 1998](./map4.png)
+![Trajet du 6 septembre 1998](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/voyages/irlande-1998/map4)
 
 ## Lundi 7 Septembre 1998
 
@@ -126,7 +126,7 @@ Comme pour confirmer que la météo n'est vraiment pas avec nous, nous constaton
 
 Nous dînons dans un restaurant très sympa. Nous commencions à peine à sécher à la fin du repas quand nous sommes repartis faire le tour de quelques pubs, avant de regagner plus tard notre chambre… sous la pluie.
 
-![Trajet du 7 septembre 1998](./map5.png)
+![Trajet du 7 septembre 1998](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/voyages/irlande-1998/map5)
 
 ## Mardi 8 Septembre 1998
 
@@ -160,7 +160,7 @@ Nous nous posons enfin au **"Panorama B&B"** de DOOHAG, où la propriétaire, qu
 
 Retour au B&B où nous ne traînons pas pour nous endormir, protégés par la bible posée sur la table de nuit, et bien décidés à continuer le rêve de la journée, mais dans les bras de Morphée, qui cette nuit-là plus particulièrement, était rousse avec des taches de rousseur.
 
-![Trajet du 8 septembre 1998](./map6.png)
+![Trajet du 8 septembre 1998](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/voyages/irlande-1998/map6)
 
 ## Mercredi 9 Septembre 1998
 
@@ -178,7 +178,7 @@ Aussitôt installés, on repart pour chercher un restaurant. La propriétaire no
 
 > C'est la plus mauvaise journée de notre séjour irlandais. Il en fallait bien une.
 
-![Trajet du 9 septembre 1998](./map7.png)
+![Trajet du 9 septembre 1998](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/voyages/irlande-1998/map7)
 
 ## Jeudi 10 Septembre 1998
 
@@ -218,7 +218,7 @@ Débarquement, attention "rouler à droite". Fini la courtoisie. C'est le retour
 
 Une petite balade Bretonne sous la pluie nous permet cependant de nous réhabituer progressivement, avant de prendre la direction du sud sous des trombes d'eau que nous subirons pendant la plus grande partie du voyage, jusqu'à Haute Jarrie où nous arrivons vers minuit, très, très fatigués, mais tellement heureux avec nos merveilleux souvenirs en tête.
 
-![Trajet du 10 septembre 1998](./map8.png)
+![Trajet du 10 septembre 1998](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/voyages/irlande-1998/map8)
 
 ## Le voyage en chiffres
 
@@ -226,4 +226,4 @@ Une petite balade Bretonne sous la pluie nous permet cependant de nous réhabitu
 - **39 heures** de conduite, soit en moyenne **314 km/jour** et **5h35 de route/jour**
 - **+ 1 876 km** et **18h24** pour l'aller-retour Haute-Jarrie ↔ Cherbourg
 
-![Trajet complet](./map9.png)
+![Trajet complet](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/voyages/irlande-1998/map9)

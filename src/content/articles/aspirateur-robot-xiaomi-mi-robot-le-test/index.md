@@ -52,25 +52,25 @@ L’aspirateur Mi-**Robot** de **XIAOMI** est tout **rond** et tout **blanc**,
 
 ## Déballage
 
-![](./IMG_20170724_174505-1024x768.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot-le-test/img_20170724_174505-1024x768)
 
 Malgré les « quelques kilomètres parcourus », le carton n’avait qu’un petit coin corné, mais l’aspirateur est très bien protégé dans un carton uni, ensuite dans un carton estampillé Xiaomi, puis entouré de polystyrène à l’intérieur. Donc pas trop de risques de ce coté la.
 
-![](./IMG_20170724_173807-768x1024.jpg) ![](./IMG_20170724_174247-1024x768.jpg) ![](./IMG_20170724_174230-1024x768.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot-le-test/img_20170724_173807-768x1024) ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot-le-test/img_20170724_174247-1024x768) ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot-le-test/img_20170724_174230-1024x768)
 
 Ils font les choses bien chez Xiaomi (comme toujours), lorsqu’on ouvre la boite, on trouve une enveloppe avec à l’intérieur le mode d’emploi (en chinois). Pas d’inquiétude, la version en anglais est disponible ici : [User manual for Xiaomi Mi-Robot](http://files.xiaomi-mi.com/files/vacuum_cleaner/vacuum_cleaner-EN.pdf).
 
-![](./IMG_20170724_174345-768x1024.jpg) ![](./IMG_20170724_174434-1024x768.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot-le-test/img_20170724_174345-768x1024) ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot-le-test/img_20170724_174434-1024x768)
 
 On retrouve des explications tout au long du déballage, bien sur en chinois, mais la plupart sont illustrées et compréhensibles. Dans le colis, il y a, bien évidement, l’aspirateur, la centrale de rechargement, le câble de branchement et un peigne de nettoyage.
 
 Le câble de branchement nécessite un adaptateur pour prises européennes 1,45 € chez Gearbest ou [4 € les 2 sur Amazon](http://amzn.to/2v5CN7u) (Prime). Vous pouvez toujours changer le câble comme je l’ai fait sur [Enceinte connectée Mi-Speaker Xiaomi.](/articles/enceinte-connectee-wifi-upnp-bluetooth-mi-speaker-xiaomi)
 
-![](./IMG_20170724_174806-1024x768.jpg) ![](./IMG_20170724_174647-1024x768.jpg) ![](./IMG_20170724_175025-768x1024.jpg) ![](./IMG_20170724_175017-768x1024.jpg) ![](./IMG_20170724_181404-768x1024.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot-le-test/img_20170724_174806-1024x768) ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot-le-test/img_20170724_174647-1024x768) ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot-le-test/img_20170724_175025-768x1024) ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot-le-test/img_20170724_175017-768x1024) ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot-le-test/img_20170724_181404-768x1024)
 
 ## **Les fonctions de base de l’Aspirateur Robot Xiaomi Mi-Robot**
 
-Le Mi-Robot peut être **contrôlé** sans l’aide de l’application, **grâce aux deux boutons de contrôle** situés sur le dessus :![](./boutons-mirobot.jpg)
+Le Mi-Robot peut être **contrôlé** sans l’aide de l’application, **grâce aux deux boutons de contrôle** situés sur le dessus :![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot-le-test/boutons-mirobot)
 
 - **Bouton Power** :
   - Appui court : Arrêter ou démarrer le nettoyage.
@@ -116,7 +116,7 @@ Si vous possédez une **[Gateway Mi-home](/articles/installation-et-configuratio
 - **Lancer** le nettoyage **automatiquement** si, en semaine de 8:00 à 10:00, la porte d’entrée est fermée et qu’il n’y a pas de mouvement depuis 30 minutes.
 - Associer le **demarrage** du **nettoyage** et de **l’alarme** à un [interrupteur mural](/xiaomi-les-interrupteurs-muraux-aqara-wall-switch) ou [un bouton](/articles/jeedom-scenario-bouton-switch-xiaomi).
 
-_![](./Screenshot_20170825-000220-576x1024.png) Pour le moment, les **fonctions** de l’aspirateur sont en **chinois**, j’espère qu’une traduction en anglais sera bientôt disponible._
+_![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot-le-test/screenshot_20170825-000220-576x1024) Pour le moment, les **fonctions** de l’aspirateur sont en **chinois**, j’espère qu’une traduction en anglais sera bientôt disponible._
 
 ## Démarrage de l’Aspirateur Robot Xiaomi Mi-Robot
 
@@ -124,16 +124,16 @@ Pour la partie [Description,](/presentation-xiaomi-mi-aspirateur-robot#Descript
 
 1.  1.  **Ouvrir** l’application **Mi-home**.
     2.  **Cliquez** sur le « **+** » en haut à droite et sélectionner « **Add device**« .
-    3.  **Lever le capot** de l’aspirateur et appuyer **simultanément** sur les **2 boutons** du dessus (Power et Maison) jusqu’à ce que **l’indicateur** WIFI **clignote**.![](./IMG_20170724_181404-768x1024-2.jpg)
+    3.  **Lever le capot** de l’aspirateur et appuyer **simultanément** sur les **2 boutons** du dessus (Power et Maison) jusqu’à ce que **l’indicateur** WIFI **clignote**.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot-le-test/img_20170724_181404-768x1024-2)
     4.  Depuis l’application **Mi-Home**, cliquez sur « **Scan** » et attendre que l’aspirateur soit **détecté**.
-        - _Si ce n’est pas le cas cliquer sur « Add manually » et sélectionner « Mi Robot Vacuum »._![](./Screenshot_20170824-224601-576x1024.png)![](./Screenshot_20170824-224756-576x1024.png)
+        - _Si ce n’est pas le cas cliquer sur « Add manually » et sélectionner « Mi Robot Vacuum »._![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot-le-test/screenshot_20170824-224601-576x1024)![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot-le-test/screenshot_20170824-224756-576x1024)
         - Si ça ne fonctionne toujours pas, regarder dans les **réseaux wifi** depuis votre téléphone, ou PC, s’il y a un réseau qui ressemble à « **rockrobo-vacumum… »**. Si ce n’est pas le cas, **recommencer l’étape 3**.
     5.  Une fois l’aspirateur **trouvé**, vous pouvez **l’ajouter** à la liste des appareils connectés.
     6.  Il faudra, bien sûr, **choisir** votre réseau **wifi** et saisir le **mot de passe** pour qu’il se **connecte** à votre réseau local.
 
 ## Configuration de l’Aspirateur Robot Xiaomi Mi-Robot
 
-Pour **configurer** votre Mi-Robot il suffit d’ouvrir **Mi-home** et de cliquer sur l’icone « **Mi Robot Vacuum** » dans la liste des appareils.![](./Screenshot_20170824-230024-2-576x1024.png) Vous allez vous retrouver sur la **page principale** qui représente la **cartographie** de la zone nettoyée par l’aspirateur. Comme il n’a encore rien nettoyé, vous devez avoir juste un **point qui clignote au centre**. Il symbolise votre aspirateur sur sa station de chargement. ![](./Screenshot_20170824-230208-576x1024.png) Vous avez aussi les **informations** suivantes :
+Pour **configurer** votre Mi-Robot il suffit d’ouvrir **Mi-home** et de cliquer sur l’icone « **Mi Robot Vacuum** » dans la liste des appareils.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot-le-test/screenshot_20170824-230024-2-576x1024) Vous allez vous retrouver sur la **page principale** qui représente la **cartographie** de la zone nettoyée par l’aspirateur. Comme il n’a encore rien nettoyé, vous devez avoir juste un **point qui clignote au centre**. Il symbolise votre aspirateur sur sa station de chargement. ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot-le-test/screenshot_20170824-230208-576x1024) Vous avez aussi les **informations** suivantes :
 
 - La **superficie** nettoyée (0m²).
 - Le niveau de **batterie** (100%).
@@ -145,24 +145,24 @@ Trois **actions** sont possibles :
 - **Clean** : Permet de lancer le nettoyage.
 - **Full speed** : permet de régler la puissance de nettoyage. (Quiet, Balanced, Turbo, Full speed.)
 
-En haut à droite, vous avez toujours les **3 points** « … » permettant d’accéder au menu des **réglages**. ![](./Screenshot_20170724-223703-576x1024.png)
+En haut à droite, vous avez toujours les **3 points** « … » permettant d’accéder au menu des **réglages**. ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot-le-test/screenshot_20170724-223703-576x1024)
 
 - **Timer** : Programmation du nettoyage, unique ou répété (jours de la semaine, weekend ou personnalisé), avec choix de la puissance.
 
-![](./Screenshot_20170824-231548-576x1024.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot-le-test/screenshot_20170824-231548-576x1024)
 
 - **DND mode** : Mode « Ne pas déranger » pour autoriser le **nettoyage** et les **notifications** audio, seulement à **certaines** heures.
 - **Notifications** : A activer si on veut recevoir des **notifications** de **début** et de **fin** de **nettoyage**, ainsi que **l’état** et les **alertes** (bloqué, station non trouvée, nettoyage des capteurs…).
 - **Cleaning history** : Historique du **nettoyage** avec carte, tracé, temps et superficie nettoyée par **session** et en **cumulé**.
-- **Care** : **Etat** des **composants**, avec délais avant changement ou nettoyage. (Filtres, Brosses, capteurs…).![](./Screenshot_20170724-224716-576x1024.png)
-- **Remote controls** : Contrôle par **joystick virtuel**. (Disponible seulement en local.)![](./Screenshot_20170724-224828-576x1024.png)
-- **Voice pack** : Réglage de la langue pour les **notifications audio**. Non disponible en français, mais il est possible de choisir l’anglais, ou de les désactiver.![](./Screenshot_20170724-223657-576x1024.png)
-- **User manual & customer service** : Mode d’emploi de l’aspirateur en anglais et avec photos et vidéos.![](./Screenshot_20170824-232125-576x1024.png)
-- **General settings** :![](./Screenshot_20170724-225050-576x1024.png)
+- **Care** : **Etat** des **composants**, avec délais avant changement ou nettoyage. (Filtres, Brosses, capteurs…).![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot-le-test/screenshot_20170724-224716-576x1024)
+- **Remote controls** : Contrôle par **joystick virtuel**. (Disponible seulement en local.)![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot-le-test/screenshot_20170724-224828-576x1024)
+- **Voice pack** : Réglage de la langue pour les **notifications audio**. Non disponible en français, mais il est possible de choisir l’anglais, ou de les désactiver.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot-le-test/screenshot_20170724-223657-576x1024)
+- **User manual & customer service** : Mode d’emploi de l’aspirateur en anglais et avec photos et vidéos.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot-le-test/screenshot_20170824-232125-576x1024)
+- **General settings** :![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot-le-test/screenshot_20170724-225050-576x1024)
   - **Rename** : Pour changer le **nom** du Mi-Robot.
   - **Share device** : Permet **d’autoriser** une autre personne à **contrôler** l’aspirateur. Pratique si un membre de votre famille à son propre compte Xiaomi et utilise l’application Mi-home.
   - **Manage locations** : Affecter l’aspirateur à une **pièce de la maison**.
-  - **Check for firmware updates** : pour vérifier si le **micrologiciel** de l’aspirateur est à jour.![](./Screenshot_20170824-232459-576x1024.png)
+  - **Check for firmware updates** : pour vérifier si le **micrologiciel** de l’aspirateur est à jour.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot-le-test/screenshot_20170824-232459-576x1024)
   - **Remove device** : Pour **supprimer** l’aspirateur.
   - **Add home screen shortcut** : Pour avoir l’aspirateur sur la page principale de l’application.
   - **Network info** : Nom du wifi, puissance du signal, adresse IP et MAC…
@@ -211,7 +211,7 @@ Le Mi-Robot **reprend** le système de **scanner** d’obstacle du [Neato](http:
 
 Au niveau des **accessoires**, on était pour le [Neato](http://amzn.to/2y4ytmD) dans les [20€ la brosse](http://amzn.to/2y2C6t7), [13€ les 4 filtres](http://amzn.to/2h6UM81), [30€ les 2 batteries](http://amzn.to/2f8wt8Y).
 
-![](./MG_1086.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot-le-test/mg_1086)
 
 Le Neato sur sa station de rechargement.
 

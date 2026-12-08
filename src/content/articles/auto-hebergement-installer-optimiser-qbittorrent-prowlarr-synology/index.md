@@ -73,7 +73,7 @@ Sur votre interface DSM 7.1.1, ouvrez l'application **Docker** (renommée _Conta
 
 Recherchez et téléchargez l'image `linuxserver/qbittorrent:latest`.
 
-![Conteneur A qBittorrent](<Conteneur A qBittorrent.png>)
+![Conteneur A qBittorrent](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/auto-hebergement-installer-optimiser-qbittorrent-prowlarr-synology/conteneur-a-qbittorrent)
 
 Lors de la phase de création guidée du conteneur, appliquez minutieusement les configurations suivantes :
 
@@ -81,19 +81,19 @@ Lors de la phase de création guidée du conteneur, appliquez minutieusement les
 
 - **Le trafic d'écoute BitTorrent :** Mappez le port local **`6883`** vers le port du conteneur **`6883`** en protocole **TCP**. Créez impérativement une seconde ligne identique (port local `6883` vers port conteneur `6883`) mais basculée en **UDP**. C'est ce canal qui permettra l'échange de paquets de données avec vos pairs.
 - **L'interface Web (WebUI) :** Mappez le port local **`8085`** vers le port interne **`8080`** (TCP). _Note : Nous choisissons délibérément un port local alternatif pour Docker afin d'éviter tout conflit immédiat avec notre futur reverse proxy._
-  ![Paramètres des ports qBittorrent](<Paramètres des ports qBittorrent.png>)
+  ![Paramètres des ports qBittorrent](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/auto-hebergement-installer-optimiser-qbittorrent-prowlarr-synology/parametres-des-ports-qbittorrent)
 
 2. **Mappage des volumes :**
 
 - `/docker/qbittorrent` > `/config`
 - `/downloads` > `/downloads`
-  ![Mappage des volumes qBittorrent](<Mappage des volumes qBittorrent.png>)
+  ![Mappage des volumes qBittorrent](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/auto-hebergement-installer-optimiser-qbittorrent-prowlarr-synology/mappage-des-volumes-qbittorrent)
 
 3. **Variables d'environnement :**
 
 - `PUID` : Votre UID précédemment récupéré (ex: `1026`)
 - `PGID` : Votre GID (ex: `100`)
-  ![Variables d’environnement qBittorrent](<Variables d’environnement qBittorrent.png>)
+  ![Variables d’environnement qBittorrent](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/auto-hebergement-installer-optimiser-qbittorrent-prowlarr-synology/variables-d-environnement-qbittorrent)
 
 ### Récupérer le mot de passe temporaire généré au premier démarrage
 
@@ -112,14 +112,14 @@ Connectez-vous une première fois avec l'utilisateur `admin` et ce mot de passe 
 ### Conteneur B : Prowlarr
 
 Prowlarr agit comme un indexeur centralisé. Il va se charger de regrouper vos différents trackers et de synchroniser automatiquement les protocoles de recherche avec qBittorrent. Téléchargez l'image `linuxserver/prowlarr:latest`.
-![Conteneur B Prowlarr](<Conteneur B Prowlarr.png>)
+![Conteneur B Prowlarr](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/auto-hebergement-installer-optimiser-qbittorrent-prowlarr-synology/conteneur-b-prowlarr)
 
 1. **Paramètres des ports :** Mappez le port local **`9696`** vers le port du conteneur **`9696`** (TCP).
-   ![Paramètres des ports Prowlarr](<Paramètres des ports Prowlarr.png>)
+   ![Paramètres des ports Prowlarr](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/auto-hebergement-installer-optimiser-qbittorrent-prowlarr-synology/parametres-des-ports-prowlarr)
 2. **Mappage des volumes :** `/docker/prowlarr` > `/config`
-   ![Mappage des volumes Prowlarr](<Mappage des volumes Prowlarr.png>)
+   ![Mappage des volumes Prowlarr](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/auto-hebergement-installer-optimiser-qbittorrent-prowlarr-synology/mappage-des-volumes-prowlarr)
 3. **Variables d'environnement :** Renseignez rigoureusement les mêmes valeurs de `PUID` et `PGID` utilisées pour le conteneur précédent.
-   ![Variables d’environnement Prowlarr](<Variables d’environnement Prowlarr.png>)
+   ![Variables d’environnement Prowlarr](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/auto-hebergement-installer-optimiser-qbittorrent-prowlarr-synology/variables-d-environnement-prowlarr)
 
 ---
 
@@ -234,7 +234,7 @@ Allez dans le **Panneau de configuration** de DSM > **Portail de connexion** > O
 - Protocole : `HTTP`
 - Nom d'hôte : `localhost`
 - Port : `8085` (Le port local affecté à Docker)
-  ![Proxy inversé](<Proxy inversé.png>)
+  ![Proxy inversé](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/auto-hebergement-installer-optimiser-qbittorrent-prowlarr-synology/proxy-inverse)
 
 ### Déverrouiller la sécurité de l'interface WebUI
 
@@ -279,7 +279,7 @@ Dans le gestionnaire de serveurs de votre application mobile, ajustez les param�
 - **Hôte (Host / URL)** : Saisissez votre domaine `[VOTRE_URL_OU_IP_PUBLIQUE]`
 - **Port** : `9775`
 - **Authentification** : Renseignez vos identifiants applicatifs (votre nom d'utilisateur personnalisé et votre mot de passe associé).
-  ![qBitController](qBitController.jpeg)
+  ![qBitController](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/auto-hebergement-installer-optimiser-qbittorrent-prowlarr-synology/qbitcontroller)
 
   Le client mobile communiquera de manière fluide et sécurisée via l'API, vous permettant d'administrer, d'ajouter ou de surveiller vos files d'attente à distance.
 

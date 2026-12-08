@@ -31,9 +31,9 @@ Le système d’aspiration par tourbillon à 100 000 tours/min et 18500 Pa assur
 
 Cette puissance à une contrepartie, le bruit. Malgré le fait que le faible bruit soit un argument de vente je trouve que c’est appareils sont assez bruyants.
 
-![](./IMG_20180712_174700.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-xiaomi-roidmi-f8/img_20180712_174700)
 
-![](./IMG_20180712_174652.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-xiaomi-roidmi-f8/img_20180712_174652)
 
 Grace à sa tête articulée cet aspirateur est très maniable et très agréable à manipuler. On se faufile de partout, même sous des meubles un peu bas et grâce à la lumière de la brosse qui s’allume dans l’obscurité il est facile de détecter les moindres petites saletés.
 
@@ -45,7 +45,7 @@ Dès que l’on utilise la brosse rotative et que l’on sélection la puissance
 
 Dans la pratique on est plus dans les 7 à 8 minutes d’utilisation à puissance maximal avec la brosse rotative mais vu la puissance d’aspiration il n’est pas utile de laisser l’aspirateur au maximum pour le nettoyage courant. On peut ainsi gagner plusieurs minutes si on utilise l’aspirateur à puissance normale.
 
-![](./IMG_20180712_174105.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-xiaomi-roidmi-f8/img_20180712_174105)
 
 **L’aspirateur est livré avec plusieurs accessoires :**
 
@@ -61,7 +61,7 @@ Dans la pratique on est plus dans les 7 à 8 minutes d’utilisation à puissanc
 - Un chargeur au format chinois. _(Il existe une version avec prise Françaises)._
 - Manuel en chinois. _(Il existe une version avec manuel en Anglais)._
 
-![Roidmi F8](./Roidmi-F8.png)
+![Roidmi F8](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-xiaomi-roidmi-f8/roidmi-f8)
 
 Il vous faudra donc un adaptateur secteur pour les prises françaises.
 
@@ -75,7 +75,7 @@ Il vous faudra donc un adaptateur secteur pour les prises françaises.
 
 _(\*)Les PM2,5 incluent les particules très fines et ultrafines et pénètrent dans les alvéoles pulmonaires. [Source Wikipedia.](https://fr.wikipedia.org/wiki/Particules_en_suspension)_
 
-![](./IMG_20180712_174820.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-xiaomi-roidmi-f8/img_20180712_174820)
 
 Un support mural magnétique est livré afin de soutenir l’aspirateur à la verticale.Ce support peut être fixé au mur en utilisant des vis ou l’adhésif fournis.
 
@@ -97,7 +97,7 @@ La seconde brosse est dite plus « agressive », elle est composée de poils d
 
 C’est le même type de brosse que l’on retrouve sur les aspirateurs robot Xiaomi.
 
-![](./IMG_20180712_174814.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-xiaomi-roidmi-f8/img_20180712_174814)
 
 Le suceur à bec avec sa forme réduite permet de passer dans les endroits étroits et augmente la puissance d’aspiration.
 
@@ -111,7 +111,7 @@ Le plus simple est de se connecter avec un compte Xiaomi sur l’application Mi 
 
 L’application propose différentes informations et statistiques comme la durée d’utilisation, le pourcentage de batterie restant en fonction des modes de nettoyage, l’usure des filtres, l’état du bac à poussière, la puissance par défaut (80W, 130W, 180W) le temps et la surface de nettoyage cumulés, les calories dépensées, la distance parcourue…
 
-![Roidmi F8](./Roidmi-F8-2.png)
+![Roidmi F8](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-xiaomi-roidmi-f8/roidmi-f8-2)
 
 > Après 2 mois d’utilisation nous avons totalement adopté cet aspirateur. Le coté sans fil est idéal pour nettoyer le dessus des plinthes, les aérations de la VMC, les canapés ainsi que les extérieurs mais c’est surtout pour le nettoyage quotidien qu’il est devenu indispensable, il est très rapide de passer un coup sur les sols dès que cela est nécessaire comme après les activités ou les repas des enfants. Il est devenu le complément parfait à l’aspirateur robot [Xiaomi Roborock S50](../articles/aspirateur-robot-xiaomi-roborock-s50) qui lui nettoie la maison lorsque l’on n’est pas là.
 

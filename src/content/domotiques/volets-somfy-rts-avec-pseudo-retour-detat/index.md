@@ -35,7 +35,7 @@ Je crée **un virtuel par volet**, cela permet de faire un simple **dupliquer** 
 
 Ce virtuel est mis en forme grâce à la disposition **« Tableau »**, un widget disponible sur le [Market](https://www.jeedom.com/market/index.php?v=d&p=market&type=widget&&name=SlidVertical_v3) et des widgets fait maison.
 
-![Virtuel Volets Somfy](./Volet-somfy-1-1.png)
+![Virtuel Volets Somfy](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/volets-somfy-rts-avec-pseudo-retour-detat/volet-somfy-1-1)
 
 Virtuel Volets Somfy
 
@@ -46,7 +46,7 @@ Virtuel Volets Somfy
 - Sélectionner un Objet parent, une Catégorie et cocher Activer & Visible.
 - **Sauvegarder.**
 
-![Virtuel Volets Somfy](./Volet-somfy-12.png)
+![Virtuel Volets Somfy](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/volets-somfy-rts-avec-pseudo-retour-detat/volet-somfy-12)
 
 Virtuel Volets Somfy Onglet Equipement
 
@@ -57,7 +57,7 @@ Virtuel Volets Somfy Onglet Equipement
   - Décocher **« Afficher ».**
 - **Sauvegarder.**
 
-![Virtuel Volets Somfy](./Volet-somfy-11-1.png)
+![Virtuel Volets Somfy](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/volets-somfy-rts-avec-pseudo-retour-detat/volet-somfy-11-1)
 
 Virtuel Volets Somfy Onglet Commandes
 
@@ -82,11 +82,11 @@ Virtuel Volets Somfy Onglet Commandes
     - Valeur : **#timestamp#**
 - **Sauvegarder.**
 
-![Virtuel Volets Somfy](./Volet-somfy-13.png)
+![Virtuel Volets Somfy](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/volets-somfy-rts-avec-pseudo-retour-detat/volet-somfy-13)
 
 Ajouter une commande virtuelle
 
-![Virtuel Volets Somfy](./Volet-somfy-14.png)
+![Virtuel Volets Somfy](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/volets-somfy-rts-avec-pseudo-retour-detat/volet-somfy-14)
 
 Commande « Stop ».
 
@@ -101,11 +101,11 @@ Modifier la nouvelle commande info **« Etat » :**
   - Dans Arrondi (chiffre après la virgule) saisir : **« 0 ».**
 - **Sauvegarder.**
 
-![Virtuel Volets Somfy](./Volet-somfy-15.png)
+![Virtuel Volets Somfy](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/volets-somfy-rts-avec-pseudo-retour-detat/volet-somfy-15)
 
 Lier la nouvelle commande info « Etat ».
 
-![Virtuel Volets Somfy](./Volet-somfy-16.png)
+![Virtuel Volets Somfy](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/volets-somfy-rts-avec-pseudo-retour-detat/volet-somfy-16)
 
 Arrondi (chiffre après la virgule).
 
@@ -120,7 +120,7 @@ Si vous voulez des touches rapide 25%, 50%…. il faut :
 
 Recommencez pour chacune des touches rapides.
 
-![Virtuel Volets Somfy](./Volet-somfy-17.png)
+![Virtuel Volets Somfy](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/volets-somfy-rts-avec-pseudo-retour-detat/volet-somfy-17)
 
 Touches rapide 25%, 50%….
 
@@ -138,7 +138,7 @@ Pour le tutoriel je prendrais comme exemple les volets du salon. J’ai découp�
 
 Les commandes du plugin RFXCom sont sous la forme **#\[Salon\]\[Volet\]\[COMMANDE\]#** et les commandes du virtuel sont sous la forme **#\[Salon\]\[Volets Salon\]\[COMMANDE\]#**.
 
-![Scénario Volets Somfy](./Volet-somfy-1.png)
+![Scénario Volets Somfy](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/volets-somfy-rts-avec-pseudo-retour-detat/volet-somfy-1)
 
 Scénario Volets Somfy
 
@@ -243,7 +243,7 @@ Durée(sec) : 5
 
 Pour finir, on fait une pause de 5 secondes afin de laisser le temps au volet de se mettre en position déplié.
 
-![Scénario Volets Somfy Part 1](./Volet-somfy-2.png)
+![Scénario Volets Somfy Part 1](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/volets-somfy-rts-avec-pseudo-retour-detat/volet-somfy-2)
 
 Scénario Volets Somfy Part 1
 
@@ -299,7 +299,7 @@ Nom : VoletSalonWait
 
 On supprime la variable VoletSalonWait qui n’est plus utile.
 
-![Scénario Volets Somfy Part 2](./Volet-somfy-3.png)
+![Scénario Volets Somfy Part 2](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/volets-somfy-rts-avec-pseudo-retour-detat/volet-somfy-3)
 
 Scénario Volets Somfy Part 2
 
@@ -319,7 +319,7 @@ Valeur : tag(VoletBeforeSleep)
 
 On applique une commande Event pour mettre à jour l’état avec le tag VoletBeforeSleep.
 
-![Scénario Volets Somfy Part 3](./Volet-somfy-4.png)
+![Scénario Volets Somfy Part 3](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/volets-somfy-rts-avec-pseudo-retour-detat/volet-somfy-4)
 
 Scénario Volets Somfy Part 3
 
@@ -426,7 +426,7 @@ Valeur : 0
 
 Pour finir on réinitialise la variable VoletSalonStop à 0.
 
-![Scénario Volets Somfy Part 4](./Volet-somfy-5.png)
+![Scénario Volets Somfy Part 4](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/volets-somfy-rts-avec-pseudo-retour-detat/volet-somfy-5)
 
 Scénario Volets Somfy Part 4
 
@@ -463,11 +463,11 @@ Cette technique est la plus simple à utiliser mais aussi la plus longue et la m
 - Cliquer sur **« D’accord »**.
 - **Fermer** la fenêtre et **sortir** du scénario **sans** enregistrer.
 
-![Virtuel Volets Somfy](./Volet-somfy-1-1.png)
+![Virtuel Volets Somfy](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/volets-somfy-rts-avec-pseudo-retour-detat/volet-somfy-1-1)
 
 Virtuel Volets Somfy
 
-![Scénario Volets Somfy](./Volet-somfy-1.png)
+![Scénario Volets Somfy](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/volets-somfy-rts-avec-pseudo-retour-detat/volet-somfy-1)
 
 Scénario Volets Somfy
 

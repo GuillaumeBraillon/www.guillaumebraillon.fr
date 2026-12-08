@@ -29,13 +29,13 @@ Si vous n’avez pas de **Mi-Robot** de Xiaomi, le **principe du scénario** ser
 - Dois-je passer en mode Absent ?
 - C’est l’heure de #programme_tv#. Dois-je le lancer ?
 
-![](./Scenario-ASK.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-fonction-ask-via-jpi-plugin/scenario-ask)
 
 ## Commandes de JPI
 
 Avant de commencer le scénario, nous allons créer **2 commandes** dans le **plugin JPI :**ASK et SMS.
 
-![](./Scenario-ASK-1.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-fonction-ask-via-jpi-plugin/scenario-ask-1)
 
 - Aller dans **JPI**.
 - Sélectionner le téléphone qui enverra les **SMS** (Nécessite une carte SIM GSM.)
@@ -48,11 +48,11 @@ Avant de commencer le scénario, nous allons créer **2 commandes** dans le **pl
 - **Changer** le type de la commande « **Défaut** » par « **Message**« .
 - **Sauvegarder**.
 
-![](./Scenario-ASK-2.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-fonction-ask-via-jpi-plugin/scenario-ask-2)
 
 Si vous n’avez pas modifié les réglages par défaut du scénario « **Réponses aux ASK** » de **l’APK** de **JPI** sur le téléphone, vous devriez avoir en face de **ASK_DATA**, la variable : **jeedomJPI** que nous avons saisi plus tôt.
 
-![](./jpi.png)Voila pour les réglages de JPI, maintenant on passe au scénario.
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-fonction-ask-via-jpi-plugin/jpi)Voila pour les réglages de JPI, maintenant on passe au scénario.
 
 ## MODE DU SCÉNARIO = PROVOQUÉ ou Programmé.
 
@@ -87,7 +87,7 @@ Pour finir de paramétrer l’action, il faut **sélectionner** la commande **AS
 
 Cette commande va envoyer un SMS avec la question et attendre une réponse.
 
-![](./Scenario-ASK-4.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-fonction-ask-via-jpi-plugin/scenario-ask-4)
 
 Voila pour la **première partie du scénario**.
 

@@ -36,7 +36,7 @@ thumbnail: Interactions-Freebox-Player.png
 
 _Il est important que vous soyez un peu rigoureux dans l’organisation de vos objets, commandes et équipements dans Jeedom. En règle générale, les objets correspondent aux pièces de la maison, les équipements (Lumière, porte, température…) et commandes (On, Off…) doivent être cohérents. On est pas encore sur de l’intelligence artificielle. 🙂_
 
-![](./Interactions-Freebox-Player.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/controler-le-freebox-player/interactions-freebox-player)
 
 ## Pré-requis.
 
@@ -101,7 +101,7 @@ Les scripts permettent de créer des combinaisons de commandes pour choisir une 
 
 _L’utilisation des scripts est facultative, car vous pouvez combiner les commandes en utilisant le plugin Freebox_Os via des scénarios, mais cela vous oblige à créer une interaction par scénario._
 
-![](./Interactions-Freebox-Player-1.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/controler-le-freebox-player/interactions-freebox-player-1)
 
 ### Exemple de script (Airplay).
 

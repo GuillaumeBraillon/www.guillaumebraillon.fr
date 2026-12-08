@@ -21,7 +21,7 @@ Suite de mes articles :
 
 [Installation et configuration du détecteur d’ouverture de porte -Xiaomi Smart Home –](/articles/installation-et-configuration-du-detecteur-douverture-de-porte-xiaomi)
 
-## ![](./motion-sensor.jpeg)Installation du détecteur de mouvement.
+## ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-du-detecteur-de-mouvement-xiaomi/motion-sensor)Installation du détecteur de mouvement.
 
 Le détecteur de mouvements ainsi que tous les autres composants qui sont vendu dans le kit 5 in 1 Xiaomi sont déjà associés, mais il faut associer les composants supplémentaires.
 
@@ -38,7 +38,7 @@ Par contre, j’ai remarqué que si le capteur a la tête en bas, il détecte be
 
 Mais cette restriction reste à confirmer, car j’ai vu plusieurs personnes les placer au plafond. C’est peut être lié au problème de délai que j’aborde plus bas.
 
-![](./Motion-sensor-range.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-du-detecteur-de-mouvement-xiaomi/motion-sensor-range)
 
 On voit sur l’image « *Optimal detection range* » que la détection se fait vers l’avant, le bas et les côtés ce qui confirmerait ma restriction sur le positionnement au plafond.
 
@@ -73,7 +73,7 @@ Pour le scénario d’allumage sur mouvement entre 22:00 et 20:30 on a donc :
 
 _Pour le [problème de décalage horaire](#decalage-horaire) ne pas oublier qu’il faut sélectionner les heures françaises, par contre, il y aura un décalage de 7:00 sur l’affichage._
 
-![](./screenshot-32-576x1024.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-du-detecteur-de-mouvement-xiaomi/screenshot-32-576x1024)
 
 Pour le scénario d’allumage fixe de ~20:30~ 20:00 à 22:00, on a donc 2 autres scénarios :
 
@@ -94,7 +94,7 @@ Pour le scénario d’allumage fixe de ~20:30~ 20:00 à 22:00, on a donc 2 autr
 - Alors :
   - **Lampe couloir** = OFF.
 
-![](./screenshot-31.png)Éteindre le couloir à 22:00
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-du-detecteur-de-mouvement-xiaomi/screenshot-31)Éteindre le couloir à 22:00
 
 Je trouve dommage que les choix et options soient assez limités dans la création de scénarios, choix par heure et non par minutes entre autres. J’aimerais aussi pouvoir mettre en condition l’état des composants; par exemple _Si lampe ON, alors… Le SINON, le QUAND ou le SUPÉRIEUR A et INFÉRIEUR A par exemple, seraient bien pratiques aussi._
 
@@ -104,7 +104,7 @@ Je trouve dommage que les choix et options soient assez limités dans la créati
 
 Pour vous aidez à bien paramétrer vos scénarios, voila un tableau de correspondance des heures françaises (Je veux) et chinoises (Je sélectionne).
 
-![](./Correspond-horaire-chine-France.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-du-detecteur-de-mouvement-xiaomi/correspond-horaire-chine-france)
 
 Correspond-horaire-chine-France
 
@@ -137,7 +137,7 @@ La partie matériel est vraiment de qualité, hormis [ce petit problème de tê
 
 Cette faiblesse peut sûrement être contournée grâce au nouveau [plugin Jeedom](https://www.jeedom.com/market/index.php?v=d&p=market&type=plugin&&name=xiaomi%20home) qui permet d’utiliser les composants Xiaomi.
 
-![](./IMG_20170125_163640.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-du-detecteur-de-mouvement-xiaomi/img_20170125_163640)
 
 Box Xiaomi Home avec les capteurs supplémentaire.
 

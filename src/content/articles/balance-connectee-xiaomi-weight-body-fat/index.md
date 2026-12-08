@@ -15,7 +15,7 @@ thumbnail: IMG_20170619_190834-e1537304360187.jpg
 
 > Aujourd’hui j’ai reçu la nouvelle Balance Connectée XIAOMI Weight Body Fat et je vais bientôt vous présenter un [**test complet**](/articles/balance-connectee-xiaomi-weight-body-fat-le-test).
 
-![](./IMG_20170619_190834.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/balance-connectee-xiaomi-weight-body-fat/img_20170619_190834)
 
 ## Description
 
@@ -40,7 +40,7 @@ La V1 compatible Jeedom est disponible sur [Amazon à 38 €](http://amzn.to/2rO
 J’ai reçu la balance dans une **boite en carton** blanche, avec la **photo de la balance** et le **logo MI**, le tout enveloppé dans du **papier bulle** et dans une **enveloppe** **matelassée**.
 Le **transport** s’est très bien passé, car il n’y avait **aucune** **marque** de **choc** sur la boite.
 
-![](./IMG_20170619_190459.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/balance-connectee-xiaomi-weight-body-fat/img_20170619_190459)
 
 La **boite** avait été **ouverte,** mais c’est parce que les **piles** ont été **retirées** pour le **transport**, conformément à la nouvelle **réglementation** du transport aérien.
 

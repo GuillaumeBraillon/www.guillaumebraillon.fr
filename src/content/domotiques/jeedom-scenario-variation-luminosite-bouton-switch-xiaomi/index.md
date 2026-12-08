@@ -24,7 +24,7 @@ thumbnail: Scenario-Luminosité-1.png
 >
 > Si on ne lâche pas le bouton, on passe à **1 %** et il y a une pause de **2 secondes**, pour avoir le temps de lâcher le bouton avant que l’augmentation continue **progressivement** en fonction du pas saisi dans la variable.
 
-![Variation de la luminosité via un bouton switch Xiaomi](./Scenario-Luminosit%C3%A9-2.png)
+![Variation de la luminosité via un bouton switch Xiaomi](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-variation-luminosite-bouton-switch-xiaomi/scenario-luminosite-2)
 
 ## MODE DU SCENARIO = PROVOQUÉ.
 

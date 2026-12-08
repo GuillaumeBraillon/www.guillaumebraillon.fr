@@ -19,7 +19,7 @@ thumbnail: Scenarios-player-1.png
 >
 > Si vous n’avez **pas de Freebox** il est possible de remplacer les **commandes** pour le Player par celle de **votre box** (si elle est contrôlable) ou même de contrôler votre **TV** via un **contrôleur infrarouge** du type RM broadlink.
 
-![](./Scenarios-player-1.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenarios-zappeur-automatique-freebox-player/scenarios-player-1)
 
 ## Prérequis.
 
@@ -37,7 +37,7 @@ _**API** = Application Programming Interface ou interface de programmation appli
 
 ## Le scénario
 
-![](./Scenarios-Zappeur-1-1.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenarios-zappeur-automatique-freebox-player/scenarios-zappeur-1-1)
 
 ### ACTION
 
@@ -77,7 +77,7 @@ On fait encore une pause de **10 secondes** avant de refaire la boucle pour pass
 
 Il suffit de faire un **virtuel On/Off** que j’appelle ici **#\[Salon\]\[Menu AmpliTV\]\[Etat\]#** puis un **scénario** qui permet de **lancer** ou **stopper** le scénario en fonction de l’état du virtuel.
 
-![](./Scenarios-player-2.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenarios-zappeur-automatique-freebox-player/scenarios-player-2)
 
 ```
 SI trigger(#[Salon][Menu AmpliTV][Etat]#) ALORS
@@ -94,7 +94,7 @@ _**J’utilise un trigger car je regroupe plusieurs virtuels dans le même scén
 
 Le scénario suivant permet de **lancer** ou **stopper** le scénario **Zappeur** en fonction de l’état du **bouton switch** appeler « **#\[Salon\]\[Bouton TV\]\[status\]#**« . Un **clic**, je **lance le zappeur**, **double** clic, **je l’arrête**.
 
-![](./Scenarios-player-3.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenarios-zappeur-automatique-freebox-player/scenarios-player-3)
 
 ```
 SI trigger(#[Salon][Bouton TV][status]#) ALORS
@@ -122,7 +122,7 @@ _**J’utilise un trigger car je regroupe plusieurs boutons Xiaomi dans le même
 
 On peut mettre en place une **interaction** pour **contrôler vocalement** le virtuel et **lancer** ou **stopper** le scénario **Zappeur**.
 
-![](./Scenarios-player-4.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenarios-zappeur-automatique-freebox-player/scenarios-player-4)
 
 Pour plus de détails concernant les interactions je vous invite à lire les articles [Jeedom Interactions – Gestion des lumières](/articles/gestion-des-lumieres) ou [Jeedom Interactions – Contrôle Freebox Player](/articles/controler-le-freebox-player).
 

@@ -44,12 +44,12 @@ Depuis toutes ces années, il continue à m'apprendre énormément sur le plan m
 
 > Franck fait partie des personnes qui ont le plus influencé ma façon d'aborder la musique, aussi bien humainement que musicalement.
 
-![Guillaume en 2001](./Guillaume%202001.JPG)
-![Guillaume au lycee](./Guillaume%20Lycee.JPG)
-![Guillaume en 2000](./Guillaume%202000.JPG)
+![Guillaume en 2001](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/biographie/guillaume-2001)
+![Guillaume au lycee](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/biographie/guillaume-lycee)
+![Guillaume en 2000](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/biographie/guillaume-2000)
 
-![Jérôme](./Jerome.JPG)
-![Franck](./Franck.JPG)
+![Jérôme](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/biographie/jerome)
+![Franck](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/biographie/franck)
 
 ## Dublin et les voyages
 
@@ -63,8 +63,8 @@ Je continue à jouer tout en voyageant, la guitare accrochée au sac à dos. Ces
 
 Je rentre d'**Australie** en 2006 avec, dans mes bagages, des découvertes comme John Butler et Xavier Rudd, mais aussi, de manière plus inattendue, Tryo et La Rue Kétanou, que je n'avais jamais vraiment pris le temps d'écouter auparavant.
 
-![Dublin 2004](./Guillaume%20Dublin%2008-06-04%20040.jpg)
-![Dublin 2005](./Guillaume%20Dublin%2013-02-2005%20095.jpg)
+![Dublin 2004](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/biographie/guillaume-dublin-08-06-04-040)
+![Dublin 2005](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/biographie/guillaume-dublin-13-02-2005-095)
 
 ## Installation à Lyon
 
@@ -88,9 +88,9 @@ Encore une belle rencontre musicale.
 
 En juin 2012, nous commençons l'enregistrement d'un album de quatre titres issus de notre répertoire, disponible sur [**SoundCloud**](https://soundcloud.com/guillaume-braillon/sets/altjala).
 
-![Altjala](./Repete%20Altjala%20034.JPG)
+![Altjala](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/biographie/repete-altjala-034)
 
-![Altjala](./Repete%20Altjala%20038.JPG) ![Altjala](./Repete%20Altjala%20044.JPG) ![Altjala](./Repete%20Altjala%20053.JPG)
+![Altjala](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/biographie/repete-altjala-038) ![Altjala](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/biographie/repete-altjala-044) ![Altjala](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/biographie/repete-altjala-053)
 
 J'ai quitté le groupe en 2013 pour partir vers de nouvelles aventures.
 
@@ -132,7 +132,7 @@ Je comprends finalement ce qui me manque depuis longtemps : **l’improvisation,
 
 Et malgré les cours et les répétitions, je ne retrouve toujours pas cette sensation. La musique reste présente, mais l'étincelle n'est pas là. Je joue, mais je ne ressens pas cette envie profonde de prendre la guitare pour le simple plaisir de jouer avec les autres.
 
-![alt text](DSC_1605.jpg) ![alt text](DSC_1627.jpg) ![alt text](IMG-20260622-WA0002.jpg)
+![alt text](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/biographie/dsc_1605) ![alt text](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/biographie/dsc_1627) ![alt text](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/biographie/img-20260622-wa0002)
 
 ## Retour chez Plug’n Play en 2026
 

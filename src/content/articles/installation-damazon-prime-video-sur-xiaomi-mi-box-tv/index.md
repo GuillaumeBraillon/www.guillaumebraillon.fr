@@ -18,11 +18,11 @@ thumbnail: Amazon-Prime-video-sur-Mibox-TV-e1546959027333.png
 >
 > Rassurez-vous il y a une solution.
 
-![](./Amazon-Prime-video-sur-Mibox-TV-768x432.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/installation-damazon-prime-video-sur-xiaomi-mi-box-tv/amazon-prime-video-sur-mibox-tv-768x432)
 
 ## [Lisez mon article :](/xiaomi-mi-box-tv)
 
-[![](./IMG_1922-768x432.jpg)](/articles/xiaomi-mi-box-s-sous-android-tv)
+[![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/installation-damazon-prime-video-sur-xiaomi-mi-box-tv/img_1922-768x432)](/articles/xiaomi-mi-box-s-sous-android-tv)
 
 J'ai testé la Xiaomi Mi-BOX S sous Android TV
 

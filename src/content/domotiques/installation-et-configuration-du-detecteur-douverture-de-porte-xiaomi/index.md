@@ -19,7 +19,7 @@ Suite de mes articles :
 
 [Installation et configuration du Gateway – Xiaomi Smart Home –](/articles/installation-et-configuration-de-la-gateway-xiaomi)
 
-![](./door-windows-xiaomi.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-du-detecteur-douverture-de-porte-xiaomi/door-windows-xiaomi)
 
 ## Installation du détecteur d’ouverture de porte.
 
@@ -38,7 +38,7 @@ _Le wifi du smartphone doit être allumé._
 
 > « Traduction de l’aide à l’installation : Appuyez sur le bouton avant d’installer le composant. Si le gateway vous indique « **Connecté**« , la position est bonne. Sinon, déplacez le composant plus près du gateway et appuyez une nouvelle fois sur le bouton. »
 
-![](./screenshot-8.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-du-detecteur-douverture-de-porte-xiaomi/screenshot-8)
 
 Menu principal My Device
 
@@ -46,13 +46,13 @@ Menu principal My Device
 
 J’ai décidé d’installer le détecteur d’ouverture sur la porte d’entrée de ma maison. Au dos des éléments il y a un adhésif car il suffit de les coller. Un lot d’adhésif supplémentaire est même fourni.
 
-![](./IMG_20170126_093819-1024x768.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-du-detecteur-douverture-de-porte-xiaomi/img_20170126_093819-1024x768)
 
 Adhésif au dos des capteurs.
 
 Les capteurs ont un sens d’utilisation repéré par des petits traits sur les côtés.
 
-![](./IMG_20170126_093746-1024x768.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-du-detecteur-douverture-de-porte-xiaomi/img_20170126_093746-1024x768)
 
 Repère sur les capteurs.
 
@@ -66,7 +66,7 @@ Une fois le composant installé il faut aller sur l’application pour vérifier
 
 Depuis le menu principal, appelé **My Devices,** cliquez sur **Gateway** / **Device** / **Porte d’entrée (nom du composant)**.
 
-![](./screenshot-8.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-du-detecteur-douverture-de-porte-xiaomi/screenshot-8)
 
 Menu principal My Device
 
@@ -77,7 +77,7 @@ Vous allez arriver sur deux sous-menus :
 
 Pour changer le nom ou l’icône d’un composant il faut cliquer sur « **More** » représenté par « **…** » en haut à droite.
 
-![](./screenshot-9.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-du-detecteur-douverture-de-porte-xiaomi/screenshot-9)
 
 More
 
@@ -109,7 +109,7 @@ Pour ce scenario on a donc :
 
 Pour vous aidez à bien paramétrer vos scénarios, voila un tableau de correspondance des heures françaises (Je veux) et chinoises (Je sélectionne).
 
-![](./Correspond-horaire-chine-France.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-du-detecteur-douverture-de-porte-xiaomi/correspond-horaire-chine-france)
 
 Correspond-horaire-chine-France
 
@@ -137,7 +137,7 @@ _**Les plus gros avantages sont :**_
 
 Je trouve que pour 7 € le détecteur d’ouverture de porte Xiaomi propose encore un produit d’un rapport qualité / prix exceptionnel. La partie matériel est vraiment de qualité mais on aimerait que l’application soit un peu plus complète pour faire des scenarios un peu plus complexe. Cette faiblesse peut surement être contourné grâce au nouveau plugin Jeedom qui permet d’utiliser les composants Xiaomi.
 
-![](./IMG_20170125_163640.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-du-detecteur-douverture-de-porte-xiaomi/img_20170125_163640)
 
 Box Xiaomi Home avec les capteurs supplémentaire.
 

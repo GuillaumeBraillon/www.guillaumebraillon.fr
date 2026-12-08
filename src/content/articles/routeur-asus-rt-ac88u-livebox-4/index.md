@@ -26,7 +26,7 @@ thumbnail: Asus-RTAC88U-Livebox4-e1537302849284.png
 > L’interface **Web d’ASUS Asuswrt** et surtout la **version Merlin**, sont très **fonctionnels** et la **prise en main** est **rapide**. Il est possible, entre autres, de surveiller le réseau, d’utiliser un VPN, et de **protéger** votre **réseau** domestique contre les logiciels malveillants et les intrus…
 > Pour plus d’infos, allez voir sur le site d’[ASUS](https://www.asus.com/fr/Networking/RT-AC88U/), il y a toutes les informations nécessaires.
 
-![Asus Rt-AC88U](./Asus-RTAC88U-Livebox4.png)
+![Asus Rt-AC88U](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/routeur-asus-rt-ac88u-livebox-4/asus-rtac88u-livebox4)
 
 ![](https://ir-fr.amazon-adsystem.com/e/ir?t=guilbraimespa-21&l=li3&o=8&a=B018WJTTG6)
 
@@ -48,7 +48,7 @@ Le routeur est disponible sur Gearbest et sur [Amazon](http://amzn.to/2DHgVnQ).
 
 ### L’interface web d’ASUS Asuswrt
 
-![Asus Rt-AC88U](./Asus-RTAC88U-1.png)
+![Asus Rt-AC88U](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/routeur-asus-rt-ac88u-livebox-4/asus-rtac88u-1)
 
 Oui c’est du chinois, lorsque je me suis connecté au routeur, j’ai été un peu **dérouté** par **l’interface** dans cette langue. En général lors de l’installation, l’interface est en anglais, ou du moins, il y a une liste pour choisir la langue. Là, ce n’était pas le cas, J’ai donc dû chercher un peu.
 
@@ -63,7 +63,7 @@ Une fois le routeur en Français, **l’installation** se fait très facilemen
 - **Mode Point d’accès** : C’est la même chose que le mode répéteur sauf qu’il faut le connecter à sa box en ethernet et non en wifi.
 - **Media Bridge** : Ce mode nécessite d’avoir **deux** [Rt-AC88U](http://amzn.to/2DHgVnQ). C’est un peu l’inverse du mode Point d’accès. Les **2 routeurs** sont reliés en wifi et le signal est envoyé par les ports ethernet.
 
-![](./Asus-RTAC88U-2.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/routeur-asus-rt-ac88u-livebox-4/asus-rtac88u-2)
 
 ### L’interface web d’ASUS Asuswrt Merlin
 
@@ -89,7 +89,7 @@ Depuis l’interface Web de votre **routeur** aller dans :
 
 Attendez quelques minutes et ça devrait être bon. Vous devriez voir le logo « **Powered by Asuswrt-Merlin** » en haut à gauche.
 
-![](./Asus-RTAC88U-2-1.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/routeur-asus-rt-ac88u-livebox-4/asus-rtac88u-2-1)
 
 ## Configuration du routeur avec une Livebox
 
@@ -135,7 +135,7 @@ Pour cela, on va **changer** le **DHCP** de la **Livebox**, pour attribuer des 
 - **Supprimer** tous les baux créés.
 - **Enregistrer**.
 
-![](./Asus-RTAC88U-5-1.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/routeur-asus-rt-ac88u-livebox-4/asus-rtac88u-5-1)
 
 Vous pouvez maintenant **arrêter votre Livebox**, **débrancher** tous vos **appareils** reliés en **ethernet** et on va alors pouvoir **brancher** le **routeur**.
 
@@ -162,7 +162,7 @@ Par défaut, le **routeur** a comme **adresse** **192.168.1.1**, on ne sera donc
 - **Valider** l’écran récapitulatif.
 - Vous êtes maintenant **connecté** sur l’interface **ASUS WRT** du routeur.
 
-![](./Asus-RTAC88U-6-1.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/routeur-asus-rt-ac88u-livebox-4/asus-rtac88u-6-1)
 
 Pour finir, il faut retourner dans l’interface de la Livebox ([http://192.168.0.1/](http://192.168.0.1/)).
 
@@ -275,7 +275,7 @@ Après avoir tout reconfiguré, en me baladant dans les menus, je suis tombé su
 
 J’ai donc évidement sélectionné « **Europe** » et après un reboot du routeur, miracle ! les canaux **Wifi 5G européens étaient disponibles** .
 
-![](./Asus-RTAC88U-3.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/routeur-asus-rt-ac88u-livebox-4/asus-rtac88u-3)
 
 Paramètres avancés / Sans fil / Professionnel / Bande : 5Ghz / Région : Europe.
 
@@ -287,6 +287,6 @@ Avec le recul je pense que lors de la première **mise en route**, quand le rou
 
 Si l’idée d’avoir un **routeur en chinois** vous fait un peu peur, je vous **conseille** de l’acheter sur un **site plus connu** comme [Amazon](http://amzn.to/2DHgVnQ), pour une **centaine d’euros de plus** [313 €](http://amzn.to/2DHgVnQ) (Février 2018) les clients [prime](https://www.amazon.fr/prime?tag=guilbraimespa-21) le recevront en 24h.
 
-[![](./Asus-RTAC88U-0.jpg)](http://amzn.to/2DHgVnQ)En fonction de vos **besoins** la gamme des **routeurs ASUS** est assez large.
+[![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/routeur-asus-rt-ac88u-livebox-4/asus-rtac88u-0)](http://amzn.to/2DHgVnQ)En fonction de vos **besoins** la gamme des **routeurs ASUS** est assez large.
 
 <table style="width: 100%;"><tbody><tr><td><a href="https://www.amazon.fr/Asus-BRT-AC828-Routeur-AC2600-Dual-WAN/dp/B071VCVQ54/ref=as_li_ss_il?s=computers&amp;srs=7086729031&amp;rps=1&amp;ie=UTF8&amp;qid=1517700052&amp;sr=1-1&amp;keywords=routeur&amp;linkCode=li2&amp;tag=guilbraimespa-21&amp;linkId=8ef935a14eb38c5b1d2e56c5d8949181" target="_blank" rel="noopener noreferrer"><img decoding="async" src="//ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&amp;ASIN=B071VCVQ54&amp;Format=_SL160_&amp;ID=AsinImage&amp;MarketPlace=FR&amp;ServiceVersion=20070822&amp;WS=1&amp;tag=guilbraimespa-21" border="0"></a><img loading="lazy" decoding="async" style="border: none !important; margin: 0px !important;" src="https://ir-fr.amazon-adsystem.com/e/ir?t=guilbraimespa-21&amp;l=li2&amp;o=8&amp;a=B071VCVQ54" alt="" width="1" height="1" border="0"></td><td><ul><li>&nbsp;Amazon Prime : <a href="http://amzn.to/2nGlGD1">450€</a>.</li><li>Gearbest : 400€.&nbsp;</li></ul></td><td><a href="https://www.amazon.fr/Asus-RT-AC5300-Router-AC5300-Protection/dp/B018WJUGA4/ref=as_li_ss_il?s=computers&amp;srs=7086729031&amp;rps=1&amp;ie=UTF8&amp;qid=1517700313&amp;sr=1-6&amp;keywords=routeur&amp;linkCode=li2&amp;tag=guilbraimespa-21&amp;linkId=8a74ecffb472e01d6e843a55b74b6067" target="_blank" rel="noopener noreferrer"><img decoding="async" src="//ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&amp;ASIN=B018WJUGA4&amp;Format=_SL160_&amp;ID=AsinImage&amp;MarketPlace=FR&amp;ServiceVersion=20070822&amp;WS=1&amp;tag=guilbraimespa-21" border="0"></a><img loading="lazy" decoding="async" style="border: none !important; margin: 0px !important;" src="https://ir-fr.amazon-adsystem.com/e/ir?t=guilbraimespa-21&amp;l=li2&amp;o=8&amp;a=B018WJUGA4" alt="" width="1" height="1" border="0"></td><td><ul><li>&nbsp;Amazon Prime : <a href="http://amzn.to/2s7AoIS">340€</a>.</li><li>Gearbest : 260€.&nbsp;</li></ul></td></tr><tr><td>&nbsp;<img loading="lazy" decoding="async" src="./1501932621956131864.jpg" width="152" height="152"></td><td><ul><li>Gearbest : 160€.&nbsp;</li></ul></td><td><a href="https://www.amazon.fr/Asus-RT-AC68-Router-AC1900-Protection/dp/B00FL1IFM8/ref=as_li_ss_il?ie=UTF8&amp;linkCode=li2&amp;tag=guilbraimespa-21&amp;linkId=9472329591ba28f4946227917fc364eb" target="_blank" rel="noopener noreferrer"><img decoding="async" src="//ws-eu.amazon-adsystem.com/widgets/q?_encoding=UTF8&amp;ASIN=B00FL1IFM8&amp;Format=_SL160_&amp;ID=AsinImage&amp;MarketPlace=FR&amp;ServiceVersion=20070822&amp;WS=1&amp;tag=guilbraimespa-21" border="0"></a><img loading="lazy" decoding="async" style="border: none !important; margin: 0px !important;" src="https://ir-fr.amazon-adsystem.com/e/ir?t=guilbraimespa-21&amp;l=li2&amp;o=8&amp;a=B00FL1IFM8" alt="" width="1" height="1" border="0"></td><td><ul><li>&nbsp;Amazon Prime : <a href="http://amzn.to/2E9kv9N">150€</a>.</li><li>Gearbest : 120€.&nbsp;</li></ul></td></tr></tbody></table>

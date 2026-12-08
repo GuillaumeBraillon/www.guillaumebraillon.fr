@@ -66,23 +66,23 @@ Un interrupteur se trouve sous la télécommande, il permet d’activer l’auto
 
 Gris foncé et noir du plus bel effet, le XGIMI H2 ne mesure que 20 cm sur 13,5 cm pour un poids de 2,5 kg.
 
-![](./XGIMI-H2-10.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/videoprojecteur-xgimi-h2-global-version/xgimi-h2-10)
 
 Sur la face avant, en métal gris, il n’y a que l’objectif protégé par son cache automatique gravé du logo XGIMI, la caméra haute définition pour le réglage trapézoïdal et l’autofocus, ainsi que le logo Harman Kardon.
 
-![](./XGIMI-H2-9.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/videoprojecteur-xgimi-h2-global-version/xgimi-h2-9)
 
 Le dessus de l’appareil est, quant à lui, en plastique noir dépoli, excepté pour le bandeau tactile du réglage du volume. On retrouve ensuite un accès rapide aux boutons Play/Pause, Suivant, Speaker Mode et Power.
 
-![](./XGIMI-H2-15.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/videoprojecteur-xgimi-h2-global-version/xgimi-h2-15)
 
 Au dessous on y voit, au centre, un pas de vis pour fixer un trépied au format standard 3/4″ et à côté, le woofer Harman Kardon récompensé aux CES Innovation Award, iF Design Award et Red Dot Design Awards.
 
-![](./XGIMI-H2-58.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/videoprojecteur-xgimi-h2-global-version/xgimi-h2-58)
 
 Pour finir, l’arrière est totalement occupé par la grille de ventilation et les différentes connectiques qui permettent d’effectuer tous les branchements nécessaires.
 
-![](./XGIMI-H2-11.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/videoprojecteur-xgimi-h2-global-version/xgimi-h2-11)
 
 ## Branchement du XGIMI H2
 
@@ -97,7 +97,7 @@ Il est relativement simple de brancher l’appareil grâce aux différentes conn
 - Port Ethernet.
 - Prise power.
 
-![](./XGIMI-H2-12.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/videoprojecteur-xgimi-h2-global-version/xgimi-h2-12)
 
 Connectique du XGIMI H2
 
@@ -128,19 +128,19 @@ L’avantage est double :
 
 Une fois le branchement effectué, il ne reste plus qu’à installer le vidéoprojecteur. Pour cela, vous trouverez des supports pour vidéoprojecteurs sous forme de pieds qui se posent librement, ou sous forme de fixation murale ou au plafond. Si cela est possible vous pouvez aussi, comme je l’ai fait, le poser sur une étagère.
 
-![](./20181129131648_369341-160x160.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/videoprojecteur-xgimi-h2-global-version/20181129131648_369341-160x160)
 
 XGIMI C225B Support de Plafond
 
-![](./20181124165314_430661-160x160.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/videoprojecteur-xgimi-h2-global-version/20181124165314_430661-160x160)
 
 XGIMI F062S Support de Projecteur au Sol
 
-[![](./315NCEl0X9L._SY450_1-e1547736296922-270x130.jpg)](https://amzn.to/2TXBaBj)
+[![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/videoprojecteur-xgimi-h2-global-version/315ncel0x9l._sy450_1-e1547736296922-270x130)](https://amzn.to/2TXBaBj)
 
 XGIMI Angle de Support
 
-[![](./31YlgOtLO1L1-e1547736181669-270x130.jpg)](https://amzn.to/2HiMgPX)
+[![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/videoprojecteur-xgimi-h2-global-version/31ylgotlo1l1-e1547736181669-270x130)](https://amzn.to/2HiMgPX)
 
 XGIMI Plateau de Support
 
@@ -150,7 +150,7 @@ Il n’y a pas de « lens shift » (décalage de l’objectif) permettant de d�
 
 Toutes fois, le réglage de la distorsion trapézoïdale et la fonction Zoom permettront dans la majorité des cas de compenser le décalage.
 
-![](./XGIMI-H2-60-274x160.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/videoprojecteur-xgimi-h2-global-version/xgimi-h2-60-274x160)
 
 Angle de projection
 
@@ -160,7 +160,7 @@ Veillez à ne pas dépasser un angle de 45° horizontalement ou verticalement.
 
 Le zoom permet de réduire l’image afin de ne pas avoir d’ombre provoquée par des objets perturbateurs et ainsi ajuster parfaitement l’image sur le support de diffusion (Mur blanc, écran pour vidéoprojecteurs…).
 
-![](./XGIMI-H2-59.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/videoprojecteur-xgimi-h2-global-version/xgimi-h2-59)
 
 Le H2 sur une étagère
 
@@ -210,7 +210,7 @@ Au moment où j’écris cet article (Janvier 2019) la dernière mise à jour es
 - **Version GMUI** : 3.2.0
 - **Version Android** : Android 6.0
 
-![](./XGIMI-H2-67.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/videoprojecteur-xgimi-h2-global-version/xgimi-h2-67)
 
 L’interface Android GMUI​ 3.2.0
 
@@ -241,15 +241,15 @@ Il est possible d’utiliser le vidéoprojecteur tout en gardant sa Télé sans 
 
 J’utilise ce modèle qui fonctionne bien, mais qui nécessite d’appuyer sur un bouton pour passer de la télé au vidéoprojecteur.
 
-[![](./712XSIFdleL._SX679_1-160x160.jpg)](https://amzn.to/2QWP0Sk)
+[![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/videoprojecteur-xgimi-h2-global-version/712xsifdlel._sx679_1-160x160)](https://amzn.to/2QWP0Sk)
 
 Splitter HDMI bidirectionnel CEC | ARC
 
-![](./XGIMI-H2-10.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/videoprojecteur-xgimi-h2-global-version/xgimi-h2-10)
 
 ## [Ne ratez pas :](/videoprojecteur-xgimi-h2)
 
-[![](./XGIMI-H2-79-284x160.jpg)](#)
+[![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/videoprojecteur-xgimi-h2-global-version/xgimi-h2-79-284x160)](#)
 
 Tutoriel d'utilisation du Vidéoprojecteur Xgimi H2 (A venir...)
 

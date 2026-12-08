@@ -67,7 +67,7 @@ Voila ça c’est fait, même si c’est rébarbatif, c’est **important d’av
 
 Pour le conditionnement, on est loin des **classieux cartons Xiaomi,** mais plutôt dans le b**on gros carton marron !** Mais finalement, l’important, c’est qu’il **arrive** en **bon état**, surtout s’il vient depuis l’autre coté de la planète.
 
-![](./IMG_20170623_131902-1024x768.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/videoprojecteur-excelvan-cl720d/img_20170623_131902-1024x768)
 
 **Le carton contient :**
 
@@ -79,7 +79,7 @@ Pour le conditionnement, on est loin des **classieux cartons Xiaomi,** mais plut
 - Un fusible de rechange.
 - Un manuel utilisateur en anglais.
 
-![](./IMG_20170623_132135-1024x623.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/videoprojecteur-excelvan-cl720d/img_20170623_132135-1024x623)
 
 ## Conclusion
 

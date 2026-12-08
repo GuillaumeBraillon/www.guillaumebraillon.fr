@@ -20,7 +20,7 @@ thumbnail: Jeedom-scenarios-1-bouton.png
 > - **Long_click_press** : Désactive un scénario. Dans mon cas, le scénario d’extinction automatique de la prise qui commande la lumière du couloir des chambres.
 > - **Long_click_release** : Je ne l’utilise pas car je n’en voit pas trop l’intérêt, mais la structure du scénario reste la même que pour les autres.
 
-![](./Jeedom-scenarios-1-bouton.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-bouton-switch-xiaomi/jeedom-scenarios-1-bouton)
 
 ## Mode du scenario = Provoqué.
 
@@ -110,7 +110,7 @@ La première action du bouton, « simple click », est représentée sur le da
 
 Par contre, pour savoir si mon scénario « lumière couloir » est activé ou désactivé, j’ai ajouté une information à mon dashboard.
 
-![](./Jeedom-scenarios-2-bouton.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-bouton-switch-xiaomi/jeedom-scenarios-2-bouton)
 
 Lumière couloir est activée.
 

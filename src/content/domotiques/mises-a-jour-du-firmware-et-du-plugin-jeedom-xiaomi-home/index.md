@@ -31,7 +31,7 @@ _**Info** : Une seconde mise à jour a été poussé le 06/04/2017, a priori pa
 
 La mise à jour se fait depuis l’application « Mi-home » installée sur votre portable depuis **Profil / Settings / Check for Updates.**
 
-![](./Screenshot-09_27PM-avr.-02-2017-576x1024.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/mises-a-jour-du-firmware-et-du-plugin-jeedom-xiaomi-home/screenshot-09_27pm-avr.-02-2017-576x1024)
 
 Pour moi, la mise à jour du firmware n’a pas été de tout repos, car elle ne voulait pas démarrer.
 
@@ -58,7 +58,7 @@ _Mise à jour du plugin Jeedom de [Lunarok](https://market.jeedom.fr/index.php?v
 
 Rien de spécial, sous Jeedom faites la mise à jour comme toujours, depuis « **Roues crantées** » et « **Centre de mise à jour**« .
 
-![](./mise-a-jour-jeedom.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/mises-a-jour-du-firmware-et-du-plugin-jeedom-xiaomi-home/mise-a-jour-jeedom)
 
 Les commandes des composants peuvent mettre quelques minutes à remonter dans le plugin Xiaomi. N’hésitez pas à supprimer vos anciennes commandes si elles présentent des anomalies par contre vous risquez de mettre le bazar dans vos scénarios utilisant ces commandes si vous ne réattribuez pas les commandes à l’ancienne ID.
 
@@ -66,11 +66,11 @@ Les commandes des composants peuvent mettre quelques minutes à remonter dans le
 
 Avant de supprimer une commande il faut noter son ID qui se trouve dans la première colonne.
 
-![](./commandes-copie-ID.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/mises-a-jour-du-firmware-et-du-plugin-jeedom-xiaomi-home/commandes-copie-id)
 
 Apres avoir supprimer la commande il faut cliquer sur les roues crantées puis sur « **Cette commande remplace l’ID** » puis saisir l’ID de l’ancienne commande.
 
-![](./commandes-copie-ID-1.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/mises-a-jour-du-firmware-et-du-plugin-jeedom-xiaomi-home/commandes-copie-id-1)
 
 ### Gateway
 
@@ -78,9 +78,9 @@ Apres avoir supprimer la commande il faut cliquer sur les roues crantées puis s
 
 _**Nouveauté** : il est maintenant possible de jouer les sons présents dans la Gateway. Les sons par défaut, mais aussi l[es sons personnels que vous pouvez ajouter](/articles/installation-et-configuration-de-la-gateway-xiaomi#Changer_les_sonneries_du_Gateway) depuis l’application Mi-home._
 
-![](./gateway-new2.png)Depuis un scénario, sélectionner une commande et choisir l’équipement « **Gateway** » et la commande « **Jouer un son**« .
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/mises-a-jour-du-firmware-et-du-plugin-jeedom-xiaomi-home/gateway-new2)Depuis un scénario, sélectionner une commande et choisir l’équipement « **Gateway** » et la commande « **Jouer un son**« .
 
-![](./gateway-new3.png)Il faut ensuite sélectionner « **l’ID du son**« , ce n’est pas très pratique car il faut saisir un chiffre qui correspond à un son.
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/mises-a-jour-du-firmware-et-du-plugin-jeedom-xiaomi-home/gateway-new3)Il faut ensuite sélectionner « **l’ID du son**« , ce n’est pas très pratique car il faut saisir un chiffre qui correspond à un son.
 
 - **Les sons alarmes (de 0 à 8).**
 
@@ -138,14 +138,14 @@ _**Nouveauté**: Il est possible d’avoir le niveau de luminosité de la pièce
 
 L’unité de mesure qui est normalement en Lux, est pour le moment inconnue, chez moi en pleine journée j’arrive à un maximum de **1292** et la nuit à **322**.
 
-![](./chart-833x1024.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/mises-a-jour-du-firmware-et-du-plugin-jeedom-xiaomi-home/chart-833x1024)
 
 #### Commandes illuminations erroné (Résolu)
 
-- **Symptômes** : Présence de commandes « **Illumination, illumination on et off**« . Sur le widget, on a une ampoule et des boutons On Off.![](./gateway-new1.png)
+- **Symptômes** : Présence de commandes « **Illumination, illumination on et off**« . Sur le widget, on a une ampoule et des boutons On Off.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/mises-a-jour-du-firmware-et-du-plugin-jeedom-xiaomi-home/gateway-new1)
 - **Solutions** : _Supprimer les commandes et attendre qu’elles remontent._ Il est aussi possible de changer le type en numérique, au lieu de binaire et pour le widget, enlever le type light. Si vous ne pouvez pas faire la modification, il faut décocher « **Afficher** » sur la commande et « **Sauvegarder**« .
 
-![](./gateway-new4.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/mises-a-jour-du-firmware-et-du-plugin-jeedom-xiaomi-home/gateway-new4)
 
 ### Prise connectée (En partie Résolu)
 
@@ -156,7 +156,7 @@ L’unité de mesure qui est normalement en Lux, est pour le moment inconnue, ch
 - **Puissance consommée** (kWh) : Fonctionnel.
 - **Utilisation** : L’information remontée 0 ou 1 est assez aléatoire, en même temps je ne vois pas la différence avec le statu.
 
-![](./gateway-new5.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/mises-a-jour-du-firmware-et-du-plugin-jeedom-xiaomi-home/gateway-new5)
 
 **Info** : J’ai supprimé les commandes, mais lorsqu’elles sont remontées, il n’y avait toujours pas d’information.
 
@@ -198,7 +198,7 @@ On voit bien que la porte était ouverte depuis 300 secondes à **15:16:08** p
 
 Pour palier à ce fonctionnement qui ne me convient pas j’ai fait un virtuel qui calcul le temps écoulé depuis le dernier changement d’état. Du coup j’ai aussi un **no_open**. J’utilise aussi cette fonction pour le **no_motion** des capteurs de mouvements qui ont à peu prés le même fonctionnement.
 
-![](./No_close.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/mises-a-jour-du-firmware-et-du-plugin-jeedom-xiaomi-home/no_close)
 
 ## Conclusion
 

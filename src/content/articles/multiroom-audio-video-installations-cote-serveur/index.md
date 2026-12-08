@@ -121,7 +121,7 @@ Pour créer l’utilisateur Kodi :
 - Mot de passe : **de votre choix**
 - Privilèges globaux : **Tout cocher**
 
-![](./MultiRoom-Kodi-1-1.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/multiroom-audio-video-installations-cote-serveur/multiroom-kodi-1-1)
 
 ### Partage de fichier NFS
 

@@ -30,9 +30,9 @@ Il faut dans un **premier** temps **activer** le **mode** **développeur** dans 
 - **Aller dans** : 3 points, Developer Mode et activer l’option puis cliquer sur « **Agree**« .
 - **Aller dans** : Plugin Xiaomi Home cliquer sur « **Scan Yeelight**« .
 
-![](./yeelight.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/ampoules-xiaomi-yeelight-dans-jeedom/yeelight)
 
-- **Aller dans** : Mes Yeelight et votre ampoule devrait apparaître, cliquer dessus pour plus de réglages.![](./yeelight-1.png)
+- **Aller dans** : Mes Yeelight et votre ampoule devrait apparaître, cliquer dessus pour plus de réglages.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/ampoules-xiaomi-yeelight-dans-jeedom/yeelight-1)
 
 N’hésitez pas à **éteindre** et **allumer** **l’ampoule** via **l’application,** pour **forcer** un peu la main à **Jeedom**.
 
@@ -42,11 +42,11 @@ Il est possible de **contrôler** les ampoules via les **dashboard** et via les 
 
 Les commandes sur le **dashboard** sont **paramétrables** via l’onglet **commande** de l’ampoule. Par défaut, il est possible de c**hoisir la couleur**, ou **d’éteindre** via la couleur noire. Il y a aussi **2 boutons ON et OFF**, puis un **curseur** pour la **température** des **blancs** (1700 à 6500) et de **luminosité** (0 à 100).
 
-![](./yeelight-3.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/ampoules-xiaomi-yeelight-dans-jeedom/yeelight-3)
 
 _Personnellement, je règle la **luminosité** minimum **à 1** pour ne **pas** que l’ampoule **s’éteigne** complètement lorsqu’elle est au **minimum**._
 
-![](./yeelight-2.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/ampoules-xiaomi-yeelight-dans-jeedom/yeelight-2)
 
 Contrairement à la lampe de chevet, il est **possible** **d’allumer** la **lumière** en changeant la **luminosité** ou la **température** des blancs et le **réglage** de la **couleur** peut être fait **offline,** afin que la **lumière** soit de la **bonne** **couleur** lors de **l’allumage**.
 
@@ -71,7 +71,7 @@ Mal à la tête ? On respire !!! Le **plugin** utilise les valeurs **hexadécima
 - **Cliquer** sur le **rectangle** de couleur (noir).
 - **Sélectionner** une **couleur** dans la palette et cliquer sur **OK**.
 
-![](./yeelight-5.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/ampoules-xiaomi-yeelight-dans-jeedom/yeelight-5)
 
 #### **HSV** : (_Hue Saturation Value)_
 
@@ -95,7 +95,7 @@ La **saturation** est **réglable** via la commande « **Définir saturation HS
 
 - **Value** (Valeur) : C’est la **luminosité** qui est gérée de la **même** façon que pour le **RGB et le HSV** via la commande « **Luminosité**« .
 
-![](./Triangulo_HSV.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/ampoules-xiaomi-yeelight-dans-jeedom/triangulo_hsv)
 
 Source Wikipedia https://fr.wikipedia.org/wiki/Teinte\_Saturation\_Valeur
 
@@ -115,7 +115,7 @@ Pour le **virtuel** rien de bien sorcier, il suffit de faire un **bouton On / Of
 
 Au niveau des **valeurs** de la **luminosité**, je mets un **minimum** de **« 1 »** pour ne **pas** pouvoir **éteindre** l’ampoule complètement via la commande Luminosité.
 
-![](./yeelight-9.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/ampoules-xiaomi-yeelight-dans-jeedom/yeelight-9)
 
 #### Widget
 
@@ -123,7 +123,7 @@ Pour le **widget**, je crée un **widget On /Off** avec les images suivantes. Je
 
 Et pour le même prix, je vous **partage** le fichier **PSD** pour **Photoshop** : [Widget Yeelight RGB](/xiaomi-yeelight-ampoules-e27-wifi-couleurs-et-blanc/widget-yeelight-rgb).
 
-![](./yeelight-7.png) [![](./yeelight-6.png)](/xiaomi-yeelight-ampoules-e27-wifi-couleurs-et-blanc/yeelight-6)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/ampoules-xiaomi-yeelight-dans-jeedom/yeelight-7) [![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/ampoules-xiaomi-yeelight-dans-jeedom/yeelight-6)](/xiaomi-yeelight-ampoules-e27-wifi-couleurs-et-blanc/yeelight-6)
 
 Si vous n’êtes **pas à l’aise** avec les **virtuels** et **Widgets**, je vous invite à (re)**lire** l’article **[Lumières & Bouton Switch Xiaomi](/articles/jeedom-scenario-lumieres-bouton-switch-xiaomi)** dans lequel je détaille la marche à suivre.
 

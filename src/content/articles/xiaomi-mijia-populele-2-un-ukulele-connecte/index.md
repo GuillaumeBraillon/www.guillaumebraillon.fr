@@ -46,11 +46,11 @@ A la fin de l’enregistrement il est possible de **régler les volumes** et de 
 
 Pour retrouver votre composition il faudra aller dans le menu **« Profil »** puis **« My songs »**, vous pourrez alors **écouter** et **partager** le **fichier**.
 
-![Xiaomi Mijia Populele 2](./IMG_20190725_111112.jpg)
+![Xiaomi Mijia Populele 2](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-populele-2-un-ukulele-connecte/img_20190725_111112)
 
 ## [Ne ratez pas :](/videoprojecteur-xgimi-h2)
 
-![Populele 2 Smart Ukulele](./20190117142108_335021-160x160.jpg)
+![Populele 2 Smart Ukulele](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-populele-2-un-ukulele-connecte/20190117142108_335021-160x160)
 
 Populele 2 Smart Ukulele
 

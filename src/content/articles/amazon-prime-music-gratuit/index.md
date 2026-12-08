@@ -27,7 +27,7 @@ thumbnail: Prime-Music-1-1.png
 >
 > Le service musical d’Amazon, **[Prime Music,](https://www.amazon.fr/prime?tag=guilbraimespa-21)** est aussi disponible pour les **non-membres** d’[**Amazon Prime**](https://www.amazon.fr/prime?tag=guilbraimespa-21) avec les formules **[Amazon Music Unlimited](https://www.amazon.fr/gp/dmusic/promotions/AmazonMusicUnlimited?tag=guilbraimespa-21)** qui offrent, en plus, **50 millions de titres** en **écoute illimité.**
 
-[![Amazon PrimeMusic](./Prime-Music-1-1.png)](https://www.amazon.fr/gp/dmusic/promotions/AmazonMusicUnlimited?tag=guilbraimespa-21)
+[![Amazon PrimeMusic](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/amazon-prime-music-gratuit/prime-music-1-1)](https://www.amazon.fr/gp/dmusic/promotions/AmazonMusicUnlimited?tag=guilbraimespa-21)
 
 ## Les offres Amazon Prime Music
 
@@ -105,7 +105,7 @@ Rappel des offres [**Amazon Music Unlimited**](https://www.amazon.fr/gp/dmusic/p
 
 Evidemment il est possible d’écouter Amazon [Prime Music](https://www.amazon.fr/prime?tag=guilbraimespa-21) sur presque tous les appareils connectés.
 
-[![Amazon PrimeMusic](./Prime-Music-2.png)](https://www.amazon.fr/gp/dmusic/promotions/AmazonMusicUnlimited?tag=guilbraimespa-21)
+[![Amazon PrimeMusic](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/amazon-prime-music-gratuit/prime-music-2)](https://www.amazon.fr/gp/dmusic/promotions/AmazonMusicUnlimited?tag=guilbraimespa-21)
 
 Avec l’application **Android** vous pouvez facilement **Chromecaster** la musique sur un appareil compatible comme une **Mi-Box**.
 
@@ -135,6 +135,6 @@ Si avec tout ça **vous n’arrivez toujours pas à vous décider**, sachez que 
 
 _**Info** : Pour ne profiter que des **30 jours de l’offre [Amazon Prime](https://www.amazon.fr/prime?tag=guilbraimespa-21)\*\***,** il suffit de cliquer sur « **Fin adhésion** » dans les **30 jours\*\*._
 
-![Amazon Prime Music](./primevideo4.png)
+![Amazon Prime Music](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/amazon-prime-music-gratuit/primevideo4)
 
-[![](./amazon-prime.jpg)](https://www.amazon.fr/prime?tag=guilbraimespa-21)
+[![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/amazon-prime-music-gratuit/amazon-prime)](https://www.amazon.fr/prime?tag=guilbraimespa-21)

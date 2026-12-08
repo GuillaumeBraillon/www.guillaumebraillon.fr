@@ -146,11 +146,11 @@ A présent il faut vous munir de la télécommande qui contrôle le volet que vo
 - Depuis Jeedom, appuyer sur le bouton « Tester » de la commande « Programme ».
 - Pour être sûr que le volet est bien associé, cliquer sur le bouton « Tester » d’une des commandes.
 
-![Volets Somfy RTS dans Jeedom avec RFXcom](./RFXcom-28.png)
+![Volets Somfy RTS dans Jeedom avec RFXcom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-plugin-rfxcom-et-volets-somfy-rts/rfxcom-28)
 
 Volets dans le Dashboard
 
-![Volets Somfy RTS dans Jeedom avec RFXcom](./RFXcom-29.png)
+![Volets Somfy RTS dans Jeedom avec RFXcom](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-plugin-rfxcom-et-volets-somfy-rts/rfxcom-29)
 
 Exemple sur Design jeedom
 

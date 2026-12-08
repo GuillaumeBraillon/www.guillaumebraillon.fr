@@ -21,7 +21,7 @@ thumbnail: Jeedom-scenarios-Monitoring-1.png
 
 Le scénario sera provoqué [directement par les commandes du plugin](#configuration-des-commandes-pour-le-declenchement), on ne choisit donc pas de déclencheur.
 
-![](./Jeedom-scenarios-Monitoring-1.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-alertes-monitoring/jeedom-scenarios-monitoring-1)
 
 ## Action
 
@@ -61,7 +61,7 @@ $scenario->setData("NotifMessage", "
 
 J’affecte à la fonction « **NotifMessage** » le texte en html que je recevrais dans mon mail. Les commandes sont celles fournies par le plugin Monitoring.
 
-![](./Jeedom-scenarios-Monitoring-4.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-alertes-monitoring/jeedom-scenarios-monitoring-4)
 
 ### Scenario
 
@@ -86,12 +86,12 @@ Depuis le menu de Jeedom faire :
 2.  Ouvrir l’équipement qui correspond à **Jeedom.**
 3.  Aller dans **« Commandes ».**
 4.  Descendre jusqu’à « **Température CPU**« .
-5.  Cliquer sur la **roue crantée**.![](./Jeedom-scenarios-Monitoring-2.png)
+5.  Cliquer sur la **roue crantée**.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-alertes-monitoring/jeedom-scenarios-monitoring-2)
 6.  Aller dans l’onglet « **Configuration avancée ».**
 
 #### Action sur la valeur
 
-- **![](./Jeedom-scenarios-Monitoring-3.png)Action sur valeur, Si** : Supérieur 60
+- **![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-alertes-monitoring/jeedom-scenarios-monitoring-3)Action sur valeur, Si** : Supérieur 60
 - **Plus de (min) :** 3
 - **Scenario :** #\[Hardware\]\[Alertes\]\[Monitoring Jeedom\]#
 - **Action :** START

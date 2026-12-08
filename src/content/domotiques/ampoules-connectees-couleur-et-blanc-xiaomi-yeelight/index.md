@@ -23,7 +23,7 @@ thumbnail: IMG_20170906_215024-e1537304438409.jpg
 >
 > _**Les ampoules Xiaomi Yeelight sont compatible avec la box domotique Jeedom, grâce au plugin Xiaomi, le tutoriel d’installation est disponible ici : [Ampoules Xiaomi Yeelight dans Jeedom](/articles/ampoules-xiaomi-yeelight-dans-jeedom).**_
 
-![](./IMG_20170825_125747-768x1024.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/ampoules-connectees-couleur-et-blanc-xiaomi-yeelight/img_20170825_125747-768x1024)
 
 ## Présentation
 
@@ -71,7 +71,7 @@ Vous savez **installer** une **ampoule classique** ? Et bien vous savez **insta
 
 Rien de bien compliqué, car elles ont les **mêmes** pas de **vis** que les **ampoules** **normales**. Attention tout de même, car elles sont un peu **plus** **longues**, ce qui pourrait poser problème sur certains modèles de lustres.
 
-![](./IMG_20170906_215024.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/ampoules-connectees-couleur-et-blanc-xiaomi-yeelight/img_20170906_215024)
 
 Dés le **branchement,** l’ampoule **s’allume.** Pour **l’éteindre,** appuyez sur **l’interrupteur** de la lampe et **appuyer** à nouveau pour **l’allumer**. 🙂
 
@@ -108,7 +108,7 @@ Dans le cas où **l’ampoule** à été **éteinte** **via** le **Wifi,** il su
 
 **L’application** est **simple** à utiliser et très **intuitive**.
 
-**L’écran** se divise en **2 parties** :![](./Screenshot_20170514-031310-576x1024.png)
+**L’écran** se divise en **2 parties** :![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/ampoules-connectees-couleur-et-blanc-xiaomi-yeelight/screenshot_20170514-031310-576x1024)
 
 1.  La partie **inférieure** permet de **choisir** les différents **modes**.
     - **Hue** (Teinte) : Gestion des couleurs.
@@ -127,7 +127,7 @@ Dans le cas où **l’ampoule** à été **éteinte** **via** le **Wifi,** il su
       - **Colors** : Permet de choisir les 4 couleurs à alterner.
       - **Color Picker** : Permet de sélectionner les couleurs à alterner depuis une image.
 
-![](./Screenshot_20170514-045535.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/ampoules-connectees-couleur-et-blanc-xiaomi-yeelight/screenshot_20170514-045535)
 
 #### Menu configuration
 

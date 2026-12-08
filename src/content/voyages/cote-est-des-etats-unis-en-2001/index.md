@@ -10,9 +10,9 @@ thumbnail: "02.jpg"
 
 _Carnet de voyage de mon 1er voyage seul à l'étranger. Je suis parti à New York en mai 2001, puis j'ai bougé sur la côte Est, de Washington à Chicago, en passant par Saint-Louis, Memphis et plein d'autres villes..._
 
-![USA](map1.jpg)
+![USA](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/voyages/cote-est-des-etats-unis-en-2001/map1)
 
-![coteest](map2.jpg)
+![coteest](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/voyages/cote-est-des-etats-unis-en-2001/map2)
 
 ---
 
@@ -22,7 +22,7 @@ _Carnet de voyage de mon 1er voyage seul à l'étranger. Je suis parti à New Yo
 
 J'ai pris l'avion à Lyon à 10h10. Bon voyage d'environ sept heures, je suis arrivé à New York à midi, heure de New York. Il fait 30 °C.
 
-![02](02.jpg)
+![02](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/voyages/cote-est-des-etats-unis-en-2001/02)
 
 Après avoir tourné un bon quart d'heure dans l'aéroport, j'ai rencontré des Français qui m'ont proposé de partager un taxi pour rejoindre Manhattan. Ils sont allés à Madison Street à leur hôtel. Là, c'est le vrai départ pour moi.
 
@@ -32,7 +32,7 @@ Je me suis posé sur un banc à Central Park et j'ai cherché une auberge ou une
 
 Une fois arrivé dans l'auberge, j'ai pris une chambre — enfin, un lit dans une chambre de quatre personnes. Mes affaires rangées, je suis allé visiter les alentours. Je suis en plein centre de Times Square.
 
-![newyork_06](newyork_06.jpg)
+![newyork_06](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/voyages/cote-est-des-etats-unis-en-2001/newyork_06)
 
 J'ai trouvé que les rues ressemblaient à « Walt Disney », c'est grandiose. Des écrans géants de partout, des pubs pour les voitures sur les façades des immeubles !
 
@@ -42,7 +42,7 @@ Après avoir passé une bonne heure dans les CD, je suis retourné me balader da
 
 Je suis entré pour demander le prix du concert de ce soir (il y a Wilson Pickett) et j'ai discuté avec la vendeuse de souvenirs.
 
-![25](25.jpg)
+![25](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/voyages/cote-est-des-etats-unis-en-2001/25)
 
 Le concert coûtait 37,50 $ (260,24 F), trop cher. Je lui ai demandé pour BB King qui passait jeudi 17 et samedi 19 mai : 55 $, soit 385,10 francs — un peu cher pour mon budget. Et je pense qu'à Chicago je trouverai de meilleures opportunités. New York, c'est New York…
 
@@ -178,7 +178,7 @@ J'ai discuté avec l'Espagnol qui m'a dit qu'il voulait trouver du travail pour 
 
 ## Statue de la Liberté
 
-![Usa_2001](Usa_2001.jpg)
+![Usa_2001](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/voyages/cote-est-des-etats-unis-en-2001/usa_2001)
 
 Aujourd'hui je suis allé voir la **Statue de la Liberté**. Je suis descendu à pied jusqu'au World Trade Center mais je ne m'y suis pas arrêté — j'y retournerai. J'ai pris le bateau et je suis arrivé à l'île. Je suis monté à pied jusqu'au 1er étage car il était trop tard pour aller jusqu'en haut et redescendre à l'heure pour le bateau.
 
@@ -335,7 +335,7 @@ J'ai passé la soirée avec tout le groupe que nous formons et on est allé dans
 Aujourd'hui je pars pour Washington par le bus de 14h00, s'il y a de la place — sinon je suis mal.
 Ce matin je vais aller chercher mon **Ameripass** pour 7 jours pour pouvoir aller à Richmond, Chicago et aussi me balader où je veux.
 
-![nordest](nordest.jpg)
+![nordest](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/voyages/cote-est-des-etats-unis-en-2001/nordest)
 
 À 10h30 je suis parti au Central Bus pour prendre mon Ameripass. Mais là, au guichet, ils m'ont dit que le seul bus pour Richmond partait à 12h00 et il était 11h25. J'ai donc couru à l'auberge — qui est à la 20e rue — pour prendre mon sac, rendre la clef, et retourner au Central Bus — qui est à la 40e rue — tout ça en moins de 30 minutes. Je suis arrivé à 12h10, le bus était parti. Mais beaucoup de personnes attendaient et j'ai demandé si le bus allait à Richmond : c'était le cas, donc j'ai attendu le départ à 12h45. Là, le chauffeur m'a dit que sur le quai d'en face il y avait un bus direct pour Richmond — je suis allé le prendre. La femme du guichet était vraiment à la rue.
 
@@ -359,4 +359,4 @@ Déjà si vous avez tout lu, chapeau — parce que moi je ne l'ai jamais relu, c
 
 Voilà où je me suis aussi baladé :
 
-![sudouest](sudouest.jpg)
+![sudouest](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/voyages/cote-est-des-etats-unis-en-2001/sudouest)

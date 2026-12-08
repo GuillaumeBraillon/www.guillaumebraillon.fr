@@ -26,7 +26,7 @@ Dans cette évolution du scénario, de nouvelles conditions sont prises en compt
 - S’il y a au-moins 5 changements d’état de la lampe en 5 minutes, quel que soit l’heure de la journée, alors la lumière reste allumée pendant 10 minutes. Le but est d’éviter que la lumière s’allume et s’éteigne sans arrêt, afin d’économiser l’ampoule et éviter de surcharger Jeedom avec des lancements de scénarios en boucle.
 - J’ai aussi ajouté un test pour savoir si je suis en période de vacances scolaires, weekend ou jour férié et en fonction de ça, j’adapte les horaires d’allumage fixe. J’utilise pour cela les informations fournies par le plugin « [Informations du jour](https://market.jeedom.fr/index.php?v=d&p=market&type=plugin&plugin_id=dayinfo)« .
 
-![](./Jeedom-scenarios-lumieres-couloir-Plus-1.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-lumiere-sur-presence-evolution/jeedom-scenarios-lumieres-couloir-plus-1)
 
 **Versions alternatives du scenario :**
 
@@ -137,31 +137,31 @@ Aller dans les réglages du détecteur de mouvement, en cliquant sur la tuile de
 
 - Il faut inverser l’icone car lorsqu’il n’y a pas de mouvement, l’icone représente un personnage en mouvement et lorsqu’il y a un mouvement, on a un signe « valider ».
 
-![](./Jeedom-scenarios-1-lumieres-salon.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-lumiere-sur-presence-evolution/jeedom-scenarios-1-lumieres-salon)
 
 Pas de mouvement
 
-![](./Jeedom-scenarios-5-lumieres-salon.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-lumiere-sur-presence-evolution/jeedom-scenarios-5-lumieres-salon)
 
 Mouvement détecté
 
 Pour cela, dans le réglage de la commande « **Status**« , il faut cocher « **Inverser**« .
 
-![](./Jeedom-scenarios-2-lumieres-salon.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-lumiere-sur-presence-evolution/jeedom-scenarios-2-lumieres-salon)
 
 - Maintenant, lorsqu’il n’y a pas de mouvement depuis un certain temps, la commande « **no_motion** » renvoie un temps en secondes, ce qui n’est pas très parlant.
 
 Nous allons ajouter une formule pour convertir les secondes en minutes. Pour cela il faut aller dans les « **Roues crantées** » à coté du bouton « **Test** » de la commande « **no_motion**« , puis dans « **Configuration avancée**« .
 
-Là ajouter « **#value#/60** » dans le champ « **Formule de calcul**« . ![](./Jeedom-scenarios-6-lumieres-salon-1-e1487012303640.png)**Tips** : Vous pouvez appliquer cette formule aux autres capteurs de mouvement, en cliquant sur « **Appliquer à**« .
+Là ajouter « **#value#/60** » dans le champ « **Formule de calcul**« . ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-lumiere-sur-presence-evolution/jeedom-scenarios-6-lumieres-salon-1-e1487012303640)**Tips** : Vous pouvez appliquer cette formule aux autres capteurs de mouvement, en cliquant sur « **Appliquer à**« .
 
-- Maintenant on a un 3 au lieu de 180.![](./Jeedom-scenarios-7-lumieres-salon.png)
+- Maintenant on a un 3 au lieu de 180.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-lumiere-sur-presence-evolution/jeedom-scenarios-7-lumieres-salon)
 
 Pour que se soit un peu plus sympa, on va changer l’unité de mesure, soit les minutes **« (min)** » et on va changer le « **no_motion** » en  par exemple « **Calme depuis :**  » dans les réglages des commandes.
 
-![](./Jeedom-scenarios-8-lumieres-salon.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-lumiere-sur-presence-evolution/jeedom-scenarios-8-lumieres-salon)
 
-Et voilà : ![](./Jeedom-scenarios-9-lumieres-salon.png)
+Et voilà : ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-lumiere-sur-presence-evolution/jeedom-scenarios-9-lumieres-salon)
 
 \[alert-warning\]Le statu no_motion est incrémenté à 120, 180, 300, 600, 1200 et 1800 secondes, soit un maximum de 30 minutes.\[/alert-warning\]
 
@@ -169,17 +169,17 @@ Et voilà : ![](./Jeedom-scenarios-9-lumieres-salon.png)
 
 Pour la tuile de la lumière, on peut aussi l’améliorer, pour l’instant elle ressemble à ça :
 
-![](./Jeedom-scenarios-10-lumieres-salon.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-lumiere-sur-presence-evolution/jeedom-scenarios-10-lumieres-salon)
 
 Pour avoir simplement une tuile, avec le nom de la prise ou de la lampe et un bouton ampoule qui permet de savoir si la lampe est allumée ou pas et le cas échéant, changer le statut en cliquant dessus, il faut :
 
 Aller dans les réglages « **Commandes** » de l’équipement. Décocher les 2 premières cases à cocher « **Afficher**« .
 
-![](./Jeedom-scenarios-11-lumieres-salon.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-lumiere-sur-presence-evolution/jeedom-scenarios-11-lumieres-salon)
 
 Et voilà :
 
-![](./Jeedom-scenarios-12-lumieres-salon.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-lumiere-sur-presence-evolution/jeedom-scenarios-12-lumieres-salon)
 
 ## Conclusion
 

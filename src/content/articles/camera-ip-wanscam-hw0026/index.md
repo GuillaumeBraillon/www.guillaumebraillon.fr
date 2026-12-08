@@ -20,7 +20,7 @@ thumbnail: IMG_20180306_154001.jpg
 >
 > Il est **possible** de ne pas utiliser le socle et ainsi de facilement **dissimuler** la **caméra**.
 >
-> ![](./IMG_20180306_153823.jpg)
+> ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/camera-ip-wanscam-hw0026/img_20180306_153823)
 >
 > La caméra est livrée avec le socle, un adaptateur secteur, un mode d’emploi en Anglais, des vis de fixation et une aiguille pour faire un reset.
 >
@@ -44,7 +44,7 @@ thumbnail: IMG_20180306_154001.jpg
 >
 > La liste est relativement longue, il est donc possible de faire **beaucoup de réglages** sur cette caméra IP Wanscam HW0026. Je vous invite à lire le [**manuel d’utilisation** (en anglais)](http://www.wanscam.com/xiazai/download/HW/HW_User%20manual%20-%20English.pdf) si vous voulez utiliser des fonctions plus spécifiques.
 >
-> ![Wanscam HW0026](./IMG_20180306_154001.jpg)
+> ![Wanscam HW0026](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/camera-ip-wanscam-hw0026/img_20180306_154001)
 >
 > _Attention, l**’adaptateur secteur fournis** est bien au format Européen, mais il est **trop gros** pour être branché sur les prises avec terre, donc **inutile** dans la plupart des cas. Du coup n’hésitez pas à prendre le modèle avec **prise US** si il est **moins cher** car d_an_s les 2 cas il faudra **acheter** un adaptateur secteur du type EU Plug Power Adapter à **0,78€ sur Gearbest** ou [Chargeur secteur USB 5 Watt, 1A](https://amzn.to/2HhsMpq) à **2,55 € sur Amazon**._
 
@@ -54,14 +54,14 @@ La configuration est assez **simple** grâce à un système de **QR code** à fl
 
 Une fois **l’installation** **terminée,** vérifiez que vous êtes bien **connecté** au **wifi** de votre logement.
 
-- Cliquer sur le **\+ en haut à droite de l’écran**.![Wanscam HW0026](./Screenshot_20180603-213800.jpg)
+- Cliquer sur le **\+ en haut à droite de l’écran**.![Wanscam HW0026](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/camera-ip-wanscam-hw0026/screenshot_20180603-213800)
 - Cliquer sur **Scanner QR code**.
 - Flasher le QR code sur le **socle** de la **caméra**.
-- Le **champ ID** devrait se remplir **automatiquement**.![Wanscam HW0026](./Screenshot_20180603-214112.jpg)
-- Saisir le **mot de passe admin**. Le mot de passe est sur le socle à côté du QR code.![Wanscam HW0026](./IMG_20180603_214202.jpg)
+- Le **champ ID** devrait se remplir **automatiquement**.![Wanscam HW0026](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/camera-ip-wanscam-hw0026/screenshot_20180603-214112)
+- Saisir le **mot de passe admin**. Le mot de passe est sur le socle à côté du QR code.![Wanscam HW0026](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/camera-ip-wanscam-hw0026/img_20180603_214202)
 - Cliquer sur **One Key** en haut de la page.
 - Saisir la **clé de votre Wifi**. Le wifi utilisé est celui sur lequel votre smartphone est connecté. Attention ! Il ne faut pas être sur un **wifi** en 5Ghz, mais bien en **2.4Ghz**.
-- Cliquer sur **XHA-commencez la configuration**. C’est la seconde ligne.![Wanscam HW0026](./Screenshot_20180603-222208.jpg)
+- Cliquer sur **XHA-commencez la configuration**. C’est la seconde ligne.![Wanscam HW0026](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/camera-ip-wanscam-hw0026/screenshot_20180603-222208)
 - Cliquer sur la **caméra** pour **finir** l’installation.
 
 ## Configuration de la caméra IP Wanscam HW0026
@@ -82,7 +82,7 @@ Le menu **Intelligent mode** va nous permettre de **configurer** avec précis
 
 _Info : Avant toute chose, il faut **installer** le **plugin** en cliquant sur **OCX** en haut à droite de la page._
 
-Une fois **dans** le **mode intelligent**, cliquez sur la **roue crantée** en bas a gauche, pour accéder aux **réglages.** N’hésitez pas à parcourir les menus pour voir tout ce qu’il est possible de faire avec cette camera. ![Wanscam HW0026](./Wanscam-0026.png)
+Une fois **dans** le **mode intelligent**, cliquez sur la **roue crantée** en bas a gauche, pour accéder aux **réglages.** N’hésitez pas à parcourir les menus pour voir tout ce qu’il est possible de faire avec cette camera. ![Wanscam HW0026](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/camera-ip-wanscam-hw0026/wanscam-0026)
 
 ### Réglage de l’heure de la caméra IP Wanscam HW0026
 
@@ -91,7 +91,7 @@ Une fois **dans** le **mode intelligent**, cliquez sur la **roue crantée** en b
 - Cliquer sur **Synchroniser le temps avec PC** (Sync with PC time).
 - Cliquer sur **Application** (Apply).
 
-_Info : Lors de la configuration le fuseau horaire à choisir n’est pas Paris GMT+1, mais Athènes GMT+2, pour être à l’heure._![Wanscam HW0026](./Wanscam-0026_1.png)
+_Info : Lors de la configuration le fuseau horaire à choisir n’est pas Paris GMT+1, mais Athènes GMT+2, pour être à l’heure._![Wanscam HW0026](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/camera-ip-wanscam-hw0026/wanscam-0026_1)
 
 ### Réglage de l’IP et des ports HTTP et RTSP de la caméra IP Wanscam HW0026
 
@@ -102,7 +102,7 @@ _Info : Lors de la configuration le fuseau horaire à choisir n’est pas Paris 
 - Saisir un port dans le champ **Port de RTSP** (RTSP Port).
 - Cliquer sur **Appliquer** (Apply).
 
-_Info : Il n’est pas indispensable de faire ces modification pour l’utilisation de la camera, mais il est plus sûr d’avoir un IP fixe et de changer les ports._![Wanscam HW0026](./Wanscam-0026_2.png)
+_Info : Il n’est pas indispensable de faire ces modification pour l’utilisation de la camera, mais il est plus sûr d’avoir un IP fixe et de changer les ports._![Wanscam HW0026](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/camera-ip-wanscam-hw0026/wanscam-0026_2)
 
 ### Changer le nom d’utilisateur et mot de passe admin de la caméra IP Wanscam HW0026
 
@@ -110,7 +110,7 @@ _Info : Il n’est pas indispensable de faire ces modification pour l’utilisat
 - Saisir un nom **d’utilisateur** et un **mot de passe**.
 - Cliquer sur **Appliquer** (Apply).
 
-_Info : Seul le compte admin est utile, je n’ai pas trouvé les différences de droits avec les utilisateurs User et Guest et il n’est pas non plus possible de se loguer avec._![Wanscam HW0026](./Wanscam-0026_3.png)
+_Info : Seul le compte admin est utile, je n’ai pas trouvé les différences de droits avec les utilisateurs User et Guest et il n’est pas non plus possible de se loguer avec._![Wanscam HW0026](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/camera-ip-wanscam-hw0026/wanscam-0026_3)
 
 ## **Configuration du plugin Caméra dans Jeedom**
 
@@ -132,7 +132,7 @@ Une fois le **plugin** **installé,** vous le retrouverez dans le menu **Sécur
 - Remplacer dans le champ **URL de snaphot** l’adresse « `/snapshot.cgi?usr=#username#&pwd=#password#` » par « `/web/tmpfs/snap.jpg`« .
 - Cliquer sur **Sauvegarder**.
 
-![Wanscam HW0026](./Wanscam-0026_4.png)
+![Wanscam HW0026](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/camera-ip-wanscam-hw0026/wanscam-0026_4)
 
 ### Configurer les commandes de la caméra Wanscam HW0026
 
@@ -142,7 +142,7 @@ Les **commandes** de la camera pré-enregistrées dans la **config** du plugin n
 - **Changer** l’URL de la commande **IR Auto** par : `/cgi-bin/hi3510/param.cgi?cmd=setinfrared&-infraredstat=auto&usr=#username#&pwd=#password#`.
 - Vous pouvez **ajouter** une commande **IR On** avec comme URL : `/cgi-bin/hi3510/param.cgi?cmd=setinfrared&-infraredstat=open&usr=#username#&pwd=#password#`.
 
-_Info : La caméra n’étant pas motorisée et le son n’étant pas géré par le plugin Caméra de Jeedom, nous n’avons pas d’autres commande à ajouter._![Wanscam HW0026](./Wanscam-0026_5.png)
+_Info : La caméra n’étant pas motorisée et le son n’étant pas géré par le plugin Caméra de Jeedom, nous n’avons pas d’autres commande à ajouter._![Wanscam HW0026](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/camera-ip-wanscam-hw0026/wanscam-0026_5)
 
 ### Ajouter la caméra Wanscam HW0026 sur un design Jeedom
 
@@ -150,13 +150,13 @@ Pour finir, voilà comment **ajouter** la camera sur un **design** Jeedom, afin 
 
 - Aller dans **Accueil / Design** choisir un design.
 - Faire clic droit **Edition**.
-- Refaire clic droit **Ajouter une image / caméra**.![Wanscam HW0026](./Wanscam-0026_6.png)
+- Refaire clic droit **Ajouter une image / caméra**.![Wanscam HW0026](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/camera-ip-wanscam-hw0026/wanscam-0026_6)
 - **Placer** l’image sur le design.
 - Faire **clic droit** sur l’image, puis **Paramètres d’affichage**.
 - Dans **Afficher,** choisir **Caméra**.
 - Dans **Caméra,** sélectionner **Wanscam HW0026** et **valider**.
 - Cliquer sur **Sauvegarder**.
-- **Ajuster** la taille avec **l’angle** inférieur droit de l’image.![Wanscam HW0026](./Wanscam-0026_7.png)
+- **Ajuster** la taille avec **l’angle** inférieur droit de l’image.![Wanscam HW0026](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/camera-ip-wanscam-hw0026/wanscam-0026_7)
 
 ## Où acheter la caméra IP Wanscam HW0026 ?
 

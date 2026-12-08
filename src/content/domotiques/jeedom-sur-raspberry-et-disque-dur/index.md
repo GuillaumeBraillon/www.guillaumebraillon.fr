@@ -20,7 +20,7 @@ thumbnail: noobs.png
 > Les seules **contraintes** supplémentaires, sont de **brancher** le Raspberry à un **écran** (HDMI) avec **clavier** et **souris** (USB) pour l’installation.
 > Niveau **matériel**, il faudra bien penser à avoir un **adaptateur secteur** **puissant.** Je vous conseille d’investir dans une alimentation d’au **minimum 3A 5V**.
 
-![Jeedom sur Raspberry et Disque dur externe](./noobs.png)
+![Jeedom sur Raspberry et Disque dur externe](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-sur-raspberry-et-disque-dur/noobs)
 
 ## Installation du disque dur
 
@@ -34,7 +34,7 @@ Pour ce premier exemple j’ai utilisé un **disque dur SSD** au format **mSata*
 
 _**KingDian M100 SSD 8GB**_
 
-![KingDian M100 SSD 8GB](./IMG_20180202_230228.jpg)
+![KingDian M100 SSD 8GB](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-sur-raspberry-et-disque-dur/img_20180202_230228)
 
 Le disque dur arrive « nu » il faudra donc lui ajouter un adaptateur Msata pour le relier au Raspberry.
 
@@ -51,15 +51,15 @@ Pour **installer** le **disque dur** dans son **boitier** **externe**, il n’y 
 - **Refermer** le boitier à l’aide des vis.
 - **Brancher** le câble USB fournis.
 
-![ZOMY SSD mSATA vers USB](./IMG_20180202_230243.jpg)
+![ZOMY SSD mSATA vers USB](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-sur-raspberry-et-disque-dur/img_20180202_230243)
 
 Le boitier ouvert grâce aux vis sur le coté « Open ».
 
-![ZOMY SSD mSATA vers USB](./IMG_20180202_230511.jpg)
+![ZOMY SSD mSATA vers USB](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-sur-raspberry-et-disque-dur/img_20180202_230511)
 
 A titre d’info, à l’intérieur il y a une carte d’extension sur laquelle le disque se fixe. (Il n’est pas utile de la sortir pour l’installation.)
 
-![ZOMY SSD mSATA vers USB](./IMG_20180202_231203-1024x576.jpg)
+![ZOMY SSD mSATA vers USB](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-sur-raspberry-et-disque-dur/img_20180202_231203-1024x576)
 
 Une fois refermé, il suffit de brancher le câble USB.
 
@@ -89,7 +89,7 @@ _Personnellement j’ai profité des [dernières offres sur les Pi-Drive](https:
 
 Pour une **trentaine d’euros**, on se retrouve avec un ensemble sympa et bien pensé. Il est possible de **brancher** un disque dur **SSD** à la place du Pidrive en utilisant le **câble fournis** qui est très pratique.
 
-![PiDrive Foundation Edition avec Boîtier PiDrive 6x6 et Cable PiDrive](./IMG_20180425_160105.jpg)
+![PiDrive Foundation Edition avec Boîtier PiDrive 6x6 et Cable PiDrive](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-sur-raspberry-et-disque-dur/img_20180425_160105)
 
 L’alimentation se branche en haut à gauche sur le câble Pi Drive qui alimente électriquement le disque dur et le Raspberry, puis une prise USB permet de connecter le disque dur au Raspberry.
 
@@ -148,7 +148,7 @@ _Pour info : Noobs n’est pas lourd du tout c’est l’occasion de **recycler 
 6.  A la fin du formatage, un **message** vous prévient que c’est **fini**.
 7.  Pour terminer, il suffit de **copier les fichiers de Noobs,** précédemment **dé-zippés,** directement sur la carte SD.
 
-![](./jeedom-hhd.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-sur-raspberry-et-disque-dur/jeedom-hhd)
 
 Vous pouvez sélectionner les fichiers et faire « Envoyer vers > » la carte SD « RECOVERY (E:) » sur l’image.
 
@@ -215,7 +215,7 @@ On va utiliser **Putty** qui est téléchargeable gratuitement ici : [Putty](ht
 - Sélectionner **SSH** et port **22**.
 - Cliquer sur « **Open**« .
 
-![](./install-Raspbian-Jeedom-1.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-sur-raspberry-et-disque-dur/install-raspbian-jeedom-1)
 
 - Une fenêtre **noire** va s’ouvrir avec écrit « **login as:**« , vous êtes **connecté** en **SSH**, il ne reste plus qu’a **s’authentifier**.
 - On se **logue** avec l’utilisateur : **pi**.
@@ -306,6 +306,6 @@ Certains plugins ont besoin que la **configuration** **réseau** soit bien **par
 - **Saisir** l’adresse **IP** ou l’Url **extérieure** de votre Raspberry Pi dans : « **Accès externe**« . Exemple : 84.125.126.24
 - **Saisir** le **port** HTTP qui est par défaut **80**.
 
-![](./install-Raspbian-Jeedom-5.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-sur-raspberry-et-disque-dur/install-raspbian-jeedom-5)
 
 ## Conclusion

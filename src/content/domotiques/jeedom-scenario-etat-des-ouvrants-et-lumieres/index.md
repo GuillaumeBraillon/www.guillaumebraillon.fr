@@ -29,7 +29,7 @@ thumbnail: Scenario-OuvrantLumieres.png
 >
 > _L’idée, ce n’est pas que vous fassiez un **copié /collé du code** sans savoir comment ça fonctionne, mais bien de vous **approprier** le concept, pour **l’adapter** à chacun de vos besoins._
 
-![](./Scenario-OuvrantLumieres.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-etat-des-ouvrants-et-lumieres/scenario-ouvrantlumieres)
 
 ## Scénario 1 : L’état des ouvrants
 
@@ -45,13 +45,13 @@ Ouvert : Chambre Parents. Fermés : Chambre de Bob depuis 1 Jours, Chambre de Jo
 
 - La première chose à faire c’est d’**identifier les ouvrants**.
 
-Pour cela j’utilise les catégories d’équipements, tous mes ouvrants sont sous la catégorie « **Sécurité**« .![](./Scenario-OuvrantLumieres-1.png)
+Pour cela j’utilise les catégories d’équipements, tous mes ouvrants sont sous la catégorie « **Sécurité**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-etat-des-ouvrants-et-lumieres/scenario-ouvrantlumieres-1)
 
 - Ensuite, il faut chercher dans ces équipements où se trouve l’information **« Ouvert / Fermé »**.
 
 J’utilise des détecteurs d’ouverture Xiaomi qui sont tous créés sous la même forme. Il suffit donc de récupérer le statut des commandes « **Ouverture**« .
 
-![](./Scenario-OuvrantLumieres-2.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-etat-des-ouvrants-et-lumieres/scenario-ouvrantlumieres-2)
 
 - Pour finir, il faut **identifier les ouvrants**, pour sauver le résultat final dans une variable.
 
@@ -145,13 +145,13 @@ Extinction : Bibliothèque, Gateway, Lampe Bureau.
 
 - La première chose à faire c’est d’**identifier les** **lumières**.
 
-Pour cela, j’utilise les catégories d’équipements, toutes mes lumières sont sous la catégorie « **Lumière**« .![](./Scenario-OuvrantLumieres-4.png)
+Pour cela, j’utilise les catégories d’équipements, toutes mes lumières sont sous la catégorie « **Lumière**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-etat-des-ouvrants-et-lumieres/scenario-ouvrantlumieres-4)
 
 - Ensuite, il faut chercher dans ces équipements où se trouve l’information **« On/ Off »**.
 
 J’utilise des **virtuels** pour la plupart de mes lumières qui sont tous créés sous la même forme. Il suffit donc de récupérer « **l’état** » des commandes.
 
-![](./Scenario-OuvrantLumieres-6.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-etat-des-ouvrants-et-lumieres/scenario-ouvrantlumieres-6)
 
 - Pour finir, il faut **identifier les lumières** pour sauver le résultat final dans une variable.
 
@@ -159,7 +159,7 @@ J’utilise le **« Nom de l’équipement virtuel »** qui est toujours sous 
 
 Exemple, pour la lampe dans ma bibliothèque : **« Virtuel Bibliothèque ».** Après je supprime le mot virtuel avec la commande « **str_replace(‘Virtuel ‘, », $equipement)** » pour une meilleur visibilité.
 
-![](./Scenario-OuvrantLumieres-5-1.png)_On peut voir dans le copie d’écran qu’il y a « Radiateur », c’est simplement parce que j’ai ajouté le radiateur de la salle de bain pour être sûr qu’il soit bien éteint._
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-etat-des-ouvrants-et-lumieres/scenario-ouvrantlumieres-5-1)_On peut voir dans le copie d’écran qu’il y a « Radiateur », c’est simplement parce que j’ai ajouté le radiateur de la salle de bain pour être sûr qu’il soit bien éteint._
 
 ### Bloc Code
 

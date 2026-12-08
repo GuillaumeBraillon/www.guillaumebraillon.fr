@@ -30,7 +30,7 @@ A l’origine, j’avais un simple rappel le soir, mais comme je suis tête en l
 
 Pour les notifications, j’utilise des variables qui sont envoyées dans un scénario « **Notification**« . Je centralise mes notifications dans des scénarios spécifiques, pour ne pas avoir à modifier tous mes scénarios en cas de suppression, ou d’ajout, d’un mode de notification. Je ferai bientôt un article sur mon système de notification.
 
-![](./Jeedom-scenarios-1-poubelles.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-sortie-des-poubelles-avec-rappel/jeedom-scenarios-1-poubelles)
 
 ## Mode du scénario = Programmé.
 
@@ -163,11 +163,11 @@ Pour cela il faut que :
 
 Aller dans le plugin ICalendar, puis sur votre Agenda. Dans la partie « **Mes agendas** » cliquez sur le bouton d’aide à la saisie.
 
-![](./Jeedom-scenarios-4-poubelles.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-sortie-des-poubelles-avec-rappel/jeedom-scenarios-4-poubelles)
 
 Là, il faut remplir un formulaire qui va générer un code, à copier dans le champs description de l’événement.
 
-![](./Jeedom-scenarios-3-poubelles.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-sortie-des-poubelles-avec-rappel/jeedom-scenarios-3-poubelles)
 
 ### Modification du scénario
 

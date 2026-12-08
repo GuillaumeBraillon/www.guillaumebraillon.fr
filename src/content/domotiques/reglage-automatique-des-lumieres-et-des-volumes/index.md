@@ -38,7 +38,7 @@ Je vais maintenant vous expliquer rapidement le fonctionnement de ce tutoriel **
 
 **Le premier virtuel** permet **d’afficher** les valeurs du **mode en cours** afin de pouvoir les affecter aux lumières et aux appareils audio.
 
-![Virtuel Infos Valeurs](./reglages-auto-Jeedom-1.png)
+![Virtuel Infos Valeurs](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/reglage-automatique-des-lumieres-et-des-volumes/reglages-auto-jeedom-1)
 
 Virtuel Infos Valeurs
 
@@ -57,7 +57,7 @@ On l’appellera **« Virtuel Infos Valeurs »** et on y trouvera :
 
 **Le second virtuel** permet de **saisir** les valeurs en fonction des **moments de la journée** (modes) et des **zones de la maison** (Salon, Chambres).
 
-![](./reglages-auto-Jeedom-2.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/reglage-automatique-des-lumieres-et-des-volumes/reglages-auto-jeedom-2)
 
 Virtuel Saisie Valeurs
 
@@ -97,7 +97,7 @@ _Je pars du principe que vous avez déjà installé les plugins Mode & Virtuel._
 
 Ce virtuel est des plus simple car il ne contient que des commandes infos et pas de widgets personnalisés. Cependant, pour la mise en forme, nous utiliserons la disposition **« Tableau »** avec quelques commandes CSS.
 
-![](./reglages-auto-Jeedom-1.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/reglage-automatique-des-lumieres-et-des-volumes/reglages-auto-jeedom-1)
 
 - Aller dans Plugins / Programmation / Virtuel.
 - Cliquer sur Ajouter.
@@ -114,7 +114,7 @@ Ce virtuel est des plus simple car il ne contient que des commandes infos et pas
   - Sélectionner les Unités.
 - Sauvegarder.
 
-![Jeedom Réglage automatique](./reglages-auto-Jeedom-3.png)
+![Jeedom Réglage automatique](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/reglage-automatique-des-lumieres-et-des-volumes/reglages-auto-jeedom-3)
 
 Vous pouvez améliorer l’apparence des commandes en cliquant sur les triples roues crantées à côté des boutons « Tester » pour :
 
@@ -123,7 +123,7 @@ Vous pouvez améliorer l’apparence des commandes en cliquant sur les triples r
   - Sélectionner l’icône.
   - Valider.
 
-![Jeedom Réglage automatique](./reglages-auto-Jeedom-4.png)
+![Jeedom Réglage automatique](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/reglage-automatique-des-lumieres-et-des-volumes/reglages-auto-jeedom-4)
 
 Affecter une icône
 
@@ -132,13 +132,13 @@ Affecter une icône
   - Sélectionner un Widget. **« line (core) »** dans l’exemple.
   - Enregistrer.
 
-![Jeedom Réglage automatique](./reglages-auto-Jeedom-5.png)
+![Jeedom Réglage automatique](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/reglage-automatique-des-lumieres-et-des-volumes/reglages-auto-jeedom-5)
 
 Changer l'apparence des commandes
 
 Maintenant que le virtuel ressemble à une liste de commandes, nous allons le mettre en forme pour qu’il ressemble à un tableau. Je vous détaille ici toutes les étapes pour que le virtuel ressemble au mien. Vous n’êtes pas obligé de suivre les dernières étapes.
 
-![Jeedom Réglage automatique](./reglages-auto-Jeedom-6.png)
+![Jeedom Réglage automatique](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/reglage-automatique-des-lumieres-et-des-volumes/reglages-auto-jeedom-6)
 
 - Cliquer sur **« Configuration avancée ».**
 - Aller dans l’onglet **« Affichage ».**
@@ -172,7 +172,7 @@ A partir d’ici vous pouvez, soit déplacer les commandes pour ordonner votre t
 11. Copier **« padding-left: 10px; text-align: left;»** en dessous des zones. (Style de la case (CSS)).
 12. Enregistrer.
 
-![Jeedom Réglage automatique](./reglages-auto-Jeedom-9.png)
+![Jeedom Réglage automatique](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/reglage-automatique-des-lumieres-et-des-volumes/reglages-auto-jeedom-9)
 
 Ordonner le tableau
 
@@ -184,7 +184,7 @@ Ce tableau va nous permettre de saisir les valeurs. Il ne s’agit pas vraiment 
 
 Nous allons dans un premier temps créer un virtuel pour l’entête du tableau que nous appellerons **« Virtuel Saisie Valeurs ».** Il ne contient qu’une seule commande permettant de forcer manuellement la mise à jour de données.
 
-![Jeedom Réglage automatique](./reglages-auto-Jeedom-10.png)
+![Jeedom Réglage automatique](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/reglage-automatique-des-lumieres-et-des-volumes/reglages-auto-jeedom-10)
 
 L’entête du Virtuel Saisie Valeurs
 
@@ -204,7 +204,7 @@ Création de la commande pour forcer la mise à jour des données.
 5.  Lier la nouvelle commande info à la commande Action.
 6.  Mettre le sous type de la commande info sur Autre.
 
-![Jeedom Réglage automatique](./reglages-auto-Jeedom-11-1.png)
+![Jeedom Réglage automatique](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/reglage-automatique-des-lumieres-et-des-volumes/reglages-auto-jeedom-11-1)
 
 Commande pour forcer la mise à jour
 
@@ -227,7 +227,7 @@ Mise en forme de l’entête du tableau.
 - Cliquer à nouveau sur **« Configuration avancée ».**
 - Aller dans l’onglet **« Disposition ».**
 
-![Jeedom Réglage automatique](./reglages-auto-Jeedom-12.png)
+![Jeedom Réglage automatique](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/reglage-automatique-des-lumieres-et-des-volumes/reglages-auto-jeedom-12)
 
 Disposition Tableau
 
@@ -243,7 +243,7 @@ A partir d’ici, il y a une astuce pour pouvoir faire des **colonnes doubles** 
 8.  Copier **« border-right: 3px solid #ffffff66; »** dans les cases 3, 5, 7, 9. (Style de la case (CSS))
 9.  Enregistrer.
 
-![Jeedom Réglage automatique](./reglages-auto-Jeedom-13.png)
+![Jeedom Réglage automatique](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/reglage-automatique-des-lumieres-et-des-volumes/reglages-auto-jeedom-13)
 
 Astuce colonnes double
 
@@ -265,7 +265,7 @@ Maintenant que nous avons l’entête du tableau, il ne nous reste plus qu’à 
 - Lier les commandes Action aux commandes Info.
 - Afficher seulement les commandes Action.
 
-![Jeedom Réglage automatique](./reglages-auto-Jeedom-15.png)
+![Jeedom Réglage automatique](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/reglage-automatique-des-lumieres-et-des-volumes/reglages-auto-jeedom-15)
 
 Virtuel Saisie Valeurs Matin
 
@@ -309,7 +309,7 @@ Pour fini nous allons mettre en forme la disposition tableau.
 - Copier **« width: 83px; background: rgba(255,255,255,0.2); border-right: 3px solid #ffffff66; »** en dessous des colonnes 3, 5, 7, 9. (Style de la case (CSS))
 - Enregistrer.
 
-![](./reglages-auto-Jeedom-21.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/reglage-automatique-des-lumieres-et-des-volumes/reglages-auto-jeedom-21)
 
 Mise en forme du Virtuel Saisie Valeurs Matin
 
@@ -454,7 +454,7 @@ Prenons l’exemple d’une Google Home située dans la cuisine et qui utilise 
 - Rechercher la commande de réglage du volume.
 - Rechercher la commande
 
-![Google Home ](./reglages-auto-Jeedom-26.png)
+![Google Home ](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/reglage-automatique-des-lumieres-et-des-volumes/reglages-auto-jeedom-26)
 
 Google Home
 
@@ -469,7 +469,7 @@ Pour les lumières, il faut utiliser un scénario spécifique. Il faut le lancer
 - Saisir «**scenario ».**
 - Rechercher le scénario **« Rafraichir Lumières On »**. (Laisser vide pour le moment).
 
-![scénario « Rafraîchir Lumières On »](./reglages-auto-Jeedom-27.png)
+![scénario « Rafraîchir Lumières On »](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/reglage-automatique-des-lumieres-et-des-volumes/reglages-auto-jeedom-27)
 
 scénario « Rafraîchir Lumières On »
 
@@ -607,15 +607,15 @@ Maintenant, il ne vous reste plus qu’à saisir les valeurs dans **« Virtuel 
 
 A chaque changement de Mode, ou lorsque vous allumez une lumière ou un appareil audio, les valeurs utilisées sont celles que vous avez saisies dans **« Virtuel Saisie Valeurs »**.
 
-![Jeedom Réglage automatique](./reglages-auto-Jeedom-1.png)
+![Jeedom Réglage automatique](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/reglage-automatique-des-lumieres-et-des-volumes/reglages-auto-jeedom-1)
 
 Virtuel Infos Valeurs
 
-![Jeedom Réglage automatique](./reglages-auto-Jeedom-2.png)
+![Jeedom Réglage automatique](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/reglage-automatique-des-lumieres-et-des-volumes/reglages-auto-jeedom-2)
 
 Virtuel Saisie Valeurs
 
-![Jeedom Réglage automatique](./reglages-auto-Jeedom-28.png)
+![Jeedom Réglage automatique](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/reglage-automatique-des-lumieres-et-des-volumes/reglages-auto-jeedom-28)
 
 Design des Réglages Jeedom
 
@@ -627,4 +627,4 @@ Bien sûr, il faudra que vous adaptiez le nom des commandes en fonction de vos r
 
 Vous pouvez adapter les réglages en fonction de vos besoins comme la hauteur des volets, la couleur des lumières, la température des thermostats…
 
-Ce concept permet vraiment d’automatiser la maison pour qu’elle s’adapte à votre mode de vie sans avoir à modifier plusieurs scénarios ou équipements, tout se fait depuis le Dashboard ou encore mieux via un [Design comme c’est le cas chez moi](./reglages-auto-Jeedom-28-1024x513.png).
+Ce concept permet vraiment d’automatiser la maison pour qu’elle s’adapte à votre mode de vie sans avoir à modifier plusieurs scénarios ou équipements, tout se fait depuis le Dashboard ou encore mieux via un [Design comme c’est le cas chez moi](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/reglage-automatique-des-lumieres-et-des-volumes/reglages-auto-jeedom-28-1024x513).

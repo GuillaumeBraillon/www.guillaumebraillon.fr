@@ -31,7 +31,7 @@ Il est possible de mettre la photo de son appartement, ou encore la photo d’un
 
 - Pour les smartphones, il est conseillé d’utiliser le **mode portrait.** L’image utilisée est adaptée à la taille de mon OnePlus 5, soit 375 \* 640 px, afin de ne pas devoir **scroller** de haut en bas ou de gauche à droite. Vous devrez peut-être la modifier pour l’adapter à la taille de vos écrans.
 
-  ![](./Design_Smartphone.png)
+  ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/tutoriel-mode-design-pour-debutant/design_smartphone)
 
   Design d’exemple pour smartphone. Vous pouvez le télécharger si besoin.
 
@@ -39,7 +39,7 @@ La source Photoshop (psd) est disponible [ici](/articles), ainsi que d’autres 
 
 - L’image suivante est plus destinée aux **tablettes et PC.** Elle fait 1400 \* 900 px en **mode paysage**, vous pouvez la modifier à votre convenance.
 
-  ![](./Design-Exemple-Article.png)
+  ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/tutoriel-mode-design-pour-debutant/design-exemple-article)
 
   Design d’exemple pour PC et tablette. Vous pouvez le télécharger si besoin.
 
@@ -48,7 +48,7 @@ La source Photoshop (psd) est disponible [ici](/articles), ainsi que d’autres 
 - Aller dans : **Accueil**, **Design**, créer un nouveau Design.
 - Au centre de l’écran faire : Clic droit, **Edition**.
 - Refaire un clic droit, **Configurer le Design**.
-- Dans image clic sur « **Envoyer** » et sélectionner l’image.![](./Oneplus5-1-181x300.png)
+- Dans image clic sur « **Envoyer** » et sélectionner l’image.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/tutoriel-mode-design-pour-debutant/oneplus5-1-181x300)
 
 L’image s’affiche directement au centre de votre écran.
 
@@ -57,7 +57,7 @@ L’image s’affiche directement au centre de votre écran.
 - Pour ajouter un équipement faire un clic droit, « **Ajouter équipement**« .
 - Sélectionner un équipement.
 
-  ![](./Oneplus5-2.png)
+  ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/tutoriel-mode-design-pour-debutant/oneplus5-2)
 
   J’ai choisi un virtuel avec mes équipements Home-cinéma.
 
@@ -67,7 +67,7 @@ L’image s’affiche directement au centre de votre écran.
 - Le faire **glisser** avec la souris pour le **déplacer** à l’emplacement voulu.
 - Ajuster la **taille** en déplaçant le **coin inférieur droit**.
 
-![](./Oneplus5-3-1.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/tutoriel-mode-design-pour-debutant/oneplus5-3-1)
 
 Virtuel en surbrillance avant la mise en forme.
 
@@ -82,7 +82,7 @@ Pour chacune des commandes, j’ai caché leur nom dans « **Configuration de l
 
 Mon tableau se compose de **3 lignes et 5 colonnes** avec des **bords arrondis**. Il occupe **100% de la largeur** et une ligne sur deux a un **fond transparent**. Pour finir il y a une **bordure** en bas des lignes 1 et 2 et les éléments sont **centrés** dans les cases.
 
-![](./Oneplus5-5.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/tutoriel-mode-design-pour-debutant/oneplus5-5)
 
 Virtuel, une fois la mise en forme tableau appliquée.
 
@@ -101,7 +101,7 @@ Virtuel, une fois la mise en forme tableau appliquée.
   - **background: rgba(255,255,255,0.1);** permet de régler l’opacité du fond.
   - **border-bottom: 1px solid #AAAAAA;** permet de mettre une bordure en bas de la case.
 
-_![](./Oneplus5-4.png)Vous trouverez plus de détails au sujet du CSS sur : [https://developer.mozilla.org/fr/docs/Web/CSS/](https://developer.mozilla.org/fr/docs/Web/CSS/border-bottom)._
+_![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/tutoriel-mode-design-pour-debutant/oneplus5-4)Vous trouverez plus de détails au sujet du CSS sur : [https://developer.mozilla.org/fr/docs/Web/CSS/](https://developer.mozilla.org/fr/docs/Web/CSS/border-bottom)._
 
 ## Ajout d’un élément
 
@@ -113,13 +113,13 @@ Voila 2 exemples :
 
 `<a href="URL_IMAGE" title="Camera Salon." target="_blank"><img src="URL_IMAGE" alt="Camera Salon." width="475" border="0"/></a>`
 
-- **Ajouter une Zone** : Permet d’ajouter une zone qui se superpose sur le passage de la souris ou sur un clic. Par exemple lorsque l’on passe la souris sur la photo d’un membre de ma famille les détails de géolocalisation s’affichent. Distance de la maison, heure de présence / absence et adresse.![](./Oneplus5-7.png)
+- **Ajouter une Zone** : Permet d’ajouter une zone qui se superpose sur le passage de la souris ou sur un clic. Par exemple lorsque l’on passe la souris sur la photo d’un membre de ma famille les détails de géolocalisation s’affichent. Distance de la maison, heure de présence / absence et adresse.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/tutoriel-mode-design-pour-debutant/oneplus5-7)
 
-![](./Oneplus5-8-2.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/tutoriel-mode-design-pour-debutant/oneplus5-8-2)
 
 Exemple pour smartphone.
 
-![](./Oneplus5-9-1024x635.png)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/tutoriel-mode-design-pour-debutant/oneplus5-9-1024x635)
 
 Exemple pour Pc ou tablettes.
 
@@ -131,7 +131,7 @@ _**Edit du 15/01/2018** : Pour pouvoir modifier l’icone il faut utiliser un la
 
 **Depuis votre smartphone :**
 
-- **Télécharger** l’icone Jeedom ci dessous ou une autre sur [Google](https://www.google.fr/search?q=jeedom&tbm=isch&source=lnt&tbs=isz:i&sa=X&ved=0ahUKEwiBkfvYvcnYAhXQJVAKHZZ6BVwQpwUIHg&biw=1680&bih=919&dpr=1) .![](./jeedom.png)
+- **Télécharger** l’icone Jeedom ci dessous ou une autre sur [Google](https://www.google.fr/search?q=jeedom&tbm=isch&source=lnt&tbs=isz:i&sa=X&ved=0ahUKEwiBkfvYvcnYAhXQJVAKHZZ6BVwQpwUIHg&biw=1680&bih=919&dpr=1) .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/tutoriel-mode-design-pour-debutant/jeedom)
 - Ouvrir **Chrome** et taper l’adresse **externe** de votre Jeedom. _Lire cet article pour plus de détails [Réseau – Accès distant avec Nom de domaine](/reseau-acces-distant-avec-nom-de-domaine)._
 - Cliquer sur **Design** et choisir le Design désiré.
 - Cliquer sur les **3 point verticaux**, en haut à droite de la page.
@@ -143,7 +143,7 @@ _**Edit du 15/01/2018** : Pour pouvoir modifier l’icone il faut utiliser un la
 
 Maintenant vous avez une **icône** sur le bureau, comme si c’était une **application** et si vous cliquez dessus, le Design va s’ouvrir en **plein écran**.
 
-![](./Oneplus5-8-300x174.jpg)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/tutoriel-mode-design-pour-debutant/oneplus5-8-300x174)
 
 ## Conclusion
 
