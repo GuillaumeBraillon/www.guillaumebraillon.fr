@@ -21,7 +21,7 @@ thumbnail: IMG_20180515_011702-e1537304240548.png
 >
 > Sachez que la **première version**, le Mi-Robot est à environ 260 €, ce qui en fait un des **meilleurs rapports qualité / prix** du marché.
 >
-> _**Cet aspirateur est aussi compatible avec la box domotique Jeedom, grâce au plugin Xiaomi de [Sarakha63](http://sarakha63-domotique.fr/) et [Lunarok](https://lunarok-domotique.com/), le tutoriel d’installation est disponible ici : [Xiaomi Roborock S50 dans Jeedom](/articles/xiaomi-roborock-s50-dans-jeedom).**_
+> _**Cet aspirateur est aussi compatible avec la box domotique Jeedom, grâce au plugin Xiaomi de [Sarakha63](http://sarakha63-domotique.fr/) et [Lunarok](https://lunarok-domotique.com/), le tutoriel d’installation est disponible ici : [Xiaomi Roborock S50 dans Jeedom](/domotique/xiaomi-roborock-s50-dans-jeedom).**_
 
 ## Le déballage de l’aspirateur Robot Xiaomi Roborock S50
 
@@ -107,7 +107,7 @@ Rien de plus simple et maintenant votre **aspirateur** vous **préviendra** en *
 
 ## Associer l’aspirateur Robot Xiaomi Roborock S50 à Mi-Home
 
-L’aspirateur **fonctionne** avec l’application **Mi-Home**. N’hésitez pas à lire [cet article](/articles/installation-et-configuration-de-la-gateway-xiaomi#Installation_de_lapplication_Mi-Home) si vous n’avez pas encore installé l’application.
+L’aspirateur **fonctionne** avec l’application **Mi-Home**. N’hésitez pas à lire [cet article](/domotique/installation-et-configuration-de-la-gateway-xiaomi#Installation_de_lapplication_Mi-Home) si vous n’avez pas encore installé l’application.
 
 - **Ouvrir** l’application **Mi-home**.
 - **Cliquez** sur le « **+** » en haut à droite et sélectionner « **Add device**« .

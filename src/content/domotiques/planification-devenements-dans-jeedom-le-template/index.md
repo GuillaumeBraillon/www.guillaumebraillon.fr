@@ -14,8 +14,8 @@ thumbnail: Scenario-programmation-20.png
 
 > Bonjour, ~en tant que contributeurs vous avez accès à des bonus et~ pour vous évitez de créer le scénario je vous partage le Template à importer pour les articles de planification d’événements:
 >
-> - [Planification d’événements dans Jeedom \[virtuel et widget\]](/articles/planification-devenements-jeedom-virtuel-widgets)
-> - [Planification d’événements dans Jeedom \[Scénarios\]](/articles/planification-devenements-dans-jeedom-scenarios)
+> - [Planification d’événements dans Jeedom \[virtuel et widget\]](/domotique/planification-devenements-jeedom-virtuel-widgets)
+> - [Planification d’événements dans Jeedom \[Scénarios\]](/domotique/planification-devenements-dans-jeedom-scenarios)
 
 [Télécharger](</partages/Scenarios_importer/PLANIFICATION D’ÉVÉNEMENTS DANS JEEDOM LE TEMPLATE.rar>)
 **Rappel des événements :** 

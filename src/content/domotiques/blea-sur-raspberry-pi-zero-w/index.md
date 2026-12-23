@@ -40,7 +40,7 @@ thumbnail: RPIZeroW-0.jpg
 >
 > Les antennes BLEA permettent d’**augmenter la portée du bluetooth**, car cette dernière n’est que de quelques mètres. C’est un **défaut**, mais qui peut aussi être un **avantage** pour la **précision** lorsqu’on veut gérer la **présence** d’une personne avec un bracelet Mi-Band, par exemple.
 
-_Dans cet article je reprends des passages de l’article [Installation de Raspbian et Jeedom sur Raspberry](/jeedom-installation-de-raspbian-et-jeedom-sur-raspberry) en adaptant la configuration au Raspberry Zero W qui n’a pas de port ethernet._[![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/blea-sur-raspberry-pi-zero-w/rpizerow-0-300x300)](http://amzn.to/2E6FQBq)
+_Dans cet article je reprends des passages de l’article [Installation de Raspbian et Jeedom sur Raspberry](/domotique/installation-de-raspbian-et-jeedom-sur-raspberry) en adaptant la configuration au Raspberry Zero W qui n’a pas de port ethernet._[![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/blea-sur-raspberry-pi-zero-w/rpizerow-0-300x300)](http://amzn.to/2E6FQBq)
 
 ## Installation de Raspbian
 
@@ -101,12 +101,12 @@ Apres quelques secondes, vous devriez voir votre **Raspberry W** se **connecter*
 
 ### Trouver l’adresse IP de votre Raspberry Pi
 
-- Avec une **Freebox Revolution** (V6) c’est par [là](/articles/installation-de-jeedom-netinstall-sur-raspberry-3#Trouver_Ladresse_IP_de_votre_Raspberry_Pi_sur_Freebox_Revolution).
-- Avec une **Livebox** c’est par [là](/jeedom-installation-de-raspbian-et-jeedom-sur-raspberry#Trouver_l8217adresse_IP_de_votre_Raspberry_Pi_sur_Livebox).
+- Avec une **Freebox Revolution** (V6) c’est par [là](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3#Trouver_Ladresse_IP_de_votre_Raspberry_Pi_sur_Freebox_Revolution).
+- Avec une **Livebox** c’est par [là](/domotique/installation-de-raspbian-et-jeedom-sur-raspberry).
 
 ### Changer le mot de passe de l’utilisateur Pi
 
-Il faut pour cela se [connecter en SSH](/jeedom-installation-de-raspbian-et-jeedom-sur-raspberry#Connexion_en_SSH).
+Il faut pour cela se [connecter en SSH](/domotique/installation-de-raspbian-et-jeedom-sur-raspberry).
 
 - _**Taper** : `passwd`_
 - **Saisir le mot de passe actuel** : raspberry

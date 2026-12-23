@@ -35,7 +35,7 @@ Il faut faire **un scénario** pour le fondu de **0% à 100%** et **un** pour **
 
 Dans cet exemple, on va faire un **fondu de 15 minutes**, avec des **cycles de 30 secondes** qui commence avec une luminosité à **100 %** pour finir à **0%**.
 
-_Pour être totalement exact, je finis à 1%, car j’ai bloqué la **valeur minimum** dans les paramètres de la commande. Voir l’article [Xiaomi Mijia – Lampe de Bureau](/xiaomi-mijia-lampe-de-bureau#Virtuel) pour plus de détails._
+_Pour être totalement exact, je finis à 1%, car j’ai bloqué la **valeur minimum** dans les paramètres de la commande. Voir l’article [Xiaomi Mijia – Lampe de Bureau](/domotique/lampe-de-bureau-xiaomi-mijia) pour plus de détails._
 
 ### Les Tags
 

@@ -13,7 +13,7 @@ thumbnail: sms_compose.png
 
 # Envoi de SMS avec JPI
 
-Cet article fait suite à [Jeedom – Installation et configuration de Jeedom Paw Interface](/articles/jeedom-installation-et-configuration-de-jeedom-paw-interface).
+Cet article fait suite à [Jeedom – Installation et configuration de Jeedom Paw Interface](/domotique/jeedom-installation-et-configuration-de-jeedom-paw-interface).
 Maintenant que tout est bien configuré, nous allons mettre en place l’envoi de SMS via JPI.
 ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-envoi-de-sms-via-jeedom-paw-interface/sms_compose)
 **\[datedermaj\]**

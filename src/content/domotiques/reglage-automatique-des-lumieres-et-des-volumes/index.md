@@ -32,7 +32,7 @@ Evidemment le principe est le même avec d’autres appareils permettant des ré
 
 L’utilisation du plugin Mode n’est pas indispensable, libre à vous d’utiliser par exemple un calendrier, un bouton ou simplement le déclenchement programmé des scénarios. Toutefois, dans ce tutoriel, j’utilise les modes pour identifier les différents moments de la journée, Matin, Journée, Soir et Nuit. Au cours de la journée, ces modes s’enchaînent en fonction d’horaires que j’ai préalablement programmé.
 
-**Pour plus d’info, je vous invite à (re) lire les articles « [Planification d’événements dans Jeedom \[virtuel et widget\]](/articles/planification-devenements-jeedom-virtuel-widgets) » et « [Planification d’événements dans Jeedom \[Scénarios\]](/articles/planification-devenements-dans-jeedom-scenarios) ». D’ailleurs, je vais bientôt vous proposer un article qui simplifie grandement sa mise en place.**
+**Pour plus d’info, je vous invite à (re) lire les articles « [Planification d’événements dans Jeedom \[virtuel et widget\]](/domotique/planification-devenements-jeedom-virtuel-widgets) » et « [Planification d’événements dans Jeedom \[Scénarios\]](/domotique/planification-devenements-dans-jeedom-scenarios) ». D’ailleurs, je vais bientôt vous proposer un article qui simplifie grandement sa mise en place.**
 
 Je vais maintenant vous expliquer rapidement le fonctionnement de ce tutoriel **« Réglage automatique des lumières et des volumes »,** avant de passer à la mise en pratique qui consiste à créer deux virtuels sous forme de tableaux et 2 scénarios.
 

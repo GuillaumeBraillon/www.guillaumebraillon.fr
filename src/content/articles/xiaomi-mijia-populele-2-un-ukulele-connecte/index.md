@@ -48,7 +48,7 @@ Pour retrouver votre composition il faudra aller dans le menu **« Profil »**
 
 ![Xiaomi Mijia Populele 2](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-populele-2-un-ukulele-connecte/img_20190725_111112)
 
-## [Ne ratez pas :](/videoprojecteur-xgimi-h2)
+## [Ne ratez pas :](/articles/videoprojecteur-xgimi-h2-global-version)
 
 ![Populele 2 Smart Ukulele](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-populele-2-un-ukulele-connecte/20190117142108_335021-160x160)
 

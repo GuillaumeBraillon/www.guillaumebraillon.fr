@@ -16,7 +16,7 @@ thumbnail: design-jeedom-28.png
 > Je ne sais pas si c’est l’hiver qui veut ça, mais j’ai reçu pleins de demandes au sujet des Designs dans Jeedom. Je ne dois pas être le seul à avoir été sollicité car les articles sur ce sujet fleurissent un peu partout et c’est tant mieux.
 > Comme j’en ai l’habitude je vais essayer de vous proposer une approche différente et bien sûr, avec des explications détaillées pas à pas.
 >
-> Dans ce tutoriel nous allons voir comment créer un design. Nous avions déjà abordé ce thème dans l’article « [Tutoriel mode Design pour débutant](/articles/tutoriel-mode-design-pour-debutant) ». Nous allons cette fois aller plus loin en créant un menu pouvant utiliser du texte et ou les icônes Jeedom préinstallées. Des cadres redimensionnables permettront d’habiller les éléments de Jeedom, widget, virtuels, commandes…
+> Dans ce tutoriel nous allons voir comment créer un design. Nous avions déjà abordé ce thème dans l’article « [Tutoriel mode Design pour débutant](/domotique/tutoriel-mode-design-pour-debutant) ». Nous allons cette fois aller plus loin en créant un menu pouvant utiliser du texte et ou les icônes Jeedom préinstallées. Des cadres redimensionnables permettront d’habiller les éléments de Jeedom, widget, virtuels, commandes…
 >
 > Le code HTML que nous allons mettre en place est assez minimaliste. Les modifications se font dans la feuille de style afin qu’elles soient répercutées sur tout le design.
 >
@@ -47,7 +47,7 @@ Pour commencer, téléchargez le fichier qui contient tout le nécessaire à la 
 
 A présent, il faut copier le dossier **design_TAC** à la racine de Jeedom, c’est-à-dire sur le carte SD ou le disque dur de Jeedom.
 
-Vous pouvez le faire en SSH ou en SFTP comme nous l’avions vu dans de **[précédents articles](/articles/widget-personnalise#sftp)** mais dans le but de toujours simplifier les manipulations et d’apprendre à utiliser de nouveaux outils, nous allons utiliser le plugin « **Outils de développement »**.
+Vous pouvez le faire en SSH ou en SFTP comme nous l’avions vu dans de **[précédents articles](/domotique/widget-personnalise#sftp)** mais dans le but de toujours simplifier les manipulations et d’apprendre à utiliser de nouveaux outils, nous allons utiliser le plugin « **Outils de développement »**.
 
 Pour commencer il faut installer le plugin « **Outils de développement** » (gratuit) et copier les fichiers au bon endroit sans avoir besoin de faire des manipulations en SSH. Connectez vous à Jeedom et suivez les étapes suivantes :
 

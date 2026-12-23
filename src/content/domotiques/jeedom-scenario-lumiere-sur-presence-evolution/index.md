@@ -13,9 +13,9 @@ thumbnail: Jeedom-scenarios-lumieres-couloir-Plus-1.png
 
 # Lumière automatique sur présence version évoluée
 
-> _**Mise à jour du 08/06/2017 : L’utilisation du Sleep et du Wait dans ce scénario n’est pas optimisé j’ai donc publié une nouvelle version : [Jeedom Scénario – Lumière sur présence (Corrigé, optimisé)](/articles/jeedom-scenario-lumiere-sur-presence-corrige-optimise)**_
+> _**Mise à jour du 08/06/2017 : L’utilisation du Sleep et du Wait dans ce scénario n’est pas optimisé j’ai donc publié une nouvelle version : [Jeedom Scénario – Lumière sur présence (Corrigé, optimisé)](/domotique/jeedom-scenario-lumiere-sur-presence-corrige-optimise)**_
 >
-> Aujourd’hui je vous présente une évolution du scénario « [Jeedom Scénario – Lumière sur présence](/articles/jeedom-scenario-lumiere-sur-presence)« . En plus de s’allumer lorsqu’un mouvement est détecté, dans le couloir des chambres pour ma part, il y a des tests et des actions en plus.
+> Aujourd’hui je vous présente une évolution du scénario « [Jeedom Scénario – Lumière sur présence](/domotique/jeedom-scenario-lumiere-sur-presence)« . En plus de s’allumer lorsqu’un mouvement est détecté, dans le couloir des chambres pour ma part, il y a des tests et des actions en plus.
 
 Pour rappel le scénario allume la lumière branchée sur une prise Xiaomi Plug pendant 1 minute, sur la détection d’un mouvement capté par un détecteur de mouvement Xiaomi. Le tout contrôlé par le Gateway géré par Jeedom.
 
@@ -30,8 +30,8 @@ Dans cette évolution du scénario, de nouvelles conditions sont prises en compt
 
 **Versions alternatives du scenario :**
 
-- **[Jeedom Scénario – Lumière sur présence](/articles/jeedom-scenario-lumiere-sur-presence)**
-- **[Jeedom Scénario – Lumière sur présence (Simplifié)](/articles/jeedom-scenario-lumiere-sur-presence-simplifie)**
+- **[Jeedom Scénario – Lumière sur présence](/domotique/jeedom-scenario-lumiere-sur-presence)**
+- **[Jeedom Scénario – Lumière sur présence (Simplifié)](/domotique/jeedom-scenario-lumiere-sur-presence-simplifie)**
 
 ## Mode du scénario = Provoqué.
 
@@ -183,6 +183,6 @@ Et voilà :
 
 ## Conclusion
 
-Voilà une seconde version du [scénario d’allumage sur présence](/articles/jeedom-scenario-lumiere-sur-presence) qui permet de rendre la gestion plus fine et plus proche des différents besoins. Il est, comme toujours, possible d’ajouter encore des conditions ou de modifier les horaires ou durées d’allumage, mais attention, rappelez vous que les capteurs de mouvements Xiaomi ne renvoient pas d’information de déclenchement avant 1 minute, donc si vous mettez un temps d’attente de 45 secondes, vous allez vous retrouver 15 secondes dans le noir avant que la lumière se déclenche à nouveau.
+Voilà une seconde version du [scénario d’allumage sur présence](/domotique/jeedom-scenario-lumiere-sur-presence) qui permet de rendre la gestion plus fine et plus proche des différents besoins. Il est, comme toujours, possible d’ajouter encore des conditions ou de modifier les horaires ou durées d’allumage, mais attention, rappelez vous que les capteurs de mouvements Xiaomi ne renvoient pas d’information de déclenchement avant 1 minute, donc si vous mettez un temps d’attente de 45 secondes, vous allez vous retrouver 15 secondes dans le noir avant que la lumière se déclenche à nouveau.
 
 Retrouvez la liste des plugins, les scénarios, les images et le matériel compatible Jeedom sur la page: [Matériel, Plugin et plus.](/articles)

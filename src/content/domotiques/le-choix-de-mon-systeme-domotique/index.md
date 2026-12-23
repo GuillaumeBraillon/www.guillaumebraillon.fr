@@ -14,7 +14,7 @@ thumbnail: blurb07-1.jpg
 # Le choix de mon système domotique.
 
 \[toggle title= »Mise à jour du 25 janvier 2017″\]Avant de commencer à lire l’article sachez que j’ai fait mon choix. C’est Jeedom qui a remporté mes faveurs mais c’est surtout grâce à la compatibilité avec l’ensemble Xiaomi Home Gateway.
-Je vous en parle dans [plusieurs articles](/tag/xiaomi/) mais cette solution n’était pas présente dans le comparatif de cet article car à l’époque la compatibilité avec Jeedom n’était pas possible.\[/toggle\]
+Je vous en parle dans [plusieurs articles](/domotique) mais cette solution n’était pas présente dans le comparatif de cet article car à l’époque la compatibilité avec Jeedom n’était pas possible.\[/toggle\]
 
 ## La centrale domotique :
 

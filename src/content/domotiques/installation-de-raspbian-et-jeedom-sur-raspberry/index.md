@@ -13,10 +13,10 @@ thumbnail: logo-jeedom-Raspi-e1537302940629.png
 
 # Installation de Raspbian et Jeedom sur Raspberry
 
-> Vous avez été très nombreux à lire l’article [Jeedom – Installation de Jeedom sur Raspberry 3](/articles/installation-de-jeedom-netinstall-sur-raspberry-3) [Netinstall](/articles/installation-de-jeedom-netinstall-sur-raspberry-3) et je vous en remercie.
+> Vous avez été très nombreux à lire l’article [Jeedom – Installation de Jeedom sur Raspberry 3](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3) [Netinstall](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3) et je vous en remercie.
 > Aujourd’hui, on va passer un cran au dessus, car depuis le passage de **Jeedom en V3**, les fichiers **Netinstall** utiles à **l’installation** de **Jeedom** sur [**Raspberry**](http://amzn.to/2eEGYAO) ne sont plus disponibles. Du coup, si vous n’avez pas une vieille copie sous la main, il ne vous reste plus qu’a passer du coté obscure de Linux et d’installer la **version** destinée au [**Raspberry**](http://amzn.to/2eEGYAO) : **Raspbian**.
 > Ne partez pas !!!
-> Si vous avez réussi à installer Jeedom [Netinstall](/articles/installation-de-jeedom-netinstall-sur-raspberry-3) les doigts dans le nez, vous devriez arriver à installer **Jeedom** sur **Raspbian** les doigts… sur le clavier, car même s’il y a quelques **manipulations** **supplémentaires** à effectuer,  mon article décrit **pas à pas** chacunes de **étapes** nécessaires.
+> Si vous avez réussi à installer Jeedom [Netinstall](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3) les doigts dans le nez, vous devriez arriver à installer **Jeedom** sur **Raspbian** les doigts… sur le clavier, car même s’il y a quelques **manipulations** **supplémentaires** à effectuer,  mon article décrit **pas à pas** chacunes de **étapes** nécessaires.
 > C’est parti !
 
 ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-de-raspbian-et-jeedom-sur-raspberry/logo-jeedom-raspi-e1486428191651-300x267)
@@ -24,7 +24,7 @@ thumbnail: logo-jeedom-Raspi-e1537302940629.png
 ## Installation de Raspbian
 
 **Raspbian** s’installe sur une carte **MicroSD**. Je conseille de prendre une [microSD de 16 Go Class 10](https://www.amazon.fr/gp/aw/d/B013UDL5V6?&tag=guilbraimespa-21), mais une carte de 8 Go devrait suffire.
-**L’installation** sur la [carte SD](https://www.amazon.fr/gp/aw/d/B013UDL5V6?&tag=guilbraimespa-21) se fait de la même manière que **[Netinstall](/articles/installation-de-jeedom-netinstall-sur-raspberry-3)**. La différence, c’est qu’il n’y a **pas** **Jeedom** **d’installé.** Il faudra donc le faire dans un **second** **temps**.
+**L’installation** sur la [carte SD](https://www.amazon.fr/gp/aw/d/B013UDL5V6?&tag=guilbraimespa-21) se fait de la même manière que **[Netinstall](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3)**. La différence, c’est qu’il n’y a **pas** **Jeedom** **d’installé.** Il faudra donc le faire dans un **second** **temps**.
 
 ### Récupérer l’image de Raspbian
 
@@ -61,7 +61,7 @@ Une fois l’installation terminée, vous pourriez insérer la carte SD dans vot
 
 ### Activer le SSH
 
-Le **SSH** permet de se **connecter** à votre **Raspberry Pi** depuis un autre **ordinateur**. Je vous ai déjà parlé du SSH dans l’article [Installation de Jeedom Netinstall sur Raspberry 3.](/articles/installation-de-jeedom-netinstall-sur-raspberry-3#Connexion_en_SSH_sous_Jeedom)
+Le **SSH** permet de se **connecter** à votre **Raspberry Pi** depuis un autre **ordinateur**. Je vous ai déjà parlé du SSH dans l’article [Installation de Jeedom Netinstall sur Raspberry 3.](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3#Connexion_en_SSH_sous_Jeedom)
 Vous pouvez vous **passez du SSH** en branchant un **écran** et un **clavier** sur le [**Raspberry**](http://amzn.to/2eEGYAO) .
 Pour des raisons de **sécurité**, le **SSH** est **désactivé**. Il faut donc **l’activer** et pour cela, il suffit de **créer** un **fichier** vide appelé **SSH** à la **racine** de la **carte SD**.
 **Attention !!!** il ne doit **pas** y avoir **d’extension** à ce **fichier**.
@@ -72,7 +72,7 @@ Vous n’avez rien a faire de particulier pour **démarrer** **Raspbian** sur vo
 
 ### Trouver l’adresse IP de votre Raspberry Pi sur Livebox.
 
-Avant j’étais chez **free**, donc si vous cherchez **l’IP** avec une Freebox Revolution (V6) c’est par [la](/articles/installation-de-jeedom-netinstall-sur-raspberry-3#Trouver_Ladresse_IP_de_votre_Raspberry_Pi_sur_Freebox_Revolution).
+Avant j’étais chez **free**, donc si vous cherchez **l’IP** avec une Freebox Revolution (V6) c’est par [la](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3#Trouver_Ladresse_IP_de_votre_Raspberry_Pi_sur_Freebox_Revolution).
 Sur **Livebox** il faut :
 
 - Aller sur [http://livebox/](http://livebox/)
@@ -86,7 +86,7 @@ Sur **Livebox** il faut :
 ### Connexion en SSH
 
 Comme nous avons [autorisé le SSH](#activer-le-ssh), on peut maintenant se **connecter.** Mais pour cela il faut **installer** un **client** sur votre **ordinateur**, comme par exemple **Putty** ou **WinSCP.**
-Dans l’article [Installation de Jeedom Netinstall sur Raspberry 3](/articles/installation-de-jeedom-netinstall-sur-raspberry-3#Connexion_en_SSH_sous_Jeedom) on avait utilisé **WinSCP**, alors pour changer un peu, on va utiliser **Putty** qui est téléchargeable gratuitement ici : [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html).
+Dans l’article [Installation de Jeedom Netinstall sur Raspberry 3](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3#Connexion_en_SSH_sous_Jeedom) on avait utilisé **WinSCP**, alors pour changer un peu, on va utiliser **Putty** qui est téléchargeable gratuitement ici : [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html).
 Si vous avez WinSCP, il est **conseillé** d’utiliser **Putty** pour les 2 prochains exemples, car il y a certaines **restrictions** avec la console de commande fournie avec **WinSCP**.
 
 - Installer et ouvrir **Putty**.
@@ -208,7 +208,7 @@ Par défaut le **port** http est **80**, si vous voulez le **changer**, par exem
 - **Taper** : `sudo /etc/init.d/apache2 restart`
 
 **Pour info:** Là, on a **ouvert** le **fichier** de configuration « `ports.conf`« , on a **interdit** le port **80** grâce au # et on a **autorisé** le port **8080**, on a **enregistré** notre **fichier** avant de **relancer** le **service** web (apache) pour que la nouvelle **configuration** soit **prise** **en compte**.
-Par contre, si vous n’êtes **pas à l’aise** avec les **lignes de commandes** via **Putty,** vous pouvez toujours faire la **modification** à l’aide de **WinSCP,** comme nous l’avons vu dans l’article [Installation de Jeedom Netinstall sur Raspberry 3](/articles/installation-de-jeedom-netinstall-sur-raspberry-3#Connexion_en_SSH_sous_Jeedom).
+Par contre, si vous n’êtes **pas à l’aise** avec les **lignes de commandes** via **Putty,** vous pouvez toujours faire la **modification** à l’aide de **WinSCP,** comme nous l’avons vu dans l’article [Installation de Jeedom Netinstall sur Raspberry 3](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3#Connexion_en_SSH_sous_Jeedom).
 
 ### Trop grand nombre de systèmes Jeedom déclaré
 
@@ -236,7 +236,7 @@ Si vous regardez bien, il y a **juste** quelques **étapes supplémentaires**.
 - **Saisir** les [3 lignes de commandes](#installation-de-jeedom) de la **doc** de **Jeedom.**
 
 Toute la partie [configuration de Jeedom](#configuration-de-jeedom) est **applicable** à tous les types **d’installation** de **Jeedom,** y compris le Netinstall.
-Si ce n’est pas déjà fait, pensez à **lire** l’article [Jeedom – Installation de Jeedom Netinstall sur Raspberry 3](/articles/installation-de-jeedom-netinstall-sur-raspberry-3), vous y trouverez quelques **informations** **complémentaires** pouvant vous servir pour **configurer** Jeedom.
+Si ce n’est pas déjà fait, pensez à **lire** l’article [Jeedom – Installation de Jeedom Netinstall sur Raspberry 3](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3), vous y trouverez quelques **informations** **complémentaires** pouvant vous servir pour **configurer** Jeedom.
 Matériel nécessaire :
 
 - **Raspberry** Pi 3 : [38 €](http://amzn.to/2vZBBie).

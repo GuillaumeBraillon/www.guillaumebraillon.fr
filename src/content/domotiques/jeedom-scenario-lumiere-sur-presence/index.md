@@ -19,7 +19,7 @@ thumbnail: Jeedom-scenarios-2-lumieres-couloir.png
 
 **Versions alternatives du scénario :**
 
-- [Jeedom Scénario – Lumière sur présence (Corrigé, optimisé)](/articles/jeedom-scenario-lumiere-sur-presence-corrige-optimise)
+- [Jeedom Scénario – Lumière sur présence (Corrigé, optimisé)](/domotique/jeedom-scenario-lumiere-sur-presence-corrige-optimise)
 
 ## Mode du scenario = Les deux.
 

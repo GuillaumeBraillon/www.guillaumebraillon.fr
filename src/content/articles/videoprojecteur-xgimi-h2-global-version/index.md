@@ -247,7 +247,7 @@ Splitter HDMI bidirectionnel CEC | ARC
 
 ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/videoprojecteur-xgimi-h2-global-version/xgimi-h2-10)
 
-## [Ne ratez pas :](/videoprojecteur-xgimi-h2)
+## [Ne ratez pas :](/articles/utilisation-du-videoprojecteur-xgimi-h2)
 
 [![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/videoprojecteur-xgimi-h2-global-version/xgimi-h2-79-284x160)](#)
 

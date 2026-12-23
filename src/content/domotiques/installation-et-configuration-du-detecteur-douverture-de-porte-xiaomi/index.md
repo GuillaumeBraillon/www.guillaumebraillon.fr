@@ -15,9 +15,9 @@ thumbnail: door-windows-xiaomi.jpg
 
 Suite de mes articles :
 
-[J’ai passé commande sur un site chinois ! – Gearbest –](/jai-passe-commande-sur-un-site-chinois-gearbest)
+J’ai passé commande sur un site chinois ! – Gearbest –
 
-[Installation et configuration du Gateway – Xiaomi Smart Home –](/articles/installation-et-configuration-de-la-gateway-xiaomi)
+[Installation et configuration du Gateway – Xiaomi Smart Home –](/domotique/installation-et-configuration-de-la-gateway-xiaomi)
 
 ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-du-detecteur-douverture-de-porte-xiaomi/door-windows-xiaomi)
 
@@ -87,7 +87,7 @@ Mon premier scénario consiste à m’avertir si la porte d’entrée reste ouve
 
 1.  Dans le sous-menu « **Scene** » cliquez sur « **Add scene**« .
 2.  Le composant est automatiquement ajouté dans « **Add conditions**« , cliquez dessus, puis choisissez « **Window/Door has been opens for more than 1 minute**« .
-3.  Cliquez sur le « **+** » a côté de « **Add instructions**« , sélectionnez « **Gateway**« , car c’est l’élément qui va interagir lors de l’ouverture de la porte, choisir « **Play designated ringtone** » (deux fois) et choisissez le son de votre choix. Moi j’ai choisi un son personnalisé que j’ai enregistré depuis les [réglages du Gateway](/articles/installation-et-configuration-de-la-gateway-xiaomi).
+3.  Cliquez sur le « **+** » a côté de « **Add instructions**« , sélectionnez « **Gateway**« , car c’est l’élément qui va interagir lors de l’ouverture de la porte, choisir « **Play designated ringtone** » (deux fois) et choisissez le son de votre choix. Moi j’ai choisi un son personnalisé que j’ai enregistré depuis les [réglages du Gateway](/domotique/installation-et-configuration-de-la-gateway-xiaomi).
 4.  Il faut recommencer l’opération pour toutes les actions que l’on veut ajouter.
 
 Pour ce scenario on a donc :
@@ -95,11 +95,11 @@ Pour ce scenario on a donc :
 - Si :
   - **Porte d’entrée** = ouverte pour plus d’une minute.
 - Alors :
-  - **Gateway =** joue le son « Oscar fermer porte ». _Son personnalisé avec la voix de mon fils créé dans les [réglages gateway](/articles/installation-et-configuration-de-la-gateway-xiaomi)._
+  - **Gateway =** joue le son « Oscar fermer porte ». _Son personnalisé avec la voix de mon fils créé dans les [réglages gateway](/domotique/installation-et-configuration-de-la-gateway-xiaomi)._
   - **Time-lapse** = 5 secondes. _Pause avant la prochaine action._
   - **Gateway** = joue le son « Oscar fermer porte ».
   - **Time-lapse** = 5 secondes.
-  - **Gateway** = joue le son « Fermer porte entrée ». *Son personnalisé avec ma voix créé dans les [réglages gateway](/articles/installation-et-configuration-de-la-gateway-xiaomi).*
+  - **Gateway** = joue le son « Fermer porte entrée ». *Son personnalisé avec ma voix créé dans les [réglages gateway](/domotique/installation-et-configuration-de-la-gateway-xiaomi).*
   - **Time-lapse** = 5 secondes.
   - **Gateway** = joue le son « Police siren 2 ». *Son de siren pre-enregistré.*
 

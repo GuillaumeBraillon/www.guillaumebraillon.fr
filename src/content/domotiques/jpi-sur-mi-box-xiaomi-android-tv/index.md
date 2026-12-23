@@ -17,7 +17,7 @@ thumbnail: IMG_20170923_164122.jpg
 >
 > C’est **ni un test, ni une présentation technique** que je souhaite vous proposer, mais plutôt, vous montrer comment **intégrer** cette Android TV box dans **Jeedom** avec **JPI** qui n’est pas seulement destiné aux smartphones.
 >
-> Si vous ne connaissez pas encore JPI je vous invite à **lire** l’article [Jeedom – Jeedom Paw Interface (JPI) APK et Plugin](/articles/jeedom-jeedom-paw-interface-jpi-apk-et-plugin).
+> Si vous ne connaissez pas encore JPI je vous invite à **lire** l’article [Jeedom – Jeedom Paw Interface (JPI) APK et Plugin](/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin).
 >
 > Je vous passe les **caractéristiques** pas très parlantes que vous aurez surement **déjà vues** sur beaucoup de blogs, ou même simplement sur la description de la Mi-Box, afin de se concentrer plutôt sur **l’intégration** dans Jeedom.
 >
@@ -124,7 +124,7 @@ Vous pouvez aussi installer l’application sur votre Mi-Box TV, en passant par 
 - Cliquer sur « **Démarrer**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/mibox-3)
 - Votre Mi-Box TV est désormais un serveur FTP. Il ne vous reste plus qu’à vous connecter **depuis** votre **PC,** avec **l’adresse** et le **port** affichés à l’écran.
 - Attention le port FTP n’est pas « **21** » mais « **3721**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/mibox-4)
-- Vous pouvez utiliser n’importe quel logiciel FTP, comme **FileZila,** ou le logiciel **WinSCP** que nous avons déjà utilisé pour accéder au [Raspberry PI.](/articles/installation-de-jeedom-netinstall-sur-raspberry-3#Connexion_en_SSH_sous_Jeedom)  Pas besoin de **nom d’utilisateur** ni de **mot de passe**.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/mibox-5)
+- Vous pouvez utiliser n’importe quel logiciel FTP, comme **FileZila,** ou le logiciel **WinSCP** que nous avons déjà utilisé pour accéder au [Raspberry PI.](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3#Connexion_en_SSH_sous_Jeedom)  Pas besoin de **nom d’utilisateur** ni de **mot de passe**.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/mibox-5)
 
 **Es Explorer** permet aussi d’accéder au **disque dur** de votre **PC** **depuis** la **Mi-Box TV,** mais il est beaucoup plus simple de faire l’inverse.
 
@@ -132,7 +132,7 @@ _Sachez que **Es Explorer** à été mis à jour et que maintenant, la navigatio
 
 ## Installation de JPI sur Xiaomi Mi-Box TV
 
-_Si ce n’est pas déjà fait, je vous invite à **lire** l[‘article dédié à JPI](/articles/jeedom-jeedom-paw-interface-jpi-apk-et-plugin)  qui vous explique comment l’installer et le configurer sur un smartphone, **avant** de vous lancer dans l’installation sur une Box Android TV._
+_Si ce n’est pas déjà fait, je vous invite à **lire** l[‘article dédié à JPI](/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin)  qui vous explique comment l’installer et le configurer sur un smartphone, **avant** de vous lancer dans l’installation sur une Box Android TV._
 
 L’utilisation de JPI sur une **box Android TV** est un peu différente, car il n’y a pas de navigateur internet. C’est pour cela que nous avons installé Es Explorer, afin de copier les fichiers nécessaires à son installation.
 
@@ -166,7 +166,7 @@ JPI va nous permettre d’ajouter plusieurs fonctions liées à Jeedom, comme p
 - Il y a plusieurs autorisations à accepter, en cliquant sur « **Autoriser**« , pour pouvoir utiliser JPI.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/mibox-14)
 - Il faut ensuite **valider** les différents messages qui s’affichent à l’écran, mise à jour, lancement de Paw, etc…
 
-Pour la **configuration,** je vous renvoie vers **l’article** [Jeedom Paw Interface (JPI) APK et Plugin](/articles/jeedom-jeedom-paw-interface-jpi-apk-et-plugin), car à partir de maintenant, vous pouvez utiliser JPI comme sur un smartphone sans carte SIM, donc plutôt comme une tablette.
+Pour la **configuration,** je vous renvoie vers **l’article** [Jeedom Paw Interface (JPI) APK et Plugin](/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin), car à partir de maintenant, vous pouvez utiliser JPI comme sur un smartphone sans carte SIM, donc plutôt comme une tablette.
 
 ## Reconnaissance vocale
 

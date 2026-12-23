@@ -13,7 +13,7 @@ thumbnail: IMG_20170125_163924-e1537303422531.jpg
 
 # Installation et configuration de la Gateway Xiaomi
 
-> Suite à mon article « [J’ai passé commande sur un site chinois Gearbest](/jai-passe-commande-sur-un-site-chinois-gearbest) » je vais maintenant détailler le déballage et l’installation de ma solution domotique Xiaomi Smart Home avec l’installation et la configuration de la **Gateway Xiaomi.**
+> Suite à mon article « J’ai passé commande sur un site chinois Gearbest » je vais maintenant détailler le déballage et l’installation de ma solution domotique Xiaomi Smart Home avec l’installation et la configuration de la **Gateway Xiaomi.**
 >
 > Pour ceux qui ne voudraient pas passer commande sur un site chinois mais qui seraient intéressé par la solution Xiaomi Smart Home sachez qu’elle est disponible sur [Amazon.](https://amzn.to/2kZlRsv)
 

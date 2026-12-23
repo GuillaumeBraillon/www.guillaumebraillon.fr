@@ -10,7 +10,7 @@ thumbnail: Amazon-Prime-video-sur-Mibox-TV-e1546959027333.png
 
 # Installation d’Amazon Prime Vidéo sur Xiaomi Mi-Box TV
 
-> Je vous avais déjà fait un article sur [l’installation d’Amazon Prime Vidéo](/android-oreo-et-amazon-video-sur-mi-box-tv-xiaomi) sur la Mi-box, mais comme certains d’entre vous ont eu des soucis après la mise à jour de la box sous Android Oreo, je vous propose un tuto vidéo expliquant l’installation d’[Amazon Prime Vidéo](https://www.primevideo.com/?tag=guilbraimespa-21) sur une Xiaomi Mi Box TV.
+> Je vous avais déjà fait un article sur l’installation d’Amazon Prime Vidéo sur la Mi-box, mais comme certains d’entre vous ont eu des soucis après la mise à jour de la box sous Android Oreo, je vous propose un tuto vidéo expliquant l’installation d’[Amazon Prime Vidéo](https://www.primevideo.com/?tag=guilbraimespa-21) sur une Xiaomi Mi Box TV.
 >
 > Pour ceux qui ne le savent pas, [Amazon Prime Vidéo](https://www.primevideo.com/?tag=guilbraimespa-21) est une application de streaming vidéo comme NetFlix, mais elle est liée à un abonnement [Amazon prime](https://www.amazon.fr/essayerpremium?tag=guilbraimespa-21). Cet abonnement permet, entre autres, d’être livré gratuitement en 1 jour, d’accéder au catalogue prime music et prime vidéo, pour seulement 49€ par an.
 >
@@ -20,7 +20,7 @@ thumbnail: Amazon-Prime-video-sur-Mibox-TV-e1546959027333.png
 
 ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/installation-damazon-prime-video-sur-xiaomi-mi-box-tv/amazon-prime-video-sur-mibox-tv-768x432)
 
-## [Lisez mon article :](/xiaomi-mi-box-tv)
+## Lisez mon article :
 
 [![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/installation-damazon-prime-video-sur-xiaomi-mi-box-tv/img_1922-768x432)](/articles/xiaomi-mi-box-s-sous-android-tv)
 

@@ -13,7 +13,7 @@ thumbnail: Interactions-Gestion-des-lumieres-1-1.png
 
 # Gestion des lumières
 
-> Le système d’interaction dans Jeedom permet de réaliser des actions à partir de commande texte ou vocale. Pour faire simple vous pouvez parler à Jeedom comme Tony Stark dans Iron Man parle à Jarvis. Les interactions sont envoyées à Jeedom via des applications tiers telles que [Sarah](http://jpencausse.github.io/SARAH-Documentation/), [Domo Widget](https://domowidget.wordpress.com/), [VocalDom](http://www.maison-et-domotique.com/70646-vocaldom-pilotez-jeedom-facilement-a-voix/) ou simplement les SMS, comme on l’a vu avec [JPI](/articles/jeedom-envoi-de-sms-via-jeedom-paw-interface).
+> Le système d’interaction dans Jeedom permet de réaliser des actions à partir de commande texte ou vocale. Pour faire simple vous pouvez parler à Jeedom comme Tony Stark dans Iron Man parle à Jarvis. Les interactions sont envoyées à Jeedom via des applications tiers telles que [Sarah](http://jpencausse.github.io/SARAH-Documentation/), [Domo Widget](https://domowidget.wordpress.com/), [VocalDom](http://www.maison-et-domotique.com/70646-vocaldom-pilotez-jeedom-facilement-a-voix/) ou simplement les SMS, comme on l’a vu avec [JPI](/domotique/jeedom-envoi-de-sms-via-jeedom-paw-interface).
 >
 > Pour ce premier exemple, nous allons voir comment allumer ou éteindre les lumières dans la maison. Pour cela, on va configurer des commandes dans Jeedom, pour qu’il génère des phrases types afin qu’il comprenne ce que l’on veut lui dire.
 >

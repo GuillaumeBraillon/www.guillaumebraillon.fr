@@ -41,7 +41,7 @@ Le plugin reprend les **informations** et **actions** principales de l’applica
 
 ### Installation du plugin Xiaomi Home
 
-Pour cette partie, je vous invite à lire l’article dédié à [Jeedom et Xiaomi Smart Home – Installation et configuration du plugin Xiaomi](/articles/installation-et-configuration-du-plugin-xiaomi).
+Pour cette partie, je vous invite à lire l’article dédié à [Jeedom et Xiaomi Smart Home – Installation et configuration du plugin Xiaomi](/domotique/installation-et-configuration-du-plugin-xiaomi).
 
 ### Associer le Mi-Robot et Jeedom
 

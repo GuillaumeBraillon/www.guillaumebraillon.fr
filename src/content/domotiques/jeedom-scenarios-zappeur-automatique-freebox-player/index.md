@@ -13,7 +13,7 @@ thumbnail: Scenarios-player-1.png
 
 # Zappeur automatique pour Freebox Player
 
-> Cette article fait suite à l’article [Jeedom Interactions – Contrôle Freebox Player](/articles/controler-le-freebox-player) qui montrait comment contrôler le Player de la Freebox V6 via les interactions et les plugin FreeBox_OS et Script.
+> Cette article fait suite à l’article [Jeedom Interactions – Contrôle Freebox Player](/domotique/controler-le-freebox-player) qui montrait comment contrôler le Player de la Freebox V6 via les interactions et les plugin FreeBox_OS et Script.
 >
 > Cette fois je vais vous présenter un **zappeur automatique** qui consiste à changer de chaîne **toutes les 10 secondes** ce qui permet de balayer toutes les chaines TV sans avoir à faire programme suivant manuellement.
 >
@@ -124,7 +124,7 @@ On peut mettre en place une **interaction** pour **contrôler vocalement** le vi
 
 ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenarios-zappeur-automatique-freebox-player/scenarios-player-4)
 
-Pour plus de détails concernant les interactions je vous invite à lire les articles [Jeedom Interactions – Gestion des lumières](/articles/gestion-des-lumieres) ou [Jeedom Interactions – Contrôle Freebox Player](/articles/controler-le-freebox-player).
+Pour plus de détails concernant les interactions je vous invite à lire les articles [Jeedom Interactions – Gestion des lumières](/domotique/gestion-des-lumieres) ou [Jeedom Interactions – Contrôle Freebox Player](/domotique/controler-le-freebox-player).
 
 #### Demande : *#equipement# #commande# le Zappeur*
 

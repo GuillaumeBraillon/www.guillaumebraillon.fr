@@ -167,6 +167,6 @@ Scénario d'Envoi des Notifications dans Jeedom
 
 Virtuel d'Envoi des Notifications dans Jeedom
 
-Voilà j’espère avoir été clair pour ce tutoriel sur l’Envoi des notifications dans Jeedom qui fait suite à l’article **« [Gestion des Notifications avancées](/articles/jeedom-scenario-notifications-avancees) »** qui était plus complexe à mette en place et à utiliser.
+Voilà j’espère avoir été clair pour ce tutoriel sur l’Envoi des notifications dans Jeedom qui fait suite à l’article **« [Gestion des Notifications avancées](/domotique/jeedom-scenario-notifications-avancees) »** qui était plus complexe à mette en place et à utiliser.
 
 Si vous êtes alaise vous pouvez mettre un système de Queuing des messages dans le cas ou plusieurs notifications seraient envoyées en même temps. La gestion de la fonction ASK est aussi possible pour les plus aventureux.

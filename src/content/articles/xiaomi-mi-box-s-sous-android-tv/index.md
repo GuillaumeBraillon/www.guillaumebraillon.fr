@@ -100,4 +100,4 @@ Si vous en avez assez de la box de votre fournisseur internet qui permet seuleme
 
 Possesseurs d’un abonnement Amazon prime ? Découvrez comment accéder au catalogue [Amazon Prime vidéo directement depuis votre Mi-Box](/articles/installation-damazon-prime-video-sur-xiaomi-mi-box-tv).
 
-Pour les Jeedomiens la Xiaomi Mi box peut être associé à la box domotique via le plugin Gcast ou [JPI](/articles/jpi-sur-mi-box-xiaomi-android-tv).
+Pour les Jeedomiens la Xiaomi Mi box peut être associé à la box domotique via le plugin Gcast ou [JPI](/domotique/jpi-sur-mi-box-xiaomi-android-tv).

@@ -15,7 +15,7 @@ thumbnail: lumiereON.jpg
 
 > Encore un scénario lumières ?!!! Et oui, mais la **gestion de la lumière** se doit d’être **optimisée** \[tooltip content= »Wife acceptance factor » gravity= »s » fade= »0″\]W.A.F\[/tooltip\] car les dames n’aiment pas les **lumières** trop **autonomes** qui s’allument ou s’éteignent dans tout les sens mais avec le **bouton switch Xiaomi** ça change tout.
 >
-> Dans ce scénario, j’utilise l’interrupteur **bouton switch Xiaomi** qui est aussi **pratique** et **discret** que **pas cher**. Pour plus de détails sur son fonctionnement, je vous invite à lire l’article dédié [Jeedom Scenario – Bouton Switch Xiaomi](/articles/jeedom-scenario-bouton-switch-xiaomi).
+> Dans ce scénario, j’utilise l’interrupteur **bouton switch Xiaomi** qui est aussi **pratique** et **discret** que **pas cher**. Pour plus de détails sur son fonctionnement, je vous invite à lire l’article dédié [Jeedom Scenario – Bouton Switch Xiaomi](/domotique/jeedom-scenario-bouton-switch-xiaomi).
 >
 > Aujourd’hui, nous n’allons voir qu’une seule commande, le « **double_click**« , vous pouvez, bien évidement, utiliser les autres commandes pour d’autres actions.
 >

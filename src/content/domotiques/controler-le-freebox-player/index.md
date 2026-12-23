@@ -13,7 +13,7 @@ thumbnail: Interactions-Freebox-Player.png
 
 # Contrôler le Freebox Player
 
-> Nous allons voir comment contrôler le Player de la Freebox V6, ou simplement changer de chaîne via les interactions. Pour plus de détails sur les interactions, je vous invite à (re)lire l’article [Jeedom Interactions – Gestion des lumières](/articles/gestion-des-lumieres).
+> Nous allons voir comment contrôler le Player de la Freebox V6, ou simplement changer de chaîne via les interactions. Pour plus de détails sur les interactions, je vous invite à (re)lire l’article [Jeedom Interactions – Gestion des lumières](/domotique/gestion-des-lumieres).
 >
 > Pour cela, on va configurer des commandes dans Jeedom, pour qu’il génère des phrases types. Le but étant qu’il comprenne les différentes demandes nécessaires pour contrôler le Player de la Freebox.
 >
@@ -165,7 +165,7 @@ Lorsque vous allez enregistrer, Jeedom va générer les différentes phrases que
 
 ## Conclusion.
 
-Vous pouvez maintenant contrôler votre Freebox Player grâce à la reconnaissance vocale, via des applications comme [Sarah](http://jpencausse.github.io/SARAH-Documentation/), [Domo Widget](https://domowidget.wordpress.com/), [VocalDom](http://www.maison-et-domotique.com/70646-vocaldom-pilotez-jeedom-facilement-a-voix/), ou simplement via les SMS, comme on l’a vu avec [JPI](/articles/jeedom-envoi-de-sms-via-jeedom-paw-interface).
+Vous pouvez maintenant contrôler votre Freebox Player grâce à la reconnaissance vocale, via des applications comme [Sarah](http://jpencausse.github.io/SARAH-Documentation/), [Domo Widget](https://domowidget.wordpress.com/), [VocalDom](http://www.maison-et-domotique.com/70646-vocaldom-pilotez-jeedom-facilement-a-voix/), ou simplement via les SMS, comme on l’a vu avec [JPI](/domotique/jeedom-envoi-de-sms-via-jeedom-paw-interface).
 
 Pour allumer et éteindre le Player j’utilise une autre interaction qui appelle un scénario. Je veux que mon bouquet TV soit sélectionné lors de l’allumage, et que mon design « Multimédia », permettant de contrôler le Player, Kodi, LMS, les lumières salons… s’affiche sur ma tablette.
 

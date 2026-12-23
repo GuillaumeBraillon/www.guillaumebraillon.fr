@@ -15,7 +15,7 @@ thumbnail: Jeedom-scenarios-Monitoring-1.png
 
 > Ce scénario va vous permettre de recevoir des alertes mails lorsqu’un problème matériel est détecté. Pour cela, nous allons utiliser le plugin gratuit « [Monitoring](https://market.jeedom.fr/index.php?v=d&p=market&type=plugin&plugin_id=Monitoring) » (phifi). Le déclenchement du scénario sera fait directement par les commandes, en utilisant la **configuration avancée.**
 >
-> L’envoi de mail sera géré par la « **[Notifications avancée](/articles/jeedom-scenario-notifications-avancees)** », mais rien ne vous empêche d’envoyer le mail directement depuis le scenario.
+> L’envoi de mail sera géré par la « **[Notifications avancée](/domotique/jeedom-scenario-notifications-avancees)** », mais rien ne vous empêche d’envoyer le mail directement depuis le scenario.
 
 ## Mode du scénario = Provoqué.
 
@@ -30,7 +30,7 @@ Le scénario sera provoqué [directement par les commandes du plugin](#configura
 - **Nom** : NotifPriorite
 - **Valeur** : 4
 
-Là, on affecte la variable « **NotifPriorite** » qui servira pour l’envoi de mail dans le scénario [Notifications avancées](/articles/jeedom-scenario-notifications-avancees).
+Là, on affecte la variable « **NotifPriorite** » qui servira pour l’envoi de mail dans le scénario [Notifications avancées](/domotique/jeedom-scenario-notifications-avancees).
 
 ### Code
 
@@ -106,6 +106,6 @@ Dans la mise en forme du mail, j’affiche plusieurs informations, même si elle
 
 De plus, le fait d’utiliser le bloc code pour la rédaction du message, permet d’utiliser facilement du html pour la mise en page du mail.
 
-Pour ceux qui utilisent le scénario « **[Notifications avancée](/articles/jeedom-scenario-notifications-avancees)** » et qui voudraient afficher dans le titre du mail le scénario déclencheur, il faut modifier la valeur de la variable NotifTitre de : « **Notification ( variable(NotifPriorite) ) de Jeedom.** » par « **Notification Jeedom de : variable(NotifTitre).**« .
+Pour ceux qui utilisent le scénario « **[Notifications avancée](/domotique/jeedom-scenario-notifications-avancees)** » et qui voudraient afficher dans le titre du mail le scénario déclencheur, il faut modifier la valeur de la variable NotifTitre de : « **Notification ( variable(NotifPriorite) ) de Jeedom.** » par « **Notification Jeedom de : variable(NotifTitre).**« .
 
 Retrouvez la liste des plugins Jeedom, les scénarios, les images et le matériel compatible Jeedom sur la page: [Matériel, Plugin et plus.](/articles)

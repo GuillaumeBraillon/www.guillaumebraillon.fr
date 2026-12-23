@@ -17,7 +17,7 @@ thumbnail: Scenario-programmation-11.png
 > Ce tutoriel est en **2 parties**.
 >
 > - **La première vous détaille la marche à suivre pour créer les virtuels de saisie des horaires, avec les widgets permettant de mettre tout ça en forme.**
-> - [La seconde vous détaille la mise en place des scénarios de planification d’événements quotidiens.](/articles/planification-devenements-dans-jeedom-scenarios)
+> - [La seconde vous détaille la mise en place des scénarios de planification d’événements quotidiens.](/domotique/planification-devenements-dans-jeedom-scenarios)
 >
 > Cet article vous permettra de facilement faire de la planification d’événements journaliers comme :
 >
@@ -129,7 +129,7 @@ Vous pouvez télécharger le widget **« Horaires Type Time »** sur le **Mar
 
 Maintenant la marche à suivre pour créer le widget vous-même, ne vous inquiétez pas, c’est simple à faire en suivant les différentes étapes.
 
-_**Info : Pour plus de détails, nous avons déjà vu comment** [« Créer un Widget personnalisé »](/articles/widget-personnalise) **dans cet article.**_
+_**Info : Pour plus de détails, nous avons déjà vu comment** [« Créer un Widget personnalisé »](/domotique/widget-personnalise) **dans cet article.**_
 
 - Aller dans : **« Plugins / Programmation / Widget ».**
 - **Cliquer** sur **« + Ajouter un widget »**.
@@ -277,4 +277,4 @@ On peut voir dans l’image plus bas que l’**on peut** programmer le **changem
 
 On peut voir que **certains événements** n’ont pas de **minuteur** ou de **saisie les weekends**. Il suffit pour cela de **décocher** les cases « **Afficher** » des commandes du virtuel.
 
-Dans la [**seconde partie**](/articles/planification-devenements-dans-jeedom-scenarios), nous verrons comment **mettre en place les scénarios** de planification d’événements et de les faire exécutés le **bon jour et à la bonne heure**. La suite: [Planification d’événements dans Jeedom \[Scénarios\]](/articles/planification-devenements-dans-jeedom-scenarios).
+Dans la [**seconde partie**](/domotique/planification-devenements-dans-jeedom-scenarios), nous verrons comment **mettre en place les scénarios** de planification d’événements et de les faire exécutés le **bon jour et à la bonne heure**. La suite: [Planification d’événements dans Jeedom \[Scénarios\]](/domotique/planification-devenements-dans-jeedom-scenarios).

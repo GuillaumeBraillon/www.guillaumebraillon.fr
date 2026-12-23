@@ -15,11 +15,11 @@ thumbnail: motion-sensor.jpeg
 
 Suite de mes articles :
 
-[J’ai passé commande sur un site chinois ! – Gearbest –](/jai-passe-commande-sur-un-site-chinois-gearbest)
+J’ai passé commande sur un site chinois ! – Gearbest –
 
-[Installation et configuration du Gateway – Xiaomi Smart Home –](/articles/installation-et-configuration-de-la-gateway-xiaomi)
+[Installation et configuration du Gateway – Xiaomi Smart Home –](/domotique/installation-et-configuration-de-la-gateway-xiaomi)
 
-[Installation et configuration du détecteur d’ouverture de porte -Xiaomi Smart Home –](/articles/installation-et-configuration-du-detecteur-douverture-de-porte-xiaomi)
+[Installation et configuration du détecteur d’ouverture de porte -Xiaomi Smart Home –](/domotique/installation-et-configuration-du-detecteur-douverture-de-porte-xiaomi)
 
 ## ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-du-detecteur-de-mouvement-xiaomi/motion-sensor)Installation du détecteur de mouvement.
 
@@ -27,7 +27,7 @@ Le détecteur de mouvements ainsi que tous les autres composants qui sont ven
 
 ### Comment associer un composant au Gateway ?
 
-[(Voir l’article sur le capteur d’ouverture de porte)](/articles/installation-et-configuration-du-detecteur-douverture-de-porte-xiaomi#associer) 
+[(Voir l’article sur le capteur d’ouverture de porte)](/domotique/installation-et-configuration-du-detecteur-douverture-de-porte-xiaomi#associer) 
 
 ### Placement du capteur de mouvements.
 
@@ -49,11 +49,9 @@ Si par exemple vous mettez en place un allumage de 15 secondes sur détection de
 
 Voila une petite vidéo pour vous montrer la réactivité et le délai du détecteur de mouvements. Les 2 lampes s’allument en même temps. Celle du haut reste allumée 2 secondes et celle du bas 12 secondes. Pourtant, elles se rallument en même temps au bout d’une minute…
 
-[/wp-content/uploads/2017/02/xiaomi-motion-sensor-test.movie\_.mp4](./xiaomi-motion-sensor-test.movie_.mp4)
-
 ### Configuration dans l’application Mi-Home
 
-[(Voir l’article sur le capteur d’ouverture de porte)](/articles/installation-et-configuration-du-detecteur-douverture-de-porte-xiaomi#application) 
+[(Voir l’article sur le capteur d’ouverture de porte)](/domotique/installation-et-configuration-du-detecteur-douverture-de-porte-xiaomi#application) 
 
 ### Création d’un scénario sur détection de mouvements.
 

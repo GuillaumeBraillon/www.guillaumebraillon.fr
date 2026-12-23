@@ -12,7 +12,7 @@ thumbnail: Scenario-Presence-2.png
 
 # Sources Article : GESTION DE LA PRÉSENCE AVANCÉES
 
-> **Si l’article** [Gestion de la présence avancées](/articles/jeedom-scenario-gestion-de-la-presence-avancees) **vous à intéressez voila les sources pour une mise en place rapide dans Jeedom.**
+> **Si l’article** [Gestion de la présence avancées](/domotique/jeedom-scenario-gestion-de-la-presence-avancees) **vous à intéressez voila les sources pour une mise en place rapide dans Jeedom.**
 
 ## Les scenarios de gestion de la présence dans Jeedom
 

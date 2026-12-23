@@ -68,7 +68,7 @@ Votre **Smartphone** est **prêt** pour la récupération du **token**. Nous al
 
 ### Installation du plugin Jeedom Xiaomi Home
 
-Maintenant, il faudra **installer** dans Jeedom le **plugin Xiaomi.** Si vous ne l’avez pas encore fait, je vous invite à **lire l’article** dédié [Jeedom et Xiaomi Smart Home – Installation et configuration du plugin Xiaomi](/articles/installation-et-configuration-du-plugin-xiaomi) pour l’installation et la configuration.
+Maintenant, il faudra **installer** dans Jeedom le **plugin Xiaomi.** Si vous ne l’avez pas encore fait, je vous invite à **lire l’article** dédié [Jeedom et Xiaomi Smart Home – Installation et configuration du plugin Xiaomi](/domotique/installation-et-configuration-du-plugin-xiaomi) pour l’installation et la configuration.
 
 ### Ajouter l’aspirateur Robot Xiaomi Roborock S50 à Jeedom
 

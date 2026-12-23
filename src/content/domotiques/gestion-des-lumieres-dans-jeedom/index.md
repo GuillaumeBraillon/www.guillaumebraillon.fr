@@ -26,9 +26,9 @@ Dans ce tutoriel, nous allons voir comment **gérer** simplement **les lumières
 
 Évidemment, le scénario **fonctionne** avec **d’autres appareils** que ceux cités ici.
 
-Retrouvez les produits de **la gamme Xiaomi compatible Jeedom** ici : [Gamme Xiaomi Home Aqara Mijia](/gamme-domotique-xiaomi-home).
+Retrouvez les produits de **la gamme Xiaomi compatible Jeedom** ici : [Gamme Xiaomi Home Aqara Mijia](/domotique/materiel-compatible-jeedom).
 
-Retrouvez les **lampes de chevet Xiaomi Yeelight et Mijia** ici : [Lampes de chevet Yeelight & Mijia](/lampes-de-chevet-yeelight-mijia).
+Retrouvez les **lampes de chevet Xiaomi Yeelight et Mijia** ici : [Lampes de chevet Yeelight & Mijia](/domotique/lampe-de-chevet-xiaomi-yeelight).
 
 ## Création du scénario dans Jeedom
 
@@ -241,7 +241,7 @@ floor(lastChangeStateDuration(#[Chambre Parents][Détecteur Mouvement][Mouvement
 
 ### Adapter la durée de la minuterie
 
-Si vous avez suivi le tutoriel **« [Réglage automatique des lumières et des volumes](/articles/reglage-automatique-des-lumieres-et-des-volumes) »**, vous pouvez **ajuster la durée de la minuterie** en remplaçant la valeur des commandes **« Dans »** par la commande**#\[Informations\]\[Infos Valeurs Modes\]\[CH_DelaisOff\]#**.
+Si vous avez suivi le tutoriel **« [Réglage automatique des lumières et des volumes](/domotique/reglage-automatique-des-lumieres-et-des-volumes) »**, vous pouvez **ajuster la durée de la minuterie** en remplaçant la valeur des commandes **« Dans »** par la commande**#\[Informations\]\[Infos Valeurs Modes\]\[CH_DelaisOff\]#**.
 
 Grâce à cela, vous pourrez avoir un **délai réduit** pour la **nuit** puis **plus élevé** le **matin** ou le **soir**.
 

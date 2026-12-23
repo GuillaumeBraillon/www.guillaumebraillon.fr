@@ -11,7 +11,7 @@ thumbnail: XGIMI-H2-79.jpg
 
 # Utilisation du vidéoprojecteur XGIMI H2
 
-> Si vous êtes l’heureux propriétaire d’un [vidéoprojecteur XGIMI H2](/videoprojecteur-xgimi-h2) vous avez surement trouvé le mode d’emploi traduit en 18 langues fourni, mais vous avez sans doute constaté qu’il se limite à l’allumage de l’appareil, à la description des touches de la télécommande et à son appairage ainsi qu’à l’activation de l’Autofocus. Rien de bien intéressant lorsqu’on sait toutes les fonctions que propose ce vidéoprojecteur.
+> Si vous êtes l’heureux propriétaire d’un [vidéoprojecteur XGIMI H2](/articles/videoprojecteur-xgimi-h2-global-version) vous avez surement trouvé le mode d’emploi traduit en 18 langues fourni, mais vous avez sans doute constaté qu’il se limite à l’allumage de l’appareil, à la description des touches de la télécommande et à son appairage ainsi qu’à l’activation de l’Autofocus. Rien de bien intéressant lorsqu’on sait toutes les fonctions que propose ce vidéoprojecteur.
 >
 > Grace à ce tutoriel, vous en saurez un peu plus sur les différents réglages et fonctions disponibles et l’utilisation du Xgimi H2.
 >
@@ -282,7 +282,7 @@ Google Play Store
 - Cliquer sur **Play store**.
 - Seules les applications compatibles avec le XGIMI H2 seront installable depuis le Google Store. Pour les autres il faudra utiliser AptoideTV.
 
-## [Ne ratez pas :](/videoprojecteur-xgimi-h2)
+## [Ne ratez pas :](/articles/videoprojecteur-xgimi-h2-global-version)
 
 [![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/utilisation-du-videoprojecteur-xgimi-h2/xgimi-h2-10-284x160)](/articles/videoprojecteur-xgimi-h2-global-version)
 

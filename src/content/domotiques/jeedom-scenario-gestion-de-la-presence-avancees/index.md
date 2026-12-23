@@ -13,7 +13,7 @@ thumbnail: Scenario-Presence-2.png
 
 # Gestion de la présence avancées
 
-Lorsqu’on parle de la présence, on peut parler de la **détection de mouvement dans une pièce**, avec un détecteur de mouvement comme nous l’avons vus dans l’article [Xiaomi Smart Home – Installation et configuration du détecteur de mouvement](/articles/installation-et-configuration-du-detecteur-de-mouvement-xiaomi), mais aussi, et c’est ce que nous allons voir aujourd’hui, **la présence ou l’absence d’une personne spécifique dans le logement**.
+Lorsqu’on parle de la présence, on peut parler de la **détection de mouvement dans une pièce**, avec un détecteur de mouvement comme nous l’avons vus dans l’article [Xiaomi Smart Home – Installation et configuration du détecteur de mouvement](/domotique/installation-et-configuration-du-detecteur-de-mouvement-xiaomi), mais aussi, et c’est ce que nous allons voir aujourd’hui, **la présence ou l’absence d’une personne spécifique dans le logement**.
 
 Il existe **plusieurs possibilités** pour **déterminer** la **présence.** Toutes ont leurs **avantages** et leurs **inconvénients.** C’est pour cela que j’ai voulu faire un système qui prend en compte **plusieurs solutions**.
 
@@ -61,7 +61,7 @@ Des accessoires Bluetooth comme des trackers ou des bracelets peuvent être retr
 
 La **portée** du bluetooth dépend de **l’environnement** du logement. De l**’épaisseur** et de la **composition** des murs, ou autres **éléments** **perturbateurs**, comme des structures **métalliques**, etc.
 
-Il est possible et **conseillé** d’ajouter une ou plusieurs **antennes** **déportées**, à l’aide par exemple d’un [Raspberry pi W](https://amzn.to/2Jj3CsJ) comme nous l’avons vu dans cet article : [Jeedom – BLEA sur Raspberry pi Zero W](/articles/blea-sur-raspberry-pi-zero-w).
+Il est possible et **conseillé** d’ajouter une ou plusieurs **antennes** **déportées**, à l’aide par exemple d’un [Raspberry pi W](https://amzn.to/2Jj3CsJ) comme nous l’avons vu dans cet article : [Jeedom – BLEA sur Raspberry pi Zero W](/domotique/blea-sur-raspberry-pi-zero-w).
 
 L’intérêt des **antennes déportées** est **d’augmenter** la **portée** du **bluetooth** pour couvrir tout le logement.
 
@@ -71,7 +71,7 @@ Des modèles de Raspberry Pi compatibles sont également disponibles sur Amazon.
 
 - _Le plugin permet à Jeedom de gérer la présence des appareils bluetooth._
 
-Si vous avez lu mes articles [Xiaomi Yeelight – Lampe de chevet](/articles/lampe-de-chevet-xiaomi-yeelight) et [Jeedom – BLEA sur Raspberry pi Zero W](/articles/blea-sur-raspberry-pi-zero-w) vous connaissez le **plugin BLEA**, qui en plus de **contrôler** certains **appareils** comme la lampe de chevet Xiaomi, **gère** la **présence** de presque tout les **appareils bluetooth**.
+Si vous avez lu mes articles [Xiaomi Yeelight – Lampe de chevet](/domotique/lampe-de-chevet-xiaomi-yeelight) et [Jeedom – BLEA sur Raspberry pi Zero W](/domotique/blea-sur-raspberry-pi-zero-w) vous connaissez le **plugin BLEA**, qui en plus de **contrôler** certains **appareils** comme la lampe de chevet Xiaomi, **gère** la **présence** de presque tout les **appareils bluetooth**.
 
 _Le plugin est développé par [Sarakha63](http://sarakha63-domotique.fr/blea-plugin-bluetooth-jeedom/) et en plus il est gratuit. Si ce n’est pas déjà fait je vous invite à lire [son article](http://sarakha63-domotique.fr/blea-plugin-bluetooth-jeedom/) pour l’installation ._
 
@@ -288,7 +288,7 @@ Apres 5 minutes (5 fois 1 minute) de test, si la géolocalisation ne confirme to
 
 **scenario : #\[Membres\]\[Géolocalisation & Présence\]\[Absent Membre\]# Action : start**
 
-Au bout de 5 minutes, on réinitialise la variable et on recommence les tests en relançant le scénario. Il est aussi possible d’utiliser la [fonction ASK](/articles/jeedom-scenario-fonction-ask-via-jpi-plugin) à cet endroit, pour recevoir un SMS indiquant que la géolocalisation du membre ne permet pas de valider son absence et donc de le faire manuellement.
+Au bout de 5 minutes, on réinitialise la variable et on recommence les tests en relançant le scénario. Il est aussi possible d’utiliser la [fonction ASK](/domotique/jeedom-scenario-fonction-ask-via-jpi-plugin) à cet endroit, pour recevoir un SMS indiquant que la géolocalisation du membre ne permet pas de valider son absence et donc de le faire manuellement.
 
 **SINON**
 
@@ -468,7 +468,7 @@ Dans cet exemple, on éteint la Livebox TV, si elle est restée allumée.
 
 **Tags : Type=0 Msg= »Chambre 1= #\[Chambre 1\]\[Capteur Température Hygrométrie\]\[Température\]#°C et #\[Chambre 1\]\[Capteur Température Hygrométrie\]\[Humidité\]# %. Chambre 2= #\[Chambre 2\]\[Capteur Température Hygrométrie\]\[Température\]#°C et #\[Chambre 2\]\[Capteur Température Hygrométrie\]\[Humidité\]# %. Salon = #\[Salon\]\[ThemoHydroDigital\]\[Température\]#°C et #\[Salon\]\[ThemoHydroDigital\]\[Humidité\]# %. Extérieur= #\[Extérieur\]\[Capteur Température Hygrométrie\]\[Température\]#°C et #\[Extérieur\]\[Capteur Température Hygrométrie\]\[Humidité\]# %. »**
 
-Ici, si on est entre 8:00 et 13:00, alors on envoie un SMS vie les scénario **[\[Notifications 2.0\]](/articles/jeedom-scenario-notifications-avancees)** avec les informations de température et d’hydrométrie de la maison.
+Ici, si on est entre 8:00 et 13:00, alors on envoie un SMS vie les scénario **[\[Notifications 2.0\]](/domotique/jeedom-scenario-notifications-avancees)** avec les informations de température et d’hydrométrie de la maison.
 
 **SI #\[Cuisine\]\[Mi-Robot\]\[Statut\]# == « Au Repos » ou #\[Cuisine\]\[Mi-Robot\]\[Statut\]# == « Chargeur déconnecté » ALORS**
 
@@ -494,7 +494,7 @@ Si l’aspirateur n’est pas en pause, alors on vérifie qu’il soit bien à s
 
 _Je fais ce test, car il arrive qu’on utilise l’aspirateur pour une petite surface (<10m²) en nettoyage ciblé, ou dans une pièce fermée comme la salle de bain et je ne veux pas que cela bloque le nettoyage._
 
-L’aspirateur ne démarre pas automatiquement, mais seulement via un SMS en réponse au scénario ASK, pour plus d’info voir [Jeedom Scénario – Fonction ASK via JPI Plugin](/articles/jeedom-scenario-fonction-ask-via-jpi-plugin).
+L’aspirateur ne démarre pas automatiquement, mais seulement via un SMS en réponse au scénario ASK, pour plus d’info voir [Jeedom Scénario – Fonction ASK via JPI Plugin](/domotique/jeedom-scenario-fonction-ask-via-jpi-plugin).
 
 **SINON**
 
@@ -530,7 +530,7 @@ A présent, on vérifie si l’aspirateur est en charge ou pas (signe différent
 
 **Action : #\[Appartement\]\[Virtuel Mi-Robot\]\[Pause\]#**
 
-Si l’aspirateur n’est pas en erreur, alors on envoie une notification TTS via le scénario **[\[Notifications 2.0\]](/articles/jeedom-scenario-notifications-avancees)** et on met l’aspirateur en pause.
+Si l’aspirateur n’est pas en erreur, alors on envoie une notification TTS via le scénario **[\[Notifications 2.0\]](/domotique/jeedom-scenario-notifications-avancees)** et on met l’aspirateur en pause.
 
 **SINON**
 
@@ -540,7 +540,7 @@ Si l’aspirateur n’est pas en erreur, alors on envoie une notification TTS vi
 
 **Tags : Type=2 Msg= »L’aspirateur est en erreur : #\[Cuisine\]\[Mi-Robot\]\[Erreur\]# »**
 
-En cas d’erreur de l’aspirateur, j’envoie aussi une notification TTS via le scénario **[\[Notifications 2.0\]](/articles/jeedom-scenario-notifications-avancees)**.
+En cas d’erreur de l’aspirateur, j’envoie aussi une notification TTS via le scénario **[\[Notifications 2.0\]](/domotique/jeedom-scenario-notifications-avancees)**.
 
 **Action : #\[Appartement\]\[Virtuel Mi-Robot\]\[Trouver\]#**
 

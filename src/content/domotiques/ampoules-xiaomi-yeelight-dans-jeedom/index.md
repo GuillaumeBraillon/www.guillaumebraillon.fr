@@ -14,7 +14,7 @@ thumbnail: IMG_20170906_215024-e1537304438409.jpg
 
 > Les **ampoules Xiaomi Yeelight sont** **compatibles** avec la box domotique **Jeedom**, grâce au **plugin** Xiaomi, voyons comment les intégrer.
 >
-> _**Une présentation des ampoules Xiaomi Yeelight est disponible ici : [Ampoules connectées couleur et blanc Xiaomi Yeelight](/articles/ampoules-connectees-couleur-et-blanc-xiaomi-yeelight).**_
+> _**Une présentation des ampoules Xiaomi Yeelight est disponible ici : [Ampoules connectées couleur et blanc Xiaomi Yeelight](/domotique/ampoules-connectees-couleur-et-blanc-xiaomi-yeelight).**_
 
 ## Jeedom
 
@@ -121,11 +121,11 @@ Au niveau des **valeurs** de la **luminosité**, je mets un **minimum** de **«�
 
 Pour le **widget**, je crée un **widget On /Off** avec les images suivantes. Je ne **gère** que l’état On /off et **pas** la **couleur** de l’ampoule :
 
-Et pour le même prix, je vous **partage** le fichier **PSD** pour **Photoshop** : [Widget Yeelight RGB](/xiaomi-yeelight-ampoules-e27-wifi-couleurs-et-blanc/widget-yeelight-rgb).
+Et pour le même prix, je vous **partage** le fichier **PSD** pour **Photoshop** : Widget Yeelight RGB.
 
-![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/ampoules-xiaomi-yeelight-dans-jeedom/yeelight-7) [![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/ampoules-xiaomi-yeelight-dans-jeedom/yeelight-6)](/xiaomi-yeelight-ampoules-e27-wifi-couleurs-et-blanc/yeelight-6)
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/ampoules-xiaomi-yeelight-dans-jeedom/yeelight-7) ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/ampoules-xiaomi-yeelight-dans-jeedom/yeelight-6)
 
-Si vous n’êtes **pas à l’aise** avec les **virtuels** et **Widgets**, je vous invite à (re)**lire** l’article **[Lumières & Bouton Switch Xiaomi](/articles/jeedom-scenario-lumieres-bouton-switch-xiaomi)** dans lequel je détaille la marche à suivre.
+Si vous n’êtes **pas à l’aise** avec les **virtuels** et **Widgets**, je vous invite à (re)**lire** l’article **[Lumières & Bouton Switch Xiaomi](/domotique/jeedom-scenario-lumieres-bouton-switch-xiaomi)** dans lequel je détaille la marche à suivre.
 
 Je ne vous parlerai pas d’une commande appelée « **Enchaînements**« , mais vous trouverez toutes les **explications** dans la **[documentation officielle](https://jeedom.github.io/documentation/third_plugin/xiaomihome/fr_FR/index.html#_commande_enchainement_des_yeelight)** du plugin Xiaomi Home.
 \

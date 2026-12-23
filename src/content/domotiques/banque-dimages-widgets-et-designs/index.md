@@ -16,8 +16,8 @@ thumbnail: lumiereON.jpg
 >
 > Vous pouvez lire ces articles pour vous aidez :
 >
-> - [Créer un Widget personnalisé.](/articles/widget-personnalise)
-> - [Tutoriel mode Design pour débutant.](/articles/tutoriel-mode-design-pour-debutant)
+> - [Créer un Widget personnalisé.](/domotique/widget-personnalise)
+> - [Tutoriel mode Design pour débutant.](/domotique/tutoriel-mode-design-pour-debutant)
 >
 > Ou la doc officiel : [https://jeedom.github.io/plugin-widget/fr_FR/](https://jeedom.github.io/plugin-widget/fr_FR/)
 >

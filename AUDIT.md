@@ -2,7 +2,7 @@
 
 Audit du 23 décembre 2026, sur le commit `7d857b5`. Aucun fichier d'audit antérieur n'existait : tous les constats sont nouveaux.
 
-Mis à jour le même jour : C1 (faille Vite), I2 (téléchargements), I3 (descriptions), I5 (PDF sur mobile), I6 (formulaire de contact) et M8 (tutoiement) sont corrigés et retirés. Les numéros des autres constats sont conservés, les numéros de ligne sont ceux du commit audité.
+Mis à jour le même jour : C1 (faille Vite), I1 (liens internes), I2 (téléchargements), I3 (descriptions), I5 (PDF sur mobile), I6 (formulaire de contact) et M8 (tutoiement) sont corrigés et retirés. Les numéros des autres constats sont conservés, les numéros de ligne sont ceux du commit audité.
 
 Effort : **S** = petit correctif localisé, **M** = plusieurs fichiers ou contenus à revoir, **L** = chantier.
 
@@ -10,7 +10,7 @@ Effort : **S** = petit correctif localisé, **M** = plusieurs fichiers ou conten
 
 Le site est en ligne, le build, les types et le lint passent, et aucun secret n'a été trouvé dans le code ni dans l'historique Git.
 **Prêt pour la production : oui, avec réserves.** Aucun constat ne bloque le site ni n'expose de données de visiteurs.
-Les réserves : 203 liens internes cassés et des scripts Google chargés sur toutes les pages.
+La principale réserve : des scripts Google chargés sur toutes les pages.
 
 ### Résultats des vérifications
 
@@ -42,7 +42,7 @@ Les réserves : 203 liens internes cassés et des scripts Google chargés sur to
 
 **Abandonné ou laissé de côté**
 
-- Reprise des contenus WordPress : liens, tableaux HTML et fichiers joints n'ont pas tous été convertis (I1, M1).
+- Reprise des contenus WordPress : liens, tableaux HTML et fichiers joints n'ont pas tous été convertis (M1, M2).
 - Fichiers de `public/partages` : 68 Mo déployés, dont 7 fichiers seulement sont liés depuis le site.
 
 ## 3. Points forts
@@ -58,16 +58,6 @@ Les réserves : 203 liens internes cassés et des scripts Google chargés sur to
 
 ### Important
 
-#### I1. 203 liens internes mènent à une 404
-
-- **Emplacement** : 57 pages générées sont touchées, vers 63 cibles. Exemples : `src/content/articles/aspirateur-robot-xiaomi-mi-robot-le-test/index.md:16`, `:114`, `:123`, `src/content/domotiques/controler-le-freebox-player/index.md:16`.
-- **Problème** :
-  - 161 liens pointent vers `/articles/<id>` alors que le contenu est sous `/domotique/<id>`. `vercel.json` ne redirige que les anciennes URLs à la racine, aucune sous `/articles/`.
-  - 42 liens visent d'anciennes URLs WordPress sans redirection, ou des fichiers absents : `/presentation-xiaomi-mi-aspirateur-robot`, `/videoprojecteur-xgimi-h2`, `/xiaomi-les-interrupteurs-muraux-aqara-wall-switch`, etc.
-- **Conséquence** : les tutoriels en plusieurs parties ne s'enchaînent plus, et les moteurs de recherche rencontrent des erreurs 404.
-- **Correction** : remplacer `/articles/<id>` par `/domotique/<id>` pour chaque identifiant présent dans `src/content/domotiques/`. Traiter les autres à la main : bonne cible, redirection ou suppression du lien. Si les URLs `/articles/<id>` ont été publiques, ajouter les redirections.
-- **Effort** : M
-
 #### I4. Scripts Google chargés sur toutes les pages
 
 - **Emplacement** : `src/layouts/Layout.astro:39-49`.
@@ -80,18 +70,19 @@ Les réserves : 203 liens internes cassés et des scripts Google chargés sur to
 
 #### Contenus et interface
 
-| #   | Emplacement                                                                                                                                                                                                               | Problème et conséquence                                                                                                                                        | Correction                                                                                                        | Effort |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | ------ |
-| M1  | `src/content/domotiques/materiel-compatible-jeedom/index.md:41`, `src/content/articles/routeur-asus-rt-ac88u-livebox-4/index.md:292`, `src/content/articles/xiaomi-mijia-action-cam-4k-en-francais/index.md:69` et `:398` | 14 images écrites en HTML brut visent des fichiers locaux absents : images cassées.                                                                            | Retrouver les images et les envoyer sur Cloudinary, ou retirer ces tableaux de bons plans.                        | M      |
-| M2  | `src/content/domotiques/lampe-de-bureau-xiaomi-mijia/index.md:117`, `src/content/domotiques/installation-et-configuration-du-detecteur-de-mouvement-xiaomi/index.md:52`                                                   | Un PSD et une vidéo proposés en lien n'existent pas dans le dépôt.                                                                                             | Ajouter les fichiers ou retirer les liens.                                                                        | S      |
-| M3  | `src/data/tablatures.json`                                                                                                                                                                                                | L'index n'est pas à jour : `Eagles (The) - Hotel California - C♯m - Grille.pdf` est sur le disque mais absent de la page.                                      | `npm run generate-tablatures`.                                                                                    | S      |
-| M4  | `src/scripts/tablatures.ts:70-75`, `src/pages/tablatures/index.astro:107`                                                                                                                                                 | 32 noms de fichiers ont des accents Unicode décomposés. Chercher « bénabar » ou « kétanou » au clavier ne les trouve pas, et « benabar » non plus.             | Normaliser le nom et la saisie : `.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase()`. Adapter le surlignage. | S      |
-| M5  | `src/scripts/tablatures.ts:403-410`                                                                                                                                                                                       | Deux clics rapides sur « Partager » laissent le bouton bloqué sur « Copié ! ✓ ».                                                                               | Mémoriser le libellé d'origine une seule fois, hors du gestionnaire.                                              | S      |
-| M6  | `src/scripts/tablatures.ts:307-311`                                                                                                                                                                                       | `res.ok` n'est pas vérifié (une 404 s'affiche comme une tablature), et une réponse lente peut remplacer celle ouverte ensuite.                                 | Vérifier `res.ok`, et ignorer la réponse si `currentTabPath !== path`.                                            | S      |
-| M7  | `src/data/site.ts:10`                                                                                                                                                                                                     | Sur l'accueil, « Articles domotiques » mène à `/articles` au lieu de `/domotique`.                                                                             | Corriger le lien.                                                                                                 | S      |
-| M9  | `src/pages/projects/index.astro:38-40`, `src/content/projects/home-assistant.md:6`                                                                                                                                        | Le projet Home Assistant n'a pas de `status` : il s'affiche « Privé » alors qu'il renvoie vers un dépôt GitHub.                                                | Renseigner `status`, et le rendre obligatoire dans `src/content.config.ts:26`.                                    | S      |
-| M10 | `src/pages/cv.astro:264`                                                                                                                                                                                                  | Classe invalide `border-[#rgba(...)]` : la bordure prévue n'est pas appliquée.                                                                                 | Reprendre `border-[rgba(191,133,0,0.3)]`, comme dans `src/pages/parcours.astro:449`.                              | S      |
-| M11 | `src/data/parcours.ts:436-485`                                                                                                                                                                                            | Les liens entre compétences et étapes divergent dans 9 cas. Exemple : « Pédagogie » est dite réutilisée chez CEGID et Free, mais ces étapes ne la listent pas. | Déduire `reutiliseDans` des `competences` de chaque chapitre, pour n'avoir qu'une source.                         | S      |
+| #   | Emplacement                                                                                                                                                                                                                                         | Problème et conséquence                                                                                                                                        | Correction                                                                                                        | Effort |
+| --- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | ------ |
+| M1  | `src/content/domotiques/materiel-compatible-jeedom/index.md:41`, `src/content/articles/routeur-asus-rt-ac88u-livebox-4/index.md:292`, `src/content/articles/xiaomi-mijia-action-cam-4k-en-francais/index.md:69` et `:398`                           | 14 images écrites en HTML brut visent des fichiers locaux absents : images cassées.                                                                            | Retrouver les images et les envoyer sur Cloudinary, ou retirer ces tableaux de bons plans.                        | M      |
+| M2  | `src/content/domotiques/lampe-de-bureau-xiaomi-mijia/index.md:117`, `src/content/domotiques/ampoules-xiaomi-yeelight-dans-jeedom/index.md:124`, `src/content/domotiques/installation-et-configuration-du-detecteur-de-mouvement-xiaomi/index.md:50` | Le texte annonce deux fichiers PSD et une vidéo qui n'existent plus. Les liens cassés ont été retirés, mais les phrases restent.                               | Remettre les fichiers en ligne ou reformuler.                                                                     | S      |
+| M27 | `src/content/domotiques/**`, `src/content/articles/**`                                                                                                                                                                                              | Au moins 10 ancres datent de WordPress (par exemple `#Installation_de_lapplication_Mi-Home`) : le lien ouvre la bonne page, mais en haut.                      | Remplacer par les identifiants de titres actuels.                                                                 | S      |
+| M3  | `src/data/tablatures.json`                                                                                                                                                                                                                          | L'index n'est pas à jour : `Eagles (The) - Hotel California - C♯m - Grille.pdf` est sur le disque mais absent de la page.                                      | `npm run generate-tablatures`.                                                                                    | S      |
+| M4  | `src/scripts/tablatures.ts:70-75`, `src/pages/tablatures/index.astro:107`                                                                                                                                                                           | 32 noms de fichiers ont des accents Unicode décomposés. Chercher « bénabar » ou « kétanou » au clavier ne les trouve pas, et « benabar » non plus.             | Normaliser le nom et la saisie : `.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase()`. Adapter le surlignage. | S      |
+| M5  | `src/scripts/tablatures.ts:403-410`                                                                                                                                                                                                                 | Deux clics rapides sur « Partager » laissent le bouton bloqué sur « Copié ! ✓ ».                                                                               | Mémoriser le libellé d'origine une seule fois, hors du gestionnaire.                                              | S      |
+| M6  | `src/scripts/tablatures.ts:307-311`                                                                                                                                                                                                                 | `res.ok` n'est pas vérifié (une 404 s'affiche comme une tablature), et une réponse lente peut remplacer celle ouverte ensuite.                                 | Vérifier `res.ok`, et ignorer la réponse si `currentTabPath !== path`.                                            | S      |
+| M7  | `src/data/site.ts:10`                                                                                                                                                                                                                               | Sur l'accueil, « Articles domotiques » mène à `/articles` au lieu de `/domotique`.                                                                             | Corriger le lien.                                                                                                 | S      |
+| M9  | `src/pages/projects/index.astro:38-40`, `src/content/projects/home-assistant.md:6`                                                                                                                                                                  | Le projet Home Assistant n'a pas de `status` : il s'affiche « Privé » alors qu'il renvoie vers un dépôt GitHub.                                                | Renseigner `status`, et le rendre obligatoire dans `src/content.config.ts:26`.                                    | S      |
+| M10 | `src/pages/cv.astro:264`                                                                                                                                                                                                                            | Classe invalide `border-[#rgba(...)]` : la bordure prévue n'est pas appliquée.                                                                                 | Reprendre `border-[rgba(191,133,0,0.3)]`, comme dans `src/pages/parcours.astro:449`.                              | S      |
+| M11 | `src/data/parcours.ts:436-485`                                                                                                                                                                                                                      | Les liens entre compétences et étapes divergent dans 9 cas. Exemple : « Pédagogie » est dite réutilisée chez CEGID et Free, mais ces étapes ne la listent pas. | Déduire `reutiliseDans` des `competences` de chaque chapitre, pour n'avoir qu'une source.                         | S      |
 
 #### Accessibilité
 
@@ -132,8 +123,7 @@ Les réserves : 203 liens internes cassés et des scripts Google chargés sur to
 
 ## 6. Plan d'action
 
-1. **Corriger les 161 liens `/articles` vers `/domotique`**, puis les 42 autres (I1), M.
-2. **Trancher sur AdSense** et différer reCAPTCHA (I4), S.
-3. **Mettre à jour l'index des tablatures et la recherche avec accents** (M3, M4), S.
-4. **Prérendre les listes et charger jsPDF au clic** (M21, M22), S.
-5. **Ajouter une CI avec contrôle des liens et de vraies règles ESLint** (M14, M15), M.
+1. **Trancher sur AdSense** et différer reCAPTCHA (I4), S.
+2. **Mettre à jour l'index des tablatures et la recherche avec accents** (M3, M4), S.
+3. **Prérendre les listes et charger jsPDF au clic** (M21, M22), S.
+4. **Ajouter une CI avec contrôle des liens et de vraies règles ESLint** (M14, M15), M.

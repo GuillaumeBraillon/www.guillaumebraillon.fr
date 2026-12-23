@@ -13,7 +13,7 @@ thumbnail: IMG_20170906_215024-e1537304438409.jpg
 
 # Ampoules connectées couleur et blanc Xiaomi Yeelight
 
-> Il y a quelques temps, je vous ai présenté un produit **Yeelight** dans l’article [Xiaomi Yeelight -Lampe de chevet (Bedside Lamp)](/articles/lampe-de-chevet-xiaomi-yeelight).
+> Il y a quelques temps, je vous ai présenté un produit **Yeelight** dans l’article [Xiaomi Yeelight -Lampe de chevet (Bedside Lamp)](/domotique/lampe-de-chevet-xiaomi-yeelight).
 >
 > Aujourd’hui, nous allons évoquer les **ampoules E27**, c’est à dire avec un **gros culot à vis**.
 >
@@ -21,7 +21,7 @@ thumbnail: IMG_20170906_215024-e1537304438409.jpg
 >
 > **A noter** : Elles ont toutes les 2 **besoin** d’être **connectées** au réseau **wifi** de votre logement pour **fonctionner** par contre elles n’ont **pas** besoin de la **gateway**.
 >
-> _**Les ampoules Xiaomi Yeelight sont compatible avec la box domotique Jeedom, grâce au plugin Xiaomi, le tutoriel d’installation est disponible ici : [Ampoules Xiaomi Yeelight dans Jeedom](/articles/ampoules-xiaomi-yeelight-dans-jeedom).**_
+> _**Les ampoules Xiaomi Yeelight sont compatible avec la box domotique Jeedom, grâce au plugin Xiaomi, le tutoriel d’installation est disponible ici : [Ampoules Xiaomi Yeelight dans Jeedom](/domotique/ampoules-xiaomi-yeelight-dans-jeedom).**_
 
 ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/ampoules-connectees-couleur-et-blanc-xiaomi-yeelight/img_20170825_125747-768x1024)
 
@@ -39,7 +39,7 @@ Pour **l’ampoule** **RGB** de 16 millions de couleurs, il y a plusieurs **r�
 - La **température** de blanc.
 - La **luminosité**.
 
-**L’application** permet de **choisir** parmi une des **scènes** pré-enregistrées (couché et levé de soleil, films, bougie, lecture…). Comme pour la [Lampe de chevet](/articles/lampe-de-chevet-xiaomi-yeelight) , il est également **possible** de choisir une **couleur** sur une **photo**. C’est original, mais pas très utile à mon avis.
+**L’application** permet de **choisir** parmi une des **scènes** pré-enregistrées (couché et levé de soleil, films, bougie, lecture…). Comme pour la [Lampe de chevet](/domotique/lampe-de-chevet-xiaomi-yeelight) , il est également **possible** de choisir une **couleur** sur une **photo**. C’est original, mais pas très utile à mon avis.
 
 _**Quelques informations techniques pour les puristes :**_
 
@@ -131,7 +131,7 @@ Dans le cas où **l’ampoule** à été **éteinte** **via** le **Wifi,** il su
 
 #### Menu configuration
 
-Le menu **configuration** est (presque) le **même** que celui de la **lampe** **de chevet.** Donc je vous invite à [(re)lire cet article pour plus de détail](/articles/lampe-de-chevet-xiaomi-yeelight#Le_menu_de_configuration).
+Le menu **configuration** est (presque) le **même** que celui de la **lampe** **de chevet.** Donc je vous invite à [(re)lire cet article pour plus de détail](/domotique/lampe-de-chevet-xiaomi-yeelight#Le_menu_de_configuration).
 Ci-dessous, les réglages qui les différencient.
 
 - **Default State Upon Power** : Lorsque cette option est activée, vous pouvez allumer la lampe localement (hors wifi) en faisant ON et Off deux fois de suite.

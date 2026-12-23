@@ -15,7 +15,7 @@ thumbnail: Scenario-ASK.png
 
 > On **demande** beaucoup de choses à notre **Jeedom,** mais si maintenant, c’était lui qui vous posait des **questions** ? C’est le principe de la **fonction ASK** que je vous propose aujourd’hui.
 >
-> Pour aborder cette fonction, nous aurons besoin de **JPI** et son **plugin** que nous avons déjà vus dans plusieurs articles, dont le dernier [Jeedom Paw Interface (JPI) APK et Plugin](/articles/jeedom-jeedom-paw-interface-jpi-apk-et-plugin).
+> Pour aborder cette fonction, nous aurons besoin de **JPI** et son **plugin** que nous avons déjà vus dans plusieurs articles, dont le dernier [Jeedom Paw Interface (JPI) APK et Plugin](/domotique/jeedom-jeedom-paw-interface-jpi-apk-et-plugin).
 >
 > Selon votre installation, la fonction **ASK** peut être utilisée via le **TTS,** façon Jarvis, ou comme nous allons le voir dans l’article, par **SMS**.
 >

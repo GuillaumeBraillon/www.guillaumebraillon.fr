@@ -16,7 +16,7 @@ thumbnail: Scenario-programmation-20.png
 > Pour rappel, le tutoriel est en 2 parties :
 >
 > - Dans la première partie, nous avons vu la marche à suivre pour créer les virtuels de saisie d’horaires et les widgets permettant de mettre tout ça en forme.
->   - [Planification d’événements dans Jeedom \[virtuel et widget\]](/articles/planification-devenements-jeedom-virtuel-widgets)
+>   - [Planification d’événements dans Jeedom \[virtuel et widget\]](/domotique/planification-devenements-jeedom-virtuel-widgets)
 > - **Dans cette seconde partie, nous allons voir la mise en place des scénarios de planification d’événements quotidiens.**
 >
 > _Je vous le redis, bien que cet article soit complet, ne vous inquiétez pas, les scénarios sont à la portée de tous, si vous suivez bien le tutoriel pas à pas._
@@ -26,7 +26,7 @@ thumbnail: Scenario-programmation-20.png
 >
 > _Info : Je vous conseille de dupliquer le scénario jour après jour, afin de pouvoir l’ajuster en fonction de vos besoins, jusqu’à ce qu’il soit satisfaisant._
 >
-> **_Pour la bonne compréhension de la suite, il est vivement conseillé de lire la première partie : [Planification d’événements dans Jeedom \[virtuel et widget\]](/articles/planification-devenements-jeedom-virtuel-widgets)._**
+> **_Pour la bonne compréhension de la suite, il est vivement conseillé de lire la première partie : [Planification d’événements dans Jeedom \[virtuel et widget\]](/domotique/planification-devenements-jeedom-virtuel-widgets)._**
 >
 > Pour le tutoriel, nous allons partir sur trois exemples :
 >
@@ -92,7 +92,7 @@ _Info : Dans Jeedom, les jours de la semaine commencent à 0 avec le dimanche e
 
 Les déclencheurs événements vont **exécuter** le scénario à **chaque fois** qu’on va **activer** ou **désactiver** un **événement**, ou **modifier** son **horaire,** ou encore, le cas échéant, changer le réglage de la **minuterie** afin de prendre en compte les nouveaux paramètres.
 
-Il va donc falloir créer 2 commandes par événement et même **3 s’il y a une minuterie**. Dans l’exemple du **réveil** que nous avons vu dans [l’article précédent](/articles/planification-devenements-jeedom-virtuel-widgets), il y a une **minuterie**. Nous allons donc faire **3 commandes**.
+Il va donc falloir créer 2 commandes par événement et même **3 s’il y a une minuterie**. Dans l’exemple du **réveil** que nous avons vu dans [l’article précédent](/domotique/planification-devenements-jeedom-virtuel-widgets), il y a une **minuterie**. Nous allons donc faire **3 commandes**.
 
 - Cliquer **3 fois** sur le bouton **\+ Déclencheur**.
 - Cliquer sur l’icône **Choisir une commande** de la première commande.
@@ -197,7 +197,7 @@ Lors de l’exécution de l’événement, on vérifie à nouveau que :
 
 **Scénario #\[Membres\]\[Programmation\]\[Réveil\]# Action Start**
 
-Il ne reste plus qu’à exécuter la commande. Ici on lance le scénario Réveil qui permet d’allumer les lumières progressivement, puis de démarrer la musique. Vous pouvez utiliser l’article [Fondu paramétrable des ampoules Yeelight](/articles/jeedom-scenarios-fondu-parametrable-yeelight) et utiliser la commande minuteur pour le délai d’exécution. `dureetotal=#[Appartement][Virtuel Réveil Guillaume][Minuteur]#`.
+Il ne reste plus qu’à exécuter la commande. Ici on lance le scénario Réveil qui permet d’allumer les lumières progressivement, puis de démarrer la musique. Vous pouvez utiliser l’article [Fondu paramétrable des ampoules Yeelight](/domotique/jeedom-scenarios-fondu-parametrable-yeelight) et utiliser la commande minuteur pour le délai d’exécution. `dureetotal=#[Appartement][Virtuel Réveil Guillaume][Minuteur]#`.
 
 Ici, vous pouvez à la place du scénario, exécuter tout type de commande en fonction de l’événement programmé comme :
 
@@ -244,7 +244,7 @@ Lors de l’exécution de l’événement, on vérifie à nouveau que :
 
 Si toutes les conditions sont validées, alors on exécute la commande TTS, pour le premier rappel à l’heure saisie, moins la durée du minuteur. _Exemple 16:30 – 15 = 16:15._
 
-- Ici, j’utilise mon système de notifications avancé présenté dans cet article : [Gestion des Notifications avancées](/articles/jeedom-scenario-notifications-avancees) dans une nouvelle version utilisant les Tags de scénarios.
+- Ici, j’utilise mon système de notifications avancé présenté dans cet article : [Gestion des Notifications avancées](/domotique/jeedom-scenario-notifications-avancees) dans une nouvelle version utilisant les Tags de scénarios.
 
 **À (Hmm) « time_op(str_replace(‘:’, »,#\[Appartement\]\[Virtuel Programmation Ecole\]\[Lundi\]#),-5) » FAIRE**
 

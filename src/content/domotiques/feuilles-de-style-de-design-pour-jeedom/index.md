@@ -14,7 +14,7 @@ thumbnail: design-jeedom-30.png
 
 > **Bonjour à tous et encore merci.**
 >
-> Je vous présente une nouvelle session bonus ~**réservé** aux contributeurs,~ les **packs CSS pour les Design Jeedom compatible avec l’article [Design Jeedom niveau intermédiaire](/articles/design-jeedom-niveau-intermediaire)** .
+> Je vous présente une nouvelle session bonus ~**réservé** aux contributeurs,~ les **packs CSS pour les Design Jeedom compatible avec l’article [Design Jeedom niveau intermédiaire](/domotique/design-jeedom-niveau-intermediaire)** .
 >
 > Vous allez trouver des **archives** au format \*.rar à **télécharger** avec les **feuilles de styles**.
 >

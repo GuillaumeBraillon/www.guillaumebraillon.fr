@@ -27,7 +27,7 @@ thumbnail: creation-widget-jeedom16.png
 >
 > Lampe éteinte et lampe allumée.
 
-_La nouvelle lampe Xiaomi Mijia Bedside Lamp WiFi remplace le modèle bluetooth que je vous avais présenté dans l’article [Lampe de chevet Bluetooth Xiaomi Yeelight](/lampe-de-chevet-bluetooth-xiaomi-yeelight). Elle est 100% compatible Jeedom, grâce au plugin Xiaomi home._
+_La nouvelle lampe Xiaomi Mijia Bedside Lamp WiFi remplace le modèle bluetooth que je vous avais présenté dans l’article [Lampe de chevet Bluetooth Xiaomi Yeelight](/domotique/lampe-de-chevet-xiaomi-yeelight). Elle est 100% compatible Jeedom, grâce au plugin Xiaomi home._
 
 Xiaomi Mijia Bedside Lamp WiFi – EU PLUG
 
@@ -226,9 +226,9 @@ Cet **article** n’est pas très **long** à lire, \[rt_reading_time\] min
 
 J’utilise cette technique depuis le passage de **Jeedom en version 3.2**, car les **anciens widgets** ne fonctionnent plus, ils se **dédoublent** à chaque action.
 
-N’hésitez pas à **chercher** des [**sources d’images**](/articles/banque-dimages-widgets-et-designs) sur les **sites des constructeurs**, par exemple les notices **Ikea** sont très **pratiques** pour **créer des images** comme la lampe [BAROMETER](https://www.ikea.com/fr/fr/assembly_instructions/barometer-lampadaire-liseuse__AA-233210-6_pub.pdf).[![BAROMETER off](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/lampoff)](/articles/banque-dimages-widgets-et-designs)
+N’hésitez pas à **chercher** des [**sources d’images**](/domotique/banque-dimages-widgets-et-designs) sur les **sites des constructeurs**, par exemple les notices **Ikea** sont très **pratiques** pour **créer des images** comme la lampe [BAROMETER](https://www.ikea.com/fr/fr/assembly_instructions/barometer-lampadaire-liseuse__AA-233210-6_pub.pdf).[![BAROMETER off](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/lampoff)](/domotique/banque-dimages-widgets-et-designs)
 
-Un petit coup de **pinceau** et votre image **s’allume.** 😉[![BAROMETER on](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/lampon)](/articles/banque-dimages-widgets-et-designs)
+Un petit coup de **pinceau** et votre image **s’allume.** 😉[![BAROMETER on](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/lampon)](/domotique/banque-dimages-widgets-et-designs)
 
 [![ Prise allumé, prise éteinte.](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/widget-personnalise/41ypcfjqksl)](https://amzn.to/2r4Aa1w)
 

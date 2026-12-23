@@ -13,7 +13,7 @@ thumbnail: xiaomihome_icon.png
 
 # Plugin Xiaomi
 
-Suite de l’article « [Jeedom l’Installation de Jeedom Netinstall sur Raspberry 3″](/articles/installation-de-jeedom-netinstall-sur-raspberry-3).
+Suite de l’article « [Jeedom l’Installation de Jeedom Netinstall sur Raspberry 3″](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3).
 Maintenant que la Xiaomi Smart Home et la Jeedom Box sont configurées il faut installer le **plugin** [**Xiaomi**](https://www.jeedom.com/market/index.php?v=d&p=market&type=plugin&plugin_id=xiaomihome)  de lunarok (**6.00 €**) pour faire communiquer tout ce beau monde.
 
 ## Installer le Plugin Xiaomi.
@@ -30,10 +30,10 @@ Une fois l’achat effectué, vous avez un message de confirmation qui s’affic
 
 ### Configurer le Gateway en mode développeur
 
-Pour pouvoir utiliser le gateway ainsi que les composants dans Jeedom il faut passer ce dernier en mode développeur. Ce réglage se fait depuis l’application Mi-home que nous avions installé [précédemment](/articles/installation-et-configuration-de-la-gateway-xiaomi#Installation_de_lapplication_Mi-Home).
+Pour pouvoir utiliser le gateway ainsi que les composants dans Jeedom il faut passer ce dernier en mode développeur. Ce réglage se fait depuis l’application Mi-home que nous avions installé [précédemment](/domotique/installation-et-configuration-de-la-gateway-xiaomi#Installation_de_lapplication_Mi-Home).
 Il faut :
 
-1.  Se rendre dans les [réglages du gateway](/articles/installation-et-configuration-de-la-gateway-xiaomi#Reglage_du_gateway).
+1.  Se rendre dans les [réglages du gateway](/domotique/installation-et-configuration-de-la-gateway-xiaomi#Reglage_du_gateway).
 2.  Cliquer sur les « **…** » et « **A propos**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-du-plugin-xiaomi/screenshot_20190103-110225)
 3.  Cliquer plusieurs fois sur « Plug-in **Version : 2.67.12** » jusqu’à l’apparition d’un texte en chinois. (Le numéro de version peut être différent.)![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-du-plugin-xiaomi/screenshot_20190103-110250)
 4.  Cliquer sur le menus « **Wireless communication protocol**« .
@@ -78,7 +78,7 @@ Maintenant, il reste à intégrer les composants dans des objets et des scénari
 Rappel du materiel nécessaire :
 
 - Un kit Raspberry Pi 3. 66 €.
-- Un kit Xiaomi Smart Home 6in1. 66 € [_(Pour l’achat et les reductions voir ici)._](/gamme-domotique-xiaomi-home)
+- Un kit Xiaomi Smart Home 6in1. 66 € [_(Pour l’achat et les reductions voir ici)._](/domotique/materiel-compatible-jeedom)
 - [Le plugin Xiaomi](https://www.jeedom.com/market/index.php?v=d&p=market&type=plugin&plugin_id=xiaomihome). 6 €.
 
 Vous pouvez retrouver le fil dédié au [plugin Xiaomi sur le forum](https://www.jeedom.com/forum/viewtopic.php?f=28&t=23382) de Jeedom.

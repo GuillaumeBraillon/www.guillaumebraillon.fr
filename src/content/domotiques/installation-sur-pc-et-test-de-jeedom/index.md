@@ -131,7 +131,7 @@ _Voilà pour l’installation, à ce stade_ *[Jeedom](http://amzn.to/2hKyeJM)*�
 J’ai eu la bonne idée de transformer mon PC en serveur Xpenology (Synology gratuit) à la place du Debian. Ça marche très bien.
 J’ai ensuite installer *[Jeedom](http://amzn.to/2hKyeJM)* sous Docker sans problème et importer ma sauvegarde. Tout fonctionnait correctement malgré quelques limitations par rapport aux autres plateformes.
 Un jour j’ai voulu réinstaller *[Jeedom](http://amzn.to/2hKyeJM)* et la des messages d’erreurs dans tous les sens, impossibles de télécharger l’image sur le docker Jeedom.
-Je suis donc passé sur RaspberryPi3. [Jeedom – Installation de Jeedom Netinstall sur Raspberry 3](/articles/installation-de-jeedom-netinstall-sur-raspberry-3)
+Je suis donc passé sur RaspberryPi3. [Jeedom – Installation de Jeedom Netinstall sur Raspberry 3](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3)
 *[Jeedom](http://amzn.to/2hKyeJM)* à réduit un peu les versions et surtout fait le ménage dans les différentes plateformes, surement  grâce à l’arrivé fin février début mars/Avril 2017 de la nouvelle box la *[Jeedom](http://amzn.to/2hKyeJM)* Smart.
 
 ![](https://www.jeedom.com/blog/wp-content/uploads/2016/10/C2-02c.jpg)

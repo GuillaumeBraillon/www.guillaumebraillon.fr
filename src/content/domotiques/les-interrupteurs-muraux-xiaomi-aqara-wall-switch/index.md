@@ -15,11 +15,11 @@ thumbnail: IMG_20170530_170544-e1544220780856.jpg
 
 # Interrupteurs muraux Xiaomi Aqara Wall Switch
 
-> Dans ce nouvel article je vais vous présenter **les interrupteurs muraux Xiaomi Aqara Wall Switch** , à ne pas confondre avec l’interrupteur bouton Xiaomi, utilisé dans l’article [Jeedom Scénario – Bouton Switch Xiaomi](/articles/jeedom-scenario-bouton-switch-xiaomi).
+> Dans ce nouvel article je vais vous présenter **les interrupteurs muraux Xiaomi Aqara Wall Switch** , à ne pas confondre avec l’interrupteur bouton Xiaomi, utilisé dans l’article [Jeedom Scénario – Bouton Switch Xiaomi](/domotique/jeedom-scenario-bouton-switch-xiaomi).
 >
 > La gamme d’interrupteurs **Aqara** que propose **Xiaomi,** est un peu plus cossue que sa petite sœur et propose une **variété de modèles** permettant de répondre à de **nombreuses situations**.
 >
-> _**Les interrupteurs muraux Xiaomi Aqara Wall Switch , sont compatible avec la box domotique Jeedom, le tutoriel d’installation est disponible ici : [Xiaomi Aqara Wall Switch dans Jeedom](/articles/xiaomi-aqara-wall-switch-dans-jeedom).**_
+> _**Les interrupteurs muraux Xiaomi Aqara Wall Switch , sont compatible avec la box domotique Jeedom, le tutoriel d’installation est disponible ici : [Xiaomi Aqara Wall Switch dans Jeedom](/domotique/xiaomi-aqara-wall-switch-dans-jeedom).**_
 
 ## La gamme Xiaomi
 
@@ -112,7 +112,7 @@ Il y a **3 actions disponibles**, le simple clic à droite, ou à gauche, et les
 
 **INFO : dans l’application une partie importante est en chinois, c’est lorsque l’on veut choisir le bouton à prendre en compte dans la scène.**
 
-On est toujours sur un **produit Xiaomi** et donc, de **bonne qualité.** Le **design** est plus sympa que les boutons rond Switch Xiaomi que [je vous avais présenté](/articles/jeedom-scenario-bouton-switch-xiaomi) il y a quelque temps. Si je devais apporter une **critique**, à ce niveau, ce serait éventuellement pour le **bruit** des **boutons** qui est assez **claquant** et qui pourrait déranger certains.
+On est toujours sur un **produit Xiaomi** et donc, de **bonne qualité.** Le **design** est plus sympa que les boutons rond Switch Xiaomi que [je vous avais présenté](/domotique/jeedom-scenario-bouton-switch-xiaomi) il y a quelque temps. Si je devais apporter une **critique**, à ce niveau, ce serait éventuellement pour le **bruit** des **boutons** qui est assez **claquant** et qui pourrait déranger certains.
 
 On ne peut pas non plus éviter de mettre un **petit bémol** sur les **versions encastrables carrées** qui sont assez difficiles à faire rentrer dans nos boites d’encastrement rondes. Mais n’oublions pas que ce sont des **produits** prévus à l’origine pour le **marché chinois**.
 

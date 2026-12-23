@@ -49,7 +49,7 @@ Et on a le « **Good way** » qui consiste à lancer le scénario directement
 - Choisir « **Start** » dans action.
 - **Sauvegarder**.
 
-![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-lumiere-sur-presence-corrige-optimise/scenarios-lumiere-presence-3)Nous avions déjà utilisé cette technique dans l’article [Alertes Monitoring](/articles/jeedom-scenario-alertes-monitoring).
+![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-lumiere-sur-presence-corrige-optimise/scenarios-lumiere-presence-3)Nous avions déjà utilisé cette technique dans l’article [Alertes Monitoring](/domotique/jeedom-scenario-alertes-monitoring).
 
 ## Création du scénario
 

@@ -127,7 +127,7 @@ $scenario->setData('Ouvrants',$message)
 
 Je vérifie grâce à un simple bloc « Si Alors » la présence d’informations dans la variable Ouvrants. Si c’est le cas, je provoque mon scénario **Notifications avancées**.
 
-_**Attention** : pour les utilisateurs du scénario [Notifications avancées](/articles/jeedom-scenario-notifications-avancees), j’ai modifié son fonctionnement depuis l’écriture de l’article. J’utilise maintenant les TAGs à la place des variables._
+_**Attention** : pour les utilisateurs du scénario [Notifications avancées](/domotique/jeedom-scenario-notifications-avancees), j’ai modifié son fonctionnement depuis l’écriture de l’article. J’utilise maintenant les TAGs à la place des variables._
 
 - **Scénario** : #\[Appartement\]\[Notifications\]\[Notifications 2.0\]#
 - **Action :** Start
@@ -211,9 +211,9 @@ $scenario->setData('Lumieres',$message);
 
 ### SI variable(Lumières) !=  » ALORS
 
-Je vérifie grâce à un simple bloc « **Si Alors** » la présence d’informations dans la variable « **Lumières**« . Si c’est le cas, je **provoque** mon scénario [Notifications avancées](/articles/jeedom-scenario-notifications-avancees).
+Je vérifie grâce à un simple bloc « **Si Alors** » la présence d’informations dans la variable « **Lumières**« . Si c’est le cas, je **provoque** mon scénario [Notifications avancées](/domotique/jeedom-scenario-notifications-avancees).
 
-_**Attention**: pour les utilisateurs du scénario [Notifications avancées](/articles/jeedom-scenario-notifications-avancees), j’ai **modifié** son fonctionnement depuis l’écriture de l’article. J’utilise maintenant les **TAGs** à la place des variables._
+_**Attention**: pour les utilisateurs du scénario [Notifications avancées](/domotique/jeedom-scenario-notifications-avancees), j’ai **modifié** son fonctionnement depuis l’écriture de l’article. J’utilise maintenant les **TAGs** à la place des variables._
 
 - **Scénario** : #\[Appartement\]\[Notifications\]\[Notifications 2.0\]#
 - **Action :** Start

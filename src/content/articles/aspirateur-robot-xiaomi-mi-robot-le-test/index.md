@@ -13,9 +13,9 @@ thumbnail: IMG_20170806_164415-e1537304164433.jpg
 
 # Aspirateur Robot Xiaomi Mi-Robot
 
-> L’aspirateur **Robot Xiaomi Mi-Robot** est un **aspirateur** robot **connecté**, une **technologie** qui devient de plus en plus **commune** sur les nouvelles générations d’aspirateurs **robot**, mais en plus de son **prix** très **compétitif**, le Mi-Robot est **contrôlable** depuis l’application Mi Home et **interconnectable** avec les **composants** [Xiaomi Smart Home](/articles/installation-et-configuration-de-la-gateway-xiaomi) comme les [capteurs de mouvements](/articles/installation-et-configuration-du-detecteur-de-mouvement-xiaomi) et d’[ouverture de portes](/articles/installation-et-configuration-du-detecteur-douverture-de-porte-xiaomi) par exemple.
+> L’aspirateur **Robot Xiaomi Mi-Robot** est un **aspirateur** robot **connecté**, une **technologie** qui devient de plus en plus **commune** sur les nouvelles générations d’aspirateurs **robot**, mais en plus de son **prix** très **compétitif**, le Mi-Robot est **contrôlable** depuis l’application Mi Home et **interconnectable** avec les **composants** [Xiaomi Smart Home](/domotique/installation-et-configuration-de-la-gateway-xiaomi) comme les [capteurs de mouvements](/domotique/installation-et-configuration-du-detecteur-de-mouvement-xiaomi) et d’[ouverture de portes](/domotique/installation-et-configuration-du-detecteur-douverture-de-porte-xiaomi) par exemple.
 >
-> Je vous proposerai aussi un petit **comparatif** avec le **robot** aspirateur [**Neato Robotics XV Signature**,](/test-du-neato-robotics-xv-signature) car c’est un **modèle** très **répandu** qui était **bien coté** à sa sortie et parce que c’est le seul aspirateur robot que je possédais jusqu’à maintenant…
+> Je vous proposerai aussi un petit **comparatif** avec le **robot** aspirateur [**Neato Robotics XV Signature**,](/articles/neato-robotics-xv-signature) car c’est un **modèle** très **répandu** qui était **bien coté** à sa sortie et parce que c’est le seul aspirateur robot que je possédais jusqu’à maintenant…
 >
 > C’est parti pour un **test complet** et le détail des **nombreuses** **fonctions** disponibles.
 >
@@ -111,16 +111,16 @@ Pour finir avec les **fonctions** disponibles **directement** sur le Mi-Robot, o
 
 ## **Les fonctions liées à la passerelle Mi-home.**
 
-Si vous possédez une **[Gateway Mi-home](/articles/installation-et-configuration-de-la-gateway-xiaomi)**,vous pouvez créer des **scènes** **contrôlant** le Mi-Robot via l’application Mi-Home, comme par exemple :
+Si vous possédez une **[Gateway Mi-home](/domotique/installation-et-configuration-de-la-gateway-xiaomi)**,vous pouvez créer des **scènes** **contrôlant** le Mi-Robot via l’application Mi-Home, comme par exemple :
 
 - **Lancer** le nettoyage **automatiquement** si, en semaine de 8:00 à 10:00, la porte d’entrée est fermée et qu’il n’y a pas de mouvement depuis 30 minutes.
-- Associer le **demarrage** du **nettoyage** et de **l’alarme** à un [interrupteur mural](/xiaomi-les-interrupteurs-muraux-aqara-wall-switch) ou [un bouton](/articles/jeedom-scenario-bouton-switch-xiaomi).
+- Associer le **demarrage** du **nettoyage** et de **l’alarme** à un [interrupteur mural](/domotique/les-interrupteurs-muraux-xiaomi-aqara-wall-switch) ou [un bouton](/domotique/jeedom-scenario-bouton-switch-xiaomi).
 
 _![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/aspirateur-robot-xiaomi-mi-robot-le-test/screenshot_20170825-000220-576x1024) Pour le moment, les **fonctions** de l’aspirateur sont en **chinois**, j’espère qu’une traduction en anglais sera bientôt disponible._
 
 ## Démarrage de l’Aspirateur Robot Xiaomi Mi-Robot
 
-Pour la partie [Description,](/presentation-xiaomi-mi-aspirateur-robot#Description) [Caractéristiques,](/presentation-xiaomi-mi-aspirateur-robot#Caracteristiques) [Déballage,](/presentation-xiaomi-mi-aspirateur-robot#Deballage) je vous invite à **relire** l’article de [Présentation – Xiaomi Mi-Robot – Aspirateur Robot.](/presentation-xiaomi-mi-aspirateur-robot) L’aspirateur **fonctionne** avec l’application **Mi-Home** que l’on connait bien, car c’est elle qu’on utilise pour **contrôler** la **Gateway** Xiaomi. N’hésitez pas à lire [cet article](/articles/installation-et-configuration-de-la-gateway-xiaomi#Installation_de_lapplication_Mi-Home) si vous n’avez pas encore installé l’application.
+Pour la partie [Description,](/articles/aspirateur-robot-xiaomi-mi-robot) [Caractéristiques,](/articles/aspirateur-robot-xiaomi-mi-robot) [Déballage,](/articles/aspirateur-robot-xiaomi-mi-robot) je vous invite à **relire** l’article de [Présentation – Xiaomi Mi-Robot – Aspirateur Robot.](/articles/aspirateur-robot-xiaomi-mi-robot) L’aspirateur **fonctionne** avec l’application **Mi-Home** que l’on connait bien, car c’est elle qu’on utilise pour **contrôler** la **Gateway** Xiaomi. N’hésitez pas à lire [cet article](/domotique/installation-et-configuration-de-la-gateway-xiaomi#Installation_de_lapplication_Mi-Home) si vous n’avez pas encore installé l’application.
 
 1.  1.  **Ouvrir** l’application **Mi-home**.
     2.  **Cliquez** sur le « **+** » en haut à droite et sélectionner « **Add device**« .

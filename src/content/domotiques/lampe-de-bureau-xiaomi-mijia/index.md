@@ -13,7 +13,7 @@ thumbnail: IMG_20171113_190523.jpg
 
 # Lampe de Bureau Xiaomi Mijia Desk Lamp
 
-> Après la [**lampe de chevet** (Bedside Lamp)](/articles/lampe-de-chevet-xiaomi-yeelight), puis les **[ampoules connectées](/articles/ampoules-connectees-couleur-et-blanc-xiaomi-yeelight)**, voilà maintenant la **lampe de bureau (Desk Lamp)** de chez **Xiaomi** bien sûr !
+> Après la [**lampe de chevet** (Bedside Lamp)](/domotique/lampe-de-chevet-xiaomi-yeelight), puis les **[ampoules connectées](/domotique/ampoules-connectees-couleur-et-blanc-xiaomi-yeelight)**, voilà maintenant la **lampe de bureau (Desk Lamp)** de chez **Xiaomi** bien sûr !
 >
 > Cette lampe Wifi peut être **contrôlée** via l’application **Mi-home** que nous connaissons bien, avec les produits Xiaomi smart home, ou avec l’application dédié Yeelight, mais surtout en **local**, avec le **bouton** sur le pied de la lampe.
 >
@@ -114,11 +114,11 @@ Au niveau des **valeurs** de la **luminosité**, je mets un **minimum** de **«�
 
 Pour le **widget**, je crée un **widget On /Off** avec les images suivantes.
 
-Et pour le même prix, je vous **partage** le fichier **PSD** pour **Photoshop** : [Widget Yeelight Bureau.](./Widget-Yeelight-Bureau.psd)
+Et pour le même prix, je vous **partage** le fichier **PSD** pour **Photoshop** : Widget Yeelight Bureau.
 
 ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-bureau-xiaomi-mijia/lampe-bureau-4) ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-bureau-xiaomi-mijia/lampe-bureau-3)
 
-Si vous n’êtes **pas à l’aise** avec les **virtuels** et **Widgets**, je vous invite à (re)**lire** l’article **[Lumières & Bouton Switch Xiaomi](/articles/jeedom-scenario-lumieres-bouton-switch-xiaomi),** dans lequel je détaille la marche à suivre.
+Si vous n’êtes **pas à l’aise** avec les **virtuels** et **Widgets**, je vous invite à (re)**lire** l’article **[Lumières & Bouton Switch Xiaomi](/domotique/jeedom-scenario-lumieres-bouton-switch-xiaomi),** dans lequel je détaille la marche à suivre.
 
 ### Fondu sur extinction de la lampe de bureau
 

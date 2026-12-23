@@ -21,7 +21,7 @@ thumbnail: Oneplus5-9.png
 >
 > Il est possible d’utiliser le **même Design** pour les écrans de PC, tablettes et smartphones, ou des **Designs** adaptés à chaque **taille** d’écran.
 >
-> _**Pour aller plus loin : [Design Jeedom niveau intermédiaire.](/articles/design-jeedom-niveau-intermediaire)**_
+> _**Pour aller plus loin : [Design Jeedom niveau intermédiaire.](/domotique/design-jeedom-niveau-intermediaire)**_
 
 ## Ajout d’une image de fond
 
@@ -132,7 +132,7 @@ _**Edit du 15/01/2018** : Pour pouvoir modifier l’icone il faut utiliser un la
 **Depuis votre smartphone :**
 
 - **Télécharger** l’icone Jeedom ci dessous ou une autre sur [Google](https://www.google.fr/search?q=jeedom&tbm=isch&source=lnt&tbs=isz:i&sa=X&ved=0ahUKEwiBkfvYvcnYAhXQJVAKHZZ6BVwQpwUIHg&biw=1680&bih=919&dpr=1) .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/tutoriel-mode-design-pour-debutant/jeedom)
-- Ouvrir **Chrome** et taper l’adresse **externe** de votre Jeedom. _Lire cet article pour plus de détails [Réseau – Accès distant avec Nom de domaine](/reseau-acces-distant-avec-nom-de-domaine)._
+- Ouvrir **Chrome** et taper l’adresse **externe** de votre Jeedom. _Lire cet article pour plus de détails Réseau – Accès distant avec Nom de domaine._
 - Cliquer sur **Design** et choisir le Design désiré.
 - Cliquer sur les **3 point verticaux**, en haut à droite de la page.
 - Cliquer sur « **Ajouter à l’écran d’accueil** » et donner un nom.
