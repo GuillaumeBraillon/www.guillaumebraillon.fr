@@ -19,7 +19,9 @@ const projects = defineCollection({
     description: z.string({ message: "La description est obligatoire" }),
     tech: z.array(z.string()).optional(),
     date: z.coerce.date({ message: "La date doit être valide" }),
-    githubUrl: z.url({ message: "L'URL GitHub doit être valide" }),
+    // Absente pour un dépôt privé : la page affiche alors seulement le Markdown local.
+    githubUrl: z.url({ message: "L'URL GitHub doit être valide" }).optional(),
+    siteUrl: z.url({ message: "L'URL de l'application doit être valide" }).optional(),
     featured: z.boolean().optional(),
     status: z.enum(["Public", "Private"]).optional(),
     cloudinaryThumbnail,

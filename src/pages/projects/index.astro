@@ -37,7 +37,7 @@ const projectsWithImages = await Promise.all(
               slot="titleBadge"
               variant={project.data.status === "Public" ? "public" : "private"}
             >
-              {project.data.status ?? "Privé"}
+              {project.data.status === "Public" ? "Public" : "Privé"}
             </Badge>
             <div slot="meta" class="w-full flex flex-col gap-1">
               <div class="flex flex-wrap items-center gap-1.5">

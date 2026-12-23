@@ -18,7 +18,7 @@ export const profile = {
   details: [
     "**Développeur full stack JavaScript** avec six ans d’expérience en entreprise dans la conception et l’évolution d’applications web, au sein d’équipes Agile/Scrum. Je travaille principalement avec **TypeScript, React, Angular et Node.js**, de l’interface aux API et aux bases de données.",
     "Je conçois aussi des **outils internes et des automatisations** avec **n8n, des API et des webhooks**, et j’y intègre de l’**IA** quand elle simplifie les processus métier : résumés automatiques d’entretiens vidéo, analyse et traitement de données.",
-    'Depuis février 2026, je me consacre à ma montée en compétences : projets personnels en **React et TypeScript**, développement assisté par l’IA et certification **Concepteur développeur d’applications web** au Wagon, avec **Ruby on Rails**. Le code de mes expériences professionnelles étant privé, mes <a href="/projects">projets personnels</a> montrent ma façon de travailler.',
+    'Depuis février 2026, je me consacre à ma montée en compétences : projets en **React et TypeScript**, reprise bénévole d’une application en production, développement assisté par l’IA et certification **Concepteur développeur d’applications web** au Wagon, avec **Ruby on Rails**. Le code de mes expériences professionnelles étant privé, mes <a href="/projects">projets</a> montrent ma façon de travailler.',
   ],
 };
 
@@ -131,7 +131,7 @@ export const experiences = experiencesClassiques
   }))
   .reverse();
 
-// Projets au code public, affichés dans leur propre rubrique du CV classique et du PDF.
+// Projets affichés dans leur propre rubrique du CV classique et du PDF.
 export const projets = projetsPersonnels;
 
 // Expérience antérieure, résumée en une ligne par poste, du plus récent au plus ancien.

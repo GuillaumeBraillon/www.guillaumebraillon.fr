@@ -265,7 +265,7 @@ function renderCv(scale: number, coordonnees: CoordonneesPrivees) {
   experiences.forEach(addExperience);
   addAnterieur();
 
-  addSection("Projets personnels", 15);
+  addSection("Projets", 15);
   projets.forEach(addProjet);
 
   addSection("Formation et certifications", 20);

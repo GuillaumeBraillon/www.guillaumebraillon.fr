@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T14:46:52.170Z",
+  "updatedAt": "2026-12-23T15:45:13.178Z",
   "assets": {
     "src/content/articles/amazon-prime-music-gratuit/amazon-prime.jpg": {
       "localPath": "src/content/articles/amazon-prime-music-gratuit/amazon-prime.jpg",
@@ -15013,6 +15013,24 @@
       "version": 1796741123,
       "existing": false,
       "uploadedAt": "2026-12-08T14:45:23.703Z"
+    },
+    "src/content/projects/paystage.png": {
+      "localPath": "src/content/projects/paystage.png",
+      "collection": "projets",
+      "folder": "projets",
+      "plannedPublicId": "projets/paystage",
+      "bytes": 135903,
+      "sha1": "84ce9e4994a0573f884324133f836001d64dedaa",
+      "status": "uploaded",
+      "publicId": "projets/paystage",
+      "assetFolder": "projets",
+      "secureUrl": "https://res.cloudinary.com/v52fqn2j/image/upload/v1798040712/projets/paystage.png",
+      "format": "png",
+      "width": 1217,
+      "height": 857,
+      "version": 1798040712,
+      "existing": false,
+      "uploadedAt": "2026-12-23T15:45:13.166Z"
     },
     "src/content/projects/road-stories-app.png": {
       "localPath": "src/content/projects/road-stories-app.png",

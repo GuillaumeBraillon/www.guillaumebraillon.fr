@@ -22,7 +22,7 @@
 // - Un résultat marqué `classique: true` est aussi affiché dans le CV classique et le PDF. Règle :
 //   un seul résultat par expérience, le plus concret, pour un CV homogène et léger. (Les formations,
 //   elles, reprennent tous leurs résultats.)
-// - `projetsPersonnels` alimente la rubrique « Projets personnels » du CV classique et du PDF.
+// - `projetsPersonnels` alimente la rubrique « Projets » du CV classique et du PDF.
 // - `profile` et `skills` restent dans ./cv.ts.
 
 const bts = {
@@ -31,12 +31,6 @@ const bts = {
   annee: "2003",
   details: "Algorithmique, programmation, option Développeur d’applications / Programmeur.",
 };
-
-const certificationsOpenEdge = [
-  "PASOE (Progress Application Server for OpenEdge)",
-  "Corticon Studio",
-  "OpenEdge 11 Developer",
-];
 
 export type Resultat = { texte: string; chiffre?: string; classique?: true };
 
@@ -66,9 +60,23 @@ export type Competence = {
   plusValue: string;
 };
 
-// Projets au code public, du plus récent au plus ancien. Présentations complètes dans
-// src/content/projects/.
-export const projetsPersonnels = [
+// Projets du plus récent au plus ancien. Présentations complètes dans src/content/projects/.
+// `prive: true` : dépôt privé, `href` mène alors à la fiche ou à l’application, pas à GitHub.
+export const projetsPersonnels: {
+  nom: string;
+  description: string;
+  technos: string[];
+  href: string;
+  prive?: true;
+}[] = [
+  {
+    nom: "PayStage",
+    description:
+      "Application de suivi des apprentis d’un centre de formation (MFR), en ligne et utilisée. Développement assuré bénévolement depuis septembre 2026, avec son créateur en product owner, à partir d’une version née en vibe coding : migration vers Supabase, CI/CD, droits d’accès, visites d’apprentissage, exports PDF et PWA",
+    technos: ["React", "Supabase", "Tailwind CSS", "GitHub Actions"],
+    href: "https://www.guillaumebraillon.fr/projects/paystage",
+    prive: true,
+  },
   {
     nom: "Road Stories",
     description:
@@ -240,7 +248,7 @@ export const chapitres: Chapitre[] = [
     id: "poec",
     court: "POEC Java",
     type: "formation",
-    periode: "2019",
+    periode: "Sept. – Déc. 2019",
     titre: "POEC Développeur Back-end Java J2EE",
     structure: "Human Booster, Lyon",
     contexte:
@@ -269,8 +277,8 @@ export const chapitres: Chapitre[] = [
     ],
     resultats: [
       {
-        texte: "Certifications Progress obtenues pour répondre aux besoins de l’ESN",
-        chiffre: "3 certifications",
+        texte: "Montée en compétences sur Progress OpenEdge pour répondre aux besoins de l’ESN",
+        chiffre: "3 formations, 1 certification",
       },
       { texte: "Des projets mis en place chez plusieurs clients successifs", classique: true },
       // TODO : nombre de clients ou de missions, et un résultat de projet (délai, nombre d’utilisateurs)
@@ -317,21 +325,27 @@ export const chapitres: Chapitre[] = [
   {
     id: "projets-perso",
     court: "Projets personnels",
-    classique: false, // le CV classique affiche `projetsPersonnels` dans une rubrique dédiée
+    classique: false, // le CV classique affiche `projetsPersonnels` dans la rubrique « Projets »
     type: "projet",
     periode: "Depuis févr. 2026",
     titre: "Autoformation et projets personnels",
-    structure: "Projets publics sur GitHub",
+    structure: "Projets publics sur GitHub et application d’un centre de formation",
     contexte:
-      "Le code de mes expériences professionnelles est privé, je ne peux pas le montrer. Je consacre donc cette période à des applications personnelles, dont le code est public : je reviens à React et TypeScript, et je mets en pratique le développement assisté par l’IA.",
+      "Le code de mes expériences professionnelles est privé, je ne peux pas le montrer. Je consacre donc cette période à des applications personnelles, dont le code est public : je reviens à React et TypeScript, et je mets en pratique le développement assisté par l’IA. En septembre, je reprends aussi bénévolement le développement de PayStage, une application qu’un ami a créée en vibe coding et qu’il n’arrivait plus à faire évoluer ; il garde le rôle de product owner.",
     actions: [
       ...projetsPersonnels.map((p) => `${p.nom} : ${p.description} (${p.technos.join(", ")}).`),
       "Pratique de Vue.js, d’OpenAPI, de l’API OpenAI et du CI/CD en autoformation.",
     ],
-    resultats: [{ texte: "Trois applications au code public", chiffre: "3 applications" }],
+    resultats: [
+      { texte: "PayStage est en ligne et utilisée par un centre de formation" },
+      { texte: "Trois applications au code public", chiffre: "3 applications" },
+    ],
     competences: ["fullstack-js", "ia", "automatisation"],
     pont: "Pour structurer ces acquis et les faire reconnaître, je rejoins une formation certifiante.",
-    liens: projetsPersonnels.map((p) => ({ label: `${p.nom} (GitHub)`, href: p.href })),
+    liens: projetsPersonnels.map((p) => ({
+      label: p.prive ? p.nom : `${p.nom} (GitHub)`,
+      href: p.href,
+    })),
   },
   {
     id: "le-wagon",
@@ -489,10 +503,11 @@ export const formations: Formation[] = [
   { chapitre: "ai-assisted" },
   { chapitre: "le-wagon" },
   {
-    titre: "Certifications Progress OpenEdge",
+    titre: "Formations et certification Progress OpenEdge",
     institution: "Progress Software",
-    annee: "2021",
-    details: `${certificationsOpenEdge.join(", ")}.`,
+    annee: "2020 – 2021",
+    details:
+      "Certification PASOE Administration. Formations OpenEdge 11 Developer, PASOE for Developers et Corticon Studio 6.",
   },
   { chapitre: "poec" },
   { titre: bts.titre, institution: bts.institution, annee: bts.annee, details: bts.details },

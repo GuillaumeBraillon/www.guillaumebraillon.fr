@@ -54,6 +54,7 @@ Le site est en mode serveur, mais les pages de contenu sont prérendues (`export
 
 - `articles` et `domotiques` ont un champ `draft` ; toujours passer par `getPublishedCollection` (`src/lib/content.ts`) pour exclure les brouillons. Les couleurs des tags sont aussi définies dans `content.ts`.
 - `voyages` peut déclarer `itinerary: "australia"` : la page affiche alors une carte Leaflet (`TravelMap.astro`, données dans `src/data/australiaItinerary.ts`, registre dans `itineraries.ts`).
+- `projects` : `githubUrl` est facultatif (dépôt privé) et `siteUrl` ajoute un bouton « Voir l’application ».
 - La page `projects/[id]` récupère côté client le README du dépôt GitHub (raw.githubusercontent.com, rendu par marked + DOMPurify) et retombe sur le Markdown local en cas d'échec.
 - Galeries photo dans le Markdown (le CSS `.gallery` est dans `global.css`) :
 
@@ -102,7 +103,7 @@ Ne jamais lancer un envoi réel (`--upload`) sans l'accord explicite de l'utilis
 - `src/data/parcours.ts` est la source unique : `chapitres`, `competences`, `formations`, `recit`, `estEnCours`.
 - `src/data/cv.ts` en dérive le CV ; les chapitres marqués `classique: false` en sont exclus.
 - `/parcours` est un carrousel piloté par le hash de l'URL (`src/scripts/parcours-carousel.ts`) avec la vidéo de `public/videos/`.
-- `skillGroups` (`cv.ts`) fixe l'ordre des compétences pour `/cv`, `/parcours` et le PDF ; `projetsPersonnels` (`parcours.ts`) alimente la rubrique « Projets personnels ».
+- `skillGroups` (`cv.ts`) fixe l'ordre des compétences pour `/cv`, `/parcours` et le PDF ; `projetsPersonnels` (`parcours.ts`) alimente la rubrique « Projets ».
 - Le CV PDF est généré dans le navigateur par jsPDF (`src/scripts/export-cv-pdf.ts`, bouton sur `/cv` et `/parcours`), sur deux pages au maximum : `buildCvPdf` réduit l'échelle par paliers si le contenu s'allonge.
 - Le PDF public ne contient ni e-mail ni téléphone, seulement un lien vers le formulaire (`/cv#contact-cv`). La version avec coordonnées se génère en local (`npm run cv-pdf`, `src/scripts/generate-cv-pdf.ts`) : ne jamais mettre ces coordonnées dans le code du site.
 - `npm run export-parcours` (`src/scripts/export-parcours-texte.ts`) produit un texte brut du parcours pour NotebookLM.
