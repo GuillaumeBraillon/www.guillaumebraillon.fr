@@ -13,7 +13,7 @@ export const profile = {
   title: "Développeur Full Stack JavaScript • IA & Automatisation",
   subtitle: "TypeScript · React · Angular · Node.js · Ruby on Rails · Intégration IA",
   website: site.website,
-  location: "Lyon",
+  location: "Lyon ou télétravail complet",
   lang: "Anglais technique (lu, écrit)",
   details: [
     "**Développeur full stack JavaScript** avec six ans d’expérience en entreprise dans la conception et l’évolution d’applications web, au sein d’équipes Agile/Scrum. Je travaille principalement avec **TypeScript, React, Angular et Node.js**, de l’interface aux API et aux bases de données.",

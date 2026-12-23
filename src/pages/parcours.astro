@@ -63,6 +63,7 @@ const profileStatusHref = profile.status === "En formation" ? "#le-wagon" : "#pa
             <span class="h-1.5 w-1.5 rounded-full bg-[#3b82f6]" aria-hidden="true"></span>
             {profile.status}
           </a>
+          <p class="text-[13px] font-medium text-[#1f2328]">{profile.location}</p>
           {
             contactLinks.map((link) => (
               <a

@@ -63,13 +63,15 @@ function renderCv(scale: number, coordonnees: CoordonneesPrivees) {
 
     const contactX = MARGIN + 116;
     applyStyle({ size: 22, color: COLORS.white, bold: true });
-    pdf.text(profile.name, MARGIN, 13);
+    pdf.text(profile.name, MARGIN, 12);
     applyStyle({ size: 10.5, color: COLORS.headerTitle, bold: true });
-    pdf.text(profile.title, MARGIN, 20);
+    pdf.text(profile.title, MARGIN, 18.5);
     applyStyle({ size: 8.5, color: COLORS.white });
-    pdf.text(profile.subtitle, MARGIN, 25.5);
+    pdf.text(profile.subtitle, MARGIN, 23.5);
     applyStyle({ size: 8.5, color: COLORS.white, bold: true });
-    pdf.text(`${profile.status} · ${profile.location} · Permis B · ${profile.lang}`, MARGIN, 31);
+    pdf.text(`${profile.status} · ${profile.location}`, MARGIN, 28.5);
+    applyStyle({ size: 8.5, color: COLORS.white });
+    pdf.text(`Permis B · ${profile.lang}`, MARGIN, 33);
 
     const { email, telephone } = coordonnees;
     const contacts: { label: string; value: string; href: string }[] = [
