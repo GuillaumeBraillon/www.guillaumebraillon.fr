@@ -11,6 +11,8 @@ import {
 } from "../../lib/content";
 import { getThumbnail } from "../../lib/images";
 
+export const prerender = true;
+
 const projects = sortByDateDesc(await getPublishedCollection("projects"));
 const projectsWithImages = await Promise.all(
   projects.map(async (project) => ({

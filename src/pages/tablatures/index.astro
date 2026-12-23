@@ -3,6 +3,8 @@ import Layout from "../../layouts/Layout.astro";
 import PageHeader from "../../components/PageHeader.astro";
 import tablatures from "../../data/tablatures.json";
 
+export const prerender = true;
+
 const lettersSet = [...new Set(tablatures.map((t) => t.letter))].sort();
 
 // build grouped object without reduce

@@ -6,6 +6,8 @@ import Layout from "../../layouts/Layout.astro";
 import { sortByDateDesc, getPublishedCollection } from "../../lib/content";
 import { getThumbnail } from "../../lib/images";
 
+export const prerender = true;
+
 const voyages = sortByDateDesc(await getPublishedCollection("voyages"));
 const voyagesWithImages = await Promise.all(
   voyages.map(async (voyage) => ({

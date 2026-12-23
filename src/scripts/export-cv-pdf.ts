@@ -290,21 +290,3 @@ export function buildCvPdf(coordonnees: CoordonneesPrivees = {}) {
   }
   return pdf;
 }
-
-if (typeof document !== "undefined") {
-  document.getElementById("download-cv-pdf")?.addEventListener("click", (event) => {
-    const button = event.currentTarget;
-    if (!(button instanceof HTMLButtonElement)) return;
-
-    const label = button.textContent;
-    button.disabled = true;
-    button.textContent = "Préparation du PDF…";
-
-    try {
-      buildCvPdf().save("Guillaume-Braillon-CV.pdf");
-    } finally {
-      button.disabled = false;
-      button.textContent = label;
-    }
-  });
-}

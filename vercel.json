@@ -16,11 +16,6 @@
       "permanent": true
     },
     {
-      "source": "/voyages/",
-      "destination": "/voyages",
-      "permanent": true
-    },
-    {
       "source": "/tablatures-pour-guitares/",
       "destination": "/tablatures",
       "permanent": true

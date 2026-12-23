@@ -10,6 +10,8 @@ import {
 } from "../../lib/content";
 import { getThumbnail } from "../../lib/images";
 
+export const prerender = true;
+
 const articles = sortByDateDesc(await getPublishedCollection("articles"));
 const articlesWithImages = await Promise.all(
   articles.map(async (article) => ({
