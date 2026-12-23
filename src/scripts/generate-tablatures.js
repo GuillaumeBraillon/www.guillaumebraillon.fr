@@ -29,10 +29,12 @@ function walk(dir) {
       continue;
     }
 
-    const relativePath = fullPath.replace("public", "");
+    // macOS peut renvoyer des accents décomposés (e + accent), alors que Git et Vercel utilisent la
+    // forme composée (é) : sans normalisation, le lien renvoie une 404 en production.
+    const relativePath = fullPath.replace("public", "").normalize("NFC");
 
     tablatures.push({
-      name: entry.name,
+      name: entry.name.normalize("NFC"),
 
       path: relativePath,
 

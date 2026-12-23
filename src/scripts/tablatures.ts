@@ -1,3 +1,13 @@
+// Forme simplifiée pour la recherche : sans accents ni majuscules, apostrophes et espaces unifiés.
+function fold(text: string) {
+  return text
+    .normalize("NFD")
+    .replace(/\p{M}/gu, "")
+    .replace(/[’‘]/g, "'")
+    .replace(/\s/g, " ")
+    .toLowerCase();
+}
+
 export function initTablatures() {
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", initTablatures);
@@ -38,7 +48,7 @@ export function initTablatures() {
     return {
       item,
       anchor,
-      name: item.dataset.name ?? "",
+      name: fold(item.dataset.name ?? ""),
       original: anchor?.dataset.originalName ?? "",
     };
   });
@@ -52,18 +62,31 @@ export function initTablatures() {
       .join("/");
   }
 
-  function escapeRegExp(str: string) {
-    return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  }
+  // Surligne dans le texte d'origine les passages trouvés dans sa forme simplifiée.
+  function highlight(anchor: HTMLAnchorElement, text: string, query: string) {
+    const chars = Array.from(text);
+    let folded = "";
+    const charIndexes: number[] = []; // position simplifiée -> caractère d'origine
+    chars.forEach((char, index) => {
+      for (const unit of fold(char).split("")) {
+        folded += unit;
+        charIndexes.push(index);
+      }
+    });
 
-  function escapeHtml(str: string) {
-    return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-  }
-
-  function highlight(text: string, regex: RegExp | null) {
-    const safe = escapeHtml(text);
-    if (!regex) return safe;
-    return safe.replace(regex, "<mark>$1</mark>");
+    const nodes: (string | Node)[] = [];
+    let written = 0;
+    let found = folded.indexOf(query);
+    while (found !== -1) {
+      const start = charIndexes[found];
+      const end = charIndexes[found + query.length - 1] + 1;
+      const mark = document.createElement("mark");
+      mark.textContent = chars.slice(start, end).join("");
+      nodes.push(chars.slice(written, start).join(""), mark);
+      written = end;
+      found = folded.indexOf(query, found + query.length);
+    }
+    anchor.replaceChildren(...nodes, chars.slice(written).join(""));
   }
 
   /**
@@ -71,9 +94,8 @@ export function initTablatures() {
    * de chaque item, puis met à jour items, sections, index de lettres et compteurs.
    */
   function applyFilter(rawValue: string) {
-    const v = rawValue.toLowerCase().trim();
+    const v = fold(rawValue).trim();
     const matches: HTMLElement[] = [];
-    const highlightRegex = v ? new RegExp(`(${escapeRegExp(rawValue)})`, "gi") : null;
 
     for (const { item, anchor, name, original } of itemCache) {
       const match = !v || name.includes(v);
@@ -90,12 +112,12 @@ export function initTablatures() {
         item.style.display = match ? "" : "none";
         item.style.opacity = "1";
         if (!match) continue;
-        if (anchor) anchor.innerHTML = highlight(original, highlightRegex);
+        if (anchor) highlight(anchor, original, v);
       } else {
         item.style.display = "";
         item.style.opacity = match ? "1" : "0.25";
         if (anchor) {
-          if (match) anchor.innerHTML = highlight(original, highlightRegex);
+          if (match) highlight(anchor, original, v);
           else anchor.textContent = original;
         }
       }
@@ -222,7 +244,8 @@ export function initTablatures() {
   // Au chargement de la page, vérification si un paramètre 'path' est présent dans l'URL
   document.addEventListener("DOMContentLoaded", () => {
     const urlParams = new URLSearchParams(window.location.search);
-    const tabPath = urlParams.get("path");
+    // NFC : les anciens liens partagés peuvent contenir des accents décomposés.
+    const tabPath = urlParams.get("path")?.normalize("NFC");
 
     if (tabPath) {
       const targetLink = document.querySelector(
@@ -307,6 +330,7 @@ export function initTablatures() {
     if (TEXT_EXTENSIONS.has(extension)) {
       try {
         const res = await fetch(encodePath(path));
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const text = await res.text();
         if (textEl) {
           textEl.classList.remove("hidden");
