@@ -30,6 +30,33 @@ const titleId = `${dialogId}-title`;
 </dialog>
 
 <script>
+  let recaptchaRequested = false;
+
+  // reCAPTCHA n’est chargé qu’à la première ouverture d’un formulaire. Le script de Google affiche
+  // ensuite lui-même tous les widgets `.g-recaptcha` de la page.
+  const loadRecaptcha = (dialog: HTMLDialogElement) => {
+    if (recaptchaRequested || !dialog.querySelector(".g-recaptcha")) return;
+    recaptchaRequested = true;
+
+    const status = dialog.querySelector<HTMLElement>("[data-contact-status]");
+    if (status) status.hidden = true;
+
+    const script = document.createElement("script");
+    script.src = "https://www.google.com/recaptcha/enterprise.js";
+    script.async = true;
+    script.addEventListener("error", () => {
+      // Permet un nouvel essai à la prochaine ouverture.
+      recaptchaRequested = false;
+      script.remove();
+
+      if (!status) return;
+      status.hidden = false;
+      status.textContent =
+        "La vérification anti-spam n’a pas pu se charger. Désactivez votre bloqueur de publicités pour ce site ou vérifiez votre connexion, puis rouvrez ce formulaire.";
+    });
+    document.head.append(script);
+  };
+
   document.querySelectorAll<HTMLDialogElement>("dialog[data-contact-dialog]").forEach((dialog) => {
     const context = dialog.dataset.contactDialog;
     if (!context) return;
@@ -40,9 +67,14 @@ const titleId = `${dialogId}-title`;
     const closeButtons = dialog.querySelectorAll<HTMLButtonElement>("[data-contact-dialog-close]");
     if (!trigger || closeButtons.length === 0) return;
 
-    trigger.addEventListener("click", () => dialog.showModal());
+    const openDialog = () => {
+      loadRecaptcha(dialog);
+      dialog.showModal();
+    };
+
+    trigger.addEventListener("click", openDialog);
     // Lien direct vers le formulaire, utilisé par le CV en PDF : /cv#contact-cv
-    if (window.location.hash === `#contact-${context}`) dialog.showModal();
+    if (window.location.hash === `#contact-${context}`) openDialog();
     closeButtons.forEach((closeButton) => {
       closeButton.addEventListener("click", () => dialog.close());
     });

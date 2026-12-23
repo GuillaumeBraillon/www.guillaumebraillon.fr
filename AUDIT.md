@@ -2,15 +2,15 @@
 
 Audit du 23 décembre 2026, sur le commit `7d857b5`. Aucun fichier d'audit antérieur n'existait : tous les constats sont nouveaux.
 
-Mis à jour le même jour : C1 (faille Vite), I1 (liens internes), I2 (téléchargements), I3 (descriptions), I5 (PDF sur mobile), I6 (formulaire de contact) et M8 (tutoiement) sont corrigés et retirés. Les numéros des autres constats sont conservés, les numéros de ligne sont ceux du commit audité.
+Mis à jour le même jour : C1 (faille Vite), I1 (liens internes), I2 (téléchargements), I3 (descriptions), I4 (scripts Google), I5 (PDF sur mobile), I6 (formulaire de contact) et M8 (tutoiement) sont corrigés et retirés. Les numéros des autres constats sont conservés, les numéros de ligne sont ceux du commit audité.
 
 Effort : **S** = petit correctif localisé, **M** = plusieurs fichiers ou contenus à revoir, **L** = chantier.
 
 ## 1. Résumé
 
 Le site est en ligne, le build, les types et le lint passent, et aucun secret n'a été trouvé dans le code ni dans l'historique Git.
-**Prêt pour la production : oui, avec réserves.** Aucun constat ne bloque le site ni n'expose de données de visiteurs.
-La principale réserve : des scripts Google chargés sur toutes les pages.
+**Prêt pour la production : oui.** Aucun constat ne bloque le site ni n'expose de données de visiteurs.
+Il ne reste que des constats mineurs.
 
 ### Résultats des vérifications
 
@@ -55,16 +55,6 @@ La principale réserve : des scripts Google chargés sur toutes les pages.
 - **TypeScript strict** sans `any` ni `@ts-ignore`.
 
 ## 4. Constats
-
-### Important
-
-#### I4. Scripts Google chargés sur toutes les pages
-
-- **Emplacement** : `src/layouts/Layout.astro:39-49`.
-- **Problème** : AdSense et reCAPTCHA se chargent partout, y compris sur `/cv`, même si le visiteur n'ouvre pas le formulaire de contact.
-- **Conséquence** : du JavaScript tiers inutile ralentit chaque page.
-- **Correction** : supprimer AdSense et `public/ads.txt` s'ils ne servent plus, et charger reCAPTCHA à l'ouverture de la modale de contact seulement.
-- **Effort** : S
 
 ### Mineur
 
@@ -123,7 +113,6 @@ La principale réserve : des scripts Google chargés sur toutes les pages.
 
 ## 6. Plan d'action
 
-1. **Trancher sur AdSense** et différer reCAPTCHA (I4), S.
-2. **Mettre à jour l'index des tablatures et la recherche avec accents** (M3, M4), S.
-3. **Prérendre les listes et charger jsPDF au clic** (M21, M22), S.
-4. **Ajouter une CI avec contrôle des liens et de vraies règles ESLint** (M14, M15), M.
+1. **Mettre à jour l'index des tablatures et la recherche avec accents** (M3, M4), S.
+2. **Prérendre les listes et charger jsPDF au clic** (M21, M22), S.
+3. **Ajouter une CI avec contrôle des liens et de vraies règles ESLint** (M14, M15), M.

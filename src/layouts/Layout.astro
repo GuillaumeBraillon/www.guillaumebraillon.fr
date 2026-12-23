@@ -22,7 +22,6 @@ const canonical = new URL(
 ).toString();
 const imageUrl = new URL(image, Astro.site ?? "https://guillaumebraillon.fr").toString();
 const currentPath = Astro.url.pathname;
-const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY;
 const lastCommitDate = new Intl.DateTimeFormat("fr-FR", {
   day: "numeric",
   month: "long",
@@ -36,17 +35,6 @@ const lastCommitDate = new Intl.DateTimeFormat("fr-FR", {
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{title}</title>
-    {
-      recaptchaSiteKey && (
-        <script is:inline async defer src="https://www.google.com/recaptcha/enterprise.js" />
-      )
-    }
-    <!-- Google AdSense -->
-    <script
-      is:inline
-      async
-      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5566868096409801"
-      crossorigin="anonymous"></script>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
