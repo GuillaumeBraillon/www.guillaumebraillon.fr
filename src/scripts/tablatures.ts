@@ -261,7 +261,7 @@ export function initTablatures() {
         if (extension === "pdf" && isMobile) {
           window.location.replace(encodePath(tabPath));
         } else {
-          openTabModal(name, tabPath, extension);
+          void openTabModal(name, tabPath, extension);
           targetLink.scrollIntoView({ behavior: "smooth", block: "center" });
         }
       }
@@ -337,7 +337,7 @@ export function initTablatures() {
           textEl.textContent = text;
           applyTextFontSize();
         }
-      } catch (err) {
+      } catch {
         handled = false;
       }
     } else if (IMAGE_EXTENSIONS.has(extension)) {
@@ -394,7 +394,7 @@ export function initTablatures() {
 
     // Comportement modal classique pour le reste
     e.preventDefault();
-    openTabModal(name, path, extension);
+    void openTabModal(name, path, extension);
   });
 
   modalClose?.addEventListener("click", closeTabModal);
@@ -419,7 +419,9 @@ export function initTablatures() {
     if (navigator.share) {
       try {
         await navigator.share({ title, url: shareUrl });
-      } catch (err) {}
+      } catch {
+        // Partage annulé par l’utilisateur : rien à signaler.
+      }
     } else {
       try {
         await navigator.clipboard.writeText(shareUrl);

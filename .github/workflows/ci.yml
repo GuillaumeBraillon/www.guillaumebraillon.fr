@@ -1,0 +1,46 @@
+name: Vérifications
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Un nouveau push annule la vérification précédente de la même branche.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      ASTRO_TELEMETRY_DISABLED: 1
+      # Valeur publique, déjà visible dans les URLs des images. Aucun secret n’est nécessaire ici.
+      PUBLIC_CLOUDINARY_CLOUD_NAME: v52fqn2j
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      # `check` passe en premier : il génère les types d’Astro dont `tsc` et `lint` ont besoin.
+      # Les étapes suivantes tournent même après un échec, pour tout signaler en une fois.
+      - id: check
+        run: npm run check
+      - if: ${{ !cancelled() && steps.check.outcome != 'skipped' }}
+        run: npm run tsc
+      - if: ${{ !cancelled() && steps.check.outcome != 'skipped' }}
+        run: npm run lint
+      - id: build
+        if: ${{ !cancelled() && steps.check.outcome != 'skipped' }}
+        run: npm run build
+      - if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        run: npm run check-links

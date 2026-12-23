@@ -14,6 +14,7 @@ npm run check               # astro check (types des .astro et du contenu)
 npm run tsc                 # tsc --noEmit
 npm run lint                # ESLint (lint:fix pour corriger)
 npm run format              # Prettier --write
+npm run check-links         # liens internes et redirections, après npm run build
 npm run fix                 # format + lint:fix + tsc + check : à lancer avant de commiter
 
 npm run generate-tablatures # régénère src/data/tablatures.json depuis public/tablatures
@@ -23,7 +24,9 @@ npm run cloudinary:upload   # dry-run ; ajouter -- --upload pour envoyer réelle
 npm run cloudinary:rewrite  # dry-run ; ajouter -- --write pour réécrire le Markdown
 ```
 
-Il n'y a aucun test automatisé : la vérification passe par `npm run fix`, `npm run build` et le contrôle visuel dans le navigateur.
+Il n'y a aucun test automatisé : la vérification passe par `npm run fix`, `npm run build`, `npm run check-links` et le contrôle visuel dans le navigateur.
+
+La CI (`.github/workflows/ci.yml`) lance `check`, `tsc`, `lint`, `build` et `check-links` à chaque push sur `main`. Elle ne bloque pas le déploiement Vercel, qui part en parallèle.
 
 - Node ≥ 22.12 (`.nvmrc` local : 22). Node 22 retire nativement les types TypeScript : les scripts `.ts` de `src/scripts/` se lancent avec `node` et leurs imports locaux doivent garder l'extension `.ts`.
 - `npm run preview` ne fonctionne pas avec l'adaptateur Vercel (le serveur s'arrête au démarrage).

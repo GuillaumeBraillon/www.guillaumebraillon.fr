@@ -16,6 +16,7 @@
     "cloudinary:upload": "node src/scripts/upload-cloudinary.mjs",
     "cloudinary:rewrite": "node src/scripts/rewrite-markdown-cloudinary.mjs",
     "check": "astro check",
+    "check-links": "node src/scripts/check-links.mjs",
     "preview": "astro preview",
     "astro": "astro",
     "lint": "eslint .",
