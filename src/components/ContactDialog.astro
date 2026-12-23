@@ -37,11 +37,12 @@ const titleId = `${dialogId}-title`;
     const trigger = document.querySelector<HTMLButtonElement>(
       `[data-contact-dialog-trigger="${context}"]`
     );
-    const closeButtons =
-      dialog.querySelectorAll<HTMLButtonElement>("[data-contact-dialog-close]");
+    const closeButtons = dialog.querySelectorAll<HTMLButtonElement>("[data-contact-dialog-close]");
     if (!trigger || closeButtons.length === 0) return;
 
     trigger.addEventListener("click", () => dialog.showModal());
+    // Lien direct vers le formulaire, utilisé par le CV en PDF : /cv#contact-cv
+    if (window.location.hash === `#contact-${context}`) dialog.showModal();
     closeButtons.forEach((closeButton) => {
       closeButton.addEventListener("click", () => dialog.close());
     });

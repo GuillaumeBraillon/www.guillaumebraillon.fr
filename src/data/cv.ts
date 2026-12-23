@@ -1,5 +1,11 @@
-import { site } from "./site";
-import { chapitres, formations, type Chapitre } from "./parcours";
+import { site } from "./site.ts";
+import {
+  chapitres,
+  formations,
+  projetsPersonnels,
+  statutPlanifie,
+  type Chapitre,
+} from "./parcours.ts";
 
 export const profile = {
   name: site.name,
@@ -7,78 +13,92 @@ export const profile = {
   title: "Développeur Full Stack JavaScript • IA & Automatisation",
   subtitle: "TypeScript · React · Angular · Node.js · Ruby on Rails · Intégration IA",
   website: site.website,
-  lang: "Anglais (professionnel)",
+  location: "Lyon",
+  lang: "Anglais technique (lu, écrit)",
   details: [
-    "**Développeur Full Stack JavaScript** avec plus de cinq ans d’expérience dans la conception et l’évolution d’applications web. Je travaille principalement avec **TypeScript, React, Angular et Node.js**, du frontend aux API et bases de données. Mon parcours couvre aussi bien le développement de nouvelles fonctionnalités que l’évolution d’applications existantes, au sein d’équipes Agile/Scrum.",
-    "J’ai également développé une expertise en **automatisation et intégration de services**, notamment avec **n8n, les API, les webhooks et les systèmes connectés**. Je conçois des workflows qui relient les outils et les services pour simplifier les processus métiers.",
-    "Avec la formation **AI Software du Wagon**, j’ai ajouté **Ruby on Rails** à ma stack et je me suis spécialisé dans l’**intégration d’IA dans les applications** : LLM avec la gem **ruby_llm**, RAG et embeddings avec **pgvector**, agents IA, et programmation assistée par l’IA (**Claude Code, Cursor**).",
-    'Je partage mes réalisations personnelles sur **GitHub** et dans la rubrique <a href="/projects">Projets</a> de mon site, pour illustrer concrètement les technologies et les approches que j’expérimente.',
+    "**Développeur full stack JavaScript** avec six ans d’expérience en entreprise dans la conception et l’évolution d’applications web, au sein d’équipes Agile/Scrum. Je travaille principalement avec **TypeScript, React, Angular et Node.js**, de l’interface aux API et aux bases de données.",
+    "Je conçois aussi des **outils internes et des automatisations** avec **n8n, des API et des webhooks**, et j’y intègre de l’**IA** quand elle simplifie les processus métier : résumés automatiques d’entretiens vidéo, analyse et traitement de données.",
+    'Depuis février 2026, je me consacre à ma montée en compétences : projets personnels en **React et TypeScript**, développement assisté par l’IA et certification **Concepteur développeur d’applications web** au Wagon, avec **Ruby on Rails**. Le code de mes expériences professionnelles étant privé, mes <a href="/projects">projets personnels</a> montrent ma façon de travailler.',
   ],
 };
 
-// Ordre des clés = ordre d’affichage si le composant itère sur l’objet (cible : CDI Full Stack JS).
-// Clés inchangées pour ne pas casser les libellés du composant.
-export const skills = {
-  frontend: [
-    "TypeScript",
-    "JavaScript",
-    "React",
-    "React Native",
-    "Angular",
-    "Hotwire (Stimulus, Turbo)",
-    "HTML5/CSS3",
-    "Sass",
-    "Bootstrap",
-    "Tailwind CSS",
-    "Astro",
-    "Vite",
-  ],
-  backend: [
-    "Node.js",
-    "Express",
-    "NestJS",
-    "Ruby on Rails",
-    "REST API",
-    "OpenAPI",
-    "Webhooks",
-    "WebSocket (Action Cable)",
-    "Auth (Devise, Pundit)",
-    "Background jobs (Sidekiq)",
-  ],
-  database: [
-    "PostgreSQL",
-    "pgvector",
-    "MySQL",
-    "SQL Server",
-    "MongoDB",
-    "Redis",
-    "Supabase",
-    "Active Record",
-  ],
-  iaAuto: ["LLM", "RAG", "Embeddings", "Agents IA", "ruby_llm", "API OpenAI", "Prompt engineering"],
-  automation: ["n8n", "Home Assistant", "Jeedom", "MQTT", "Objets connectés"],
-  devops: [
-    "Docker",
-    "Git/GitHub",
-    "CI/CD",
-    "Google Cloud",
-    "Heroku",
-    "Cloudinary",
-    "Datadog",
-    "Kafka",
-  ],
-  aiDevTools: [
-    "Claude Code",
-    "Cursor",
-    "GitHub Copilot",
-    "Zoo Code",
-    "Codex",
-    "Ollama (LLM en local)",
-  ],
-};
+// Source unique des compétences : l’ordre des groupes et de leur contenu est celui de l’affichage
+// sur /cv, /parcours et dans le PDF (cible : CDI full stack JavaScript).
+export const skillGroups: {
+  title: string;
+  tone: "info" | "success" | "muted" | "mono";
+  skills: string[];
+}[] = [
+  {
+    title: "Frontend",
+    tone: "info",
+    skills: [
+      "TypeScript",
+      "JavaScript",
+      "React",
+      "Angular",
+      "Vue.js",
+      "React Native",
+      "Astro",
+      "Tailwind CSS",
+      "HTML/CSS",
+    ],
+  },
+  {
+    title: "Backend",
+    tone: "info",
+    skills: [
+      "Node.js",
+      "NestJS",
+      "Express",
+      "Ruby on Rails",
+      "API REST",
+      "OpenAPI",
+      "Webhooks",
+      "WebSocket",
+    ],
+  },
+  {
+    title: "Bases de données",
+    tone: "mono",
+    skills: ["PostgreSQL", "MongoDB", "MySQL", "SQL Server", "Redis", "Supabase"],
+  },
+  {
+    title: "IA & Automatisation",
+    tone: "success",
+    skills: [
+      "n8n",
+      "API OpenAI",
+      "Gemini",
+      "Agents IA",
+      "RAG (pgvector)",
+      "Home Assistant",
+      "MQTT",
+    ],
+  },
+  {
+    title: "Développement assisté par l’IA",
+    tone: "muted",
+    skills: ["Claude Code", "Cursor", "GitHub Copilot", "Codex"],
+  },
+  {
+    title: "DevOps & Outils",
+    tone: "muted",
+    skills: [
+      "Git/GitHub",
+      "Docker",
+      "CI/CD",
+      "Google Cloud",
+      "Vercel",
+      "Heroku",
+      "Kafka",
+      "Datadog",
+    ],
+  },
+];
 
 // ---------------------------------------------------------------------------
-// `experiences`, `anterieur` et `educations` NE SE MODIFIENT PAS ICI : elles sont calculées à partir de
+// `experiences`, `projets`, `anterieur` et `educations` NE SE MODIFIENT PAS ICI : elles sont calculées à partir de
 // ./parcours.ts (source unique), avec la même forme qu’avant pour le CV classique et le PDF.
 // ---------------------------------------------------------------------------
 
@@ -104,12 +124,15 @@ export const experiences = experiencesClassiques
   .filter((chapitre) => !surcharge(chapitre)?.bref)
   .map((chapitre) => ({
     ...resume(chapitre),
-    description: chapitre.actions.join(" "),
+    actions: chapitre.actions,
     results: chapitre.resultats
       .filter((r) => r.classique)
       .map((r) => ({ text: r.texte, figure: r.chiffre })),
   }))
   .reverse();
+
+// Projets au code public, affichés dans leur propre rubrique du CV classique et du PDF.
+export const projets = projetsPersonnels;
 
 // Expérience antérieure, résumée en une ligne par poste, du plus récent au plus ancien.
 export const anterieur = experiencesClassiques
@@ -132,10 +155,12 @@ export const educations = formations.map((formation) => {
     throw new Error(`Formation : chapitre introuvable (${formation.chapitre})`);
   }
 
+  const statut = statutPlanifie(chapitre);
+
   return {
-    title: chapitre.titre,
+    title: surcharge(chapitre)?.role ?? chapitre.titre,
     institution: surcharge(chapitre)?.company ?? chapitre.structure,
-    year: chapitre.periode,
+    year: statut ? `${chapitre.periode} (${statut.toLowerCase()})` : chapitre.periode,
     details: [...chapitre.actions, ...chapitre.resultats.map((r) => phrase(r.texte))].join(" "),
   };
 });

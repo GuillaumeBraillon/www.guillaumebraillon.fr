@@ -13,14 +13,16 @@
 // - Évite les caractères hors WinAnsi (flèches, ≈, etc.) dans ces textes : le PDF jsPDF
 //   utilise la police Helvetica intégrée, qui ne les gère pas.
 // - Les `actions` sont écrites à la forme nominale (« Migration de… », « Rédaction de… ») : elles
-//   se lisent aussi bien en puces dans le récit qu’en paragraphe dans le CV classique, qui les
-//   concatène telles quelles. Le « je » est réservé au contexte, aux ponts et à l’accroche.
+//   sont affichées en puces dans le récit comme dans le CV classique. Le « je » est réservé au
+//   contexte, aux ponts et à l’accroche.
+// - Graphies : « full stack » sans trait d’union, « processus métier », « d’API », « API REST ».
 // - `classique: false` retire un chapitre du CV classique et du PDF ; `classique: { role, company }`
 //   y change seulement l’intitulé ou la structure affichés ; `classique: { bref: true }` le range
 //   dans le bloc compact « Expérience antérieure » (une ligne : intitulé, structure, période).
 // - Un résultat marqué `classique: true` est aussi affiché dans le CV classique et le PDF. Règle :
 //   un seul résultat par expérience, le plus concret, pour un CV homogène et léger. (Les formations,
 //   elles, reprennent tous leurs résultats.)
+// - `projetsPersonnels` alimente la rubrique « Projets personnels » du CV classique et du PDF.
 // - `profile` et `skills` restent dans ./cv.ts.
 
 const bts = {
@@ -31,9 +33,9 @@ const bts = {
 };
 
 const certificationsOpenEdge = [
-  { court: "PASOE", long: "PASOE (Progress Application Server for OpenEdge)" },
-  { court: "Corticon Studio", long: "Corticon Studio" },
-  { court: "OpenEdge Developer", long: "OpenEdge 11 Developer" },
+  "PASOE (Progress Application Server for OpenEdge)",
+  "Corticon Studio",
+  "OpenEdge 11 Developer",
 ];
 
 export type Resultat = { texte: string; chiffre?: string; classique?: true };
@@ -63,6 +65,30 @@ export type Competence = {
   reutiliseDans: string[]; // ids de chapitres
   plusValue: string;
 };
+
+// Projets au code public, du plus récent au plus ancien. Présentations complètes dans
+// src/content/projects/.
+export const projetsPersonnels = [
+  {
+    nom: "Road Stories",
+    description:
+      "PWA mobile dont l’agent IA choisit ses sources pour raconter à voix haute les lieux traversés en voiture",
+    technos: ["React", "TypeScript", "Vite", "Gemini", "Vercel Edge Functions"],
+    href: "https://github.com/GuillaumeBraillon/road-stories",
+  },
+  {
+    nom: "EV Cost & Charge Optimizer",
+    description: "PWA d’analyse et d’optimisation des coûts de recharge d’un véhicule électrique",
+    technos: ["React", "TypeScript", "Supabase", "n8n", "GitHub Actions"],
+    href: "https://github.com/GuillaumeBraillon/EV-Charge-Tracker",
+  },
+  {
+    nom: "Budget App Familial",
+    description: "Application full stack de gestion de budget partagée entre les membres du foyer",
+    technos: ["React", "Node.js", "Astro", "Supabase"],
+    href: "https://github.com/GuillaumeBraillon/family-budget",
+  },
+];
 
 export const recit = {
   accroche:
@@ -102,10 +128,10 @@ export const chapitres: Chapitre[] = [
       company: "Hewlett-Packard, Dublin",
     },
     type: "experience",
-    periode: "2003 – 2005",
+    periode: "Juin 2004 – Mai 2005",
     titre: "Hotlineur puis Active Coach",
     structure: "Hewlett-Packard Dublin, pour la hotline de Total (via le cabinet CPL)",
-    contexte: `BTS Informatique de Gestion en poche (${bts.annee}), je pars en Irlande pour l’été afin de perfectionner mon anglais. J’y reste un an et demi. Après quelques petits emplois, le cabinet CPL me place chez Hewlett-Packard à Dublin, sur la hotline informatique de Total. La hotline se fait en français ; l’anglais, je le pratique au quotidien, en colocation et entre amis.`,
+    contexte: `BTS Informatique de Gestion en poche (${bts.annee}), je pars en Irlande pour l’été afin de perfectionner mon anglais. J’y reste près de deux ans. Après quelques petits emplois, le cabinet CPL me place chez Hewlett-Packard à Dublin, sur la hotline informatique de Total. La hotline se fait en français ; l’anglais, je le pratique au quotidien, en colocation et entre amis.`,
     actions: [
       "Assistance informatique des collaborateurs de Total.",
       "Création de formations et d’outils de travail pour les autres hotlineurs, en tant qu'« Active Coach ».",
@@ -186,12 +212,9 @@ export const chapitres: Chapitre[] = [
     contexte:
       "Je construis depuis longtemps des automatisations pour ma maison et je publie mes premiers articles sur mon site perso, pendant que je travaille chez Free. Je veux en faire une vraie source de revenu : je crée La Domo Pratique, un site spécialisé en domotique, en parallèle de Free, puis je m’y consacre à 100% après mon départ.",
     actions: [
-      "Création et administration d’un site spécialisé en domotique.",
-      "Rédaction de tutoriels sur Jeedom, MQTT, Raspberry Pi, Linux, NAS Synology et la virtualisation.",
-      "Tests de matériel envoyé par des marques (Xiaomi, Dreame, Gearbest…).",
-      "Accompagnement de la communauté sur Jeedom, les objets connectés et les intégrations.",
+      "Création et administration d’un site spécialisé en domotique, accompagnement de sa communauté et assistance en ligne.",
+      "Rédaction de tutoriels sur Jeedom, MQTT, Raspberry Pi, Linux, NAS Synology et la virtualisation, et tests de matériel envoyé par des marques (Xiaomi, Dreame, Gearbest…).",
       "Mise en place d’environnements domotiques, d’intégrations matérielles et d’automatisations avancées.",
-      "Services d’assistance domotique en ligne.",
     ],
     resultats: [
       {
@@ -242,15 +265,14 @@ export const chapitres: Chapitre[] = [
     actions: [
       "Développement d’applications web et mobiles avec React, React Native, Node.js, Express et TypeScript, pour des clients et des projets internes.",
       "Conception d’API REST et manipulation de bases de données MySQL et SQL Server.",
-      `Maintenance d’applications Progress OpenEdge et obtention de trois certifications en 2021 (${certificationsOpenEdge.map((c) => c.court).join(", ")}).`,
+      "Maintenance d’applications Progress OpenEdge, la spécialité de l’ESN.",
     ],
     resultats: [
       {
         texte: "Certifications Progress obtenues pour répondre aux besoins de l’ESN",
         chiffre: "3 certifications",
-        classique: true,
       },
-      { texte: "Des projets mis en place chez plusieurs clients successifs" },
+      { texte: "Des projets mis en place chez plusieurs clients successifs", classique: true },
       // TODO : nombre de clients ou de missions, et un résultat de projet (délai, nombre d’utilisateurs)
     ],
     competences: ["fullstack-js", "polyvalence", "sql", "archi-back"],
@@ -261,58 +283,81 @@ export const chapitres: Chapitre[] = [
     court: "United Motion Idea",
     type: "experience",
     periode: "Mai 2022 – Févr. 2026",
-    titre: "Développeur Full Stack JavaScript, expert automatisations et IA",
+    titre: "Développeur Full Stack",
     structure: "United Motion Idea, Lyon",
     contexte:
-      "J’arrive dans une entreprise d’une trentaine d’employés en pleine croissance. Après une levée de fonds de 5 millions en juillet 2022, elle atteint environ 80 employés. L’application Angular/Node.js est maintenue par l’équipe technique au complet jusqu’en 2025. La direction n’anticipe pas les évolutions des besoins métier, et l’application devient difficile à faire évoluer et à maintenir. Malgré cette croissance, l’entreprise est ensuite fragilisée financièrement et réduit ses effectifs dans les équipes techniques, commerciales et métiers. Les juniors et les responsables techniques sont licenciés. L’équipe technique, qui compte jusqu’à une quinzaine de personnes, passe à deux; ses deux derniers membres, dont moi, partent lors du dépôt de bilan. L’entreprise est placée en redressement judiciaire et l’actif est ensuite racheté par une autre entreprise.",
+      "J’arrive dans une entreprise d’une trentaine d’employés en pleine croissance, qui en compte environ 80 après une levée de fonds en 2022. L’équipe technique, qui réunit jusqu’à une quinzaine de personnes, développe et maintient l’application Angular/Node.js. Les besoins métier évoluent ensuite fortement, puis l’entreprise réduit ses effectifs pour des raisons économiques. Je poursuis le travail en équipe réduite, avec un périmètre élargi, jusqu’à mon licenciement économique début 2026.",
     actions: [
-      "Conception et développement d’applications web Full Stack (Angular, Node.js, NestJS, TypeScript) en méthodologie Agile/Scrum, avec participation aux choix techniques et à l’évolution du système d’information.",
-      "Bases de données MongoDB et Redis, conteneurisation Docker, hébergement sur Google Cloud, messagerie Kafka et supervision avec Datadog.",
-      "Après le licenciement des juniors et des responsables techniques, prise en charge dans l’urgence de la migration de l’application Angular/Node.js, devenue difficile à maintenir et inadaptée à des besoins métier profondément transformés, vers une solution no-code reposant sur n8n et des outils tiers.",
-      "Conception de workflows d’automatisation avec n8n, intégration d’APIs et de solutions d’IA.",
-      "Mise en place d’outils internes pour améliorer les processus métiers.",
-      "Administration du système d’information, gestion du parc Apple (ordinateurs, iPhone, Apple Business Manager) et support technique de niveau 1 à 3, repris au fil des départs.",
+      "Conception et développement d’applications web full stack (Angular, Node.js, NestJS, TypeScript, MongoDB, Redis) en équipe Agile/Scrum, avec participation aux choix techniques.",
+      "Développement d’outils internes : dashboard, base de connaissances et accès centralisé aux outils internes et tiers, reliés à n8n.",
+      "Migration de l’application Angular/Node.js vers des workflows n8n et des outils tiers, pour suivre l’évolution des besoins métier.",
+      "Intégration d’IA dans les workflows : résumés automatiques d’entretiens vidéo avec les clients, analyse et traitement de données.",
+      "Environnement technique : Docker, Google Cloud, Kafka et Datadog.",
+      "Prise en charge, en plus du développement, du rôle de responsable du système d’information (administration, parc Apple, support de niveau 1 à 3) et de référent automatisation et IA.",
     ],
     resultats: [
       {
         texte:
-          "Solution rapidement déployable et adaptée aux besoins métier en forte évolution, capable de monter en charge et maintenable par une équipe réduite à deux personnes, tout en maîtrisant les coûts.",
+          "Solution adaptée à des besoins métier en forte évolution, maintenable par une équipe de deux personnes",
         chiffre: "des dizaines de workflows n8n",
-      },
-      {
-        texte: "Mon périmètre s’élargit à mesure que l’équipe technique se réduit",
-        chiffre: "équipe tech de 15 à 2",
         classique: true,
       },
       {
         texte:
-          "Parc Apple géré de bout en bout, jusqu’à la réinitialisation et la revente du matériel en interne ou à des entreprises voisines",
+          "Périmètre élargi du développement à l’ensemble du système d’information, en autonomie",
+      },
+      {
+        texte:
+          "Parc Apple géré de bout en bout, jusqu’à la réinitialisation et la revente du matériel",
       },
     ],
     competences: ["fullstack-js", "automatisation", "diagnostic", "ia", "sql"],
-    pont: "Après le licenciement économique, je transforme la période qui s’ouvre en montée en compétences : l’IA, que j’intégrais déjà dans mes workflows, devient mon sujet principal.",
+    pont: "Après le licenciement économique, je transforme la période qui s’ouvre en montée en compétences : je code mes propres projets, et l’IA, que j’intégrais déjà dans mes workflows, y prend une place centrale.",
+  },
+  {
+    id: "projets-perso",
+    court: "Projets personnels",
+    classique: false, // le CV classique affiche `projetsPersonnels` dans une rubrique dédiée
+    type: "projet",
+    periode: "Depuis févr. 2026",
+    titre: "Autoformation et projets personnels",
+    structure: "Projets publics sur GitHub",
+    contexte:
+      "Le code de mes expériences professionnelles est privé, je ne peux pas le montrer. Je consacre donc cette période à des applications personnelles, dont le code est public : je reviens à React et TypeScript, et je mets en pratique le développement assisté par l’IA.",
+    actions: [
+      ...projetsPersonnels.map((p) => `${p.nom} : ${p.description} (${p.technos.join(", ")}).`),
+      "Pratique de Vue.js, d’OpenAPI, de l’API OpenAI et du CI/CD en autoformation.",
+    ],
+    resultats: [{ texte: "Trois applications au code public", chiffre: "3 applications" }],
+    competences: ["fullstack-js", "ia", "automatisation"],
+    pont: "Pour structurer ces acquis et les faire reconnaître, je rejoins une formation certifiante.",
+    liens: projetsPersonnels.map((p) => ({ label: `${p.nom} (GitHub)`, href: p.href })),
   },
   {
     id: "le-wagon",
     court: "Le Wagon",
-    classique: { company: "Le Wagon, Lyon" },
+    classique: {
+      role: "Concepteur développeur d’applications web, certification RNCP de niveau 6",
+      company: "Le Wagon, Lyon (formation AI Software)",
+    },
     type: "formation",
-    periode: "2026",
-    titre: "AI Software : développement web full-stack et intégration d’IA",
+    periode: "Oct. – Déc. 2026",
+    titre: "AI Software : développement web full stack et intégration d’IA",
     structure: "Le Wagon, Lyon (dans le cadre du CSP)",
-    finPrevue: "2026-12-17", // cours jusqu’au 11/12, certification obtenue après les épreuves des 16 et 17/12
+    finPrevue: "2026-12-17", // cours du 13/10 au 11/12, examens les 16 et 17/12
     contexte:
-      "Après le licenciement économique, je mets à profit mon CSP pour passer du développement classique au développement assisté par l’IA et à l’intégration de LLM dans les applications.",
+      "Je mets à profit mon CSP pour passer du développement classique au développement assisté par l’IA et à l’intégration de LLM dans les applications.",
     actions: [
       "Ruby et programmation orientée objet, SQL, PostgreSQL et Active Record.",
-      "Applications full-stack avec Ruby on Rails, Hotwire (Stimulus, Turbo) et Vue.js, authentification et autorisations (Devise, Pundit), temps réel avec Action Cable.",
+      "Applications full stack avec Ruby on Rails, Hotwire (Stimulus, Turbo) et Vue.js, authentification et autorisations (Devise, Pundit), temps réel avec Action Cable.",
       "Tâches de fond (Active Job, Sidekiq), stockage de médias (Active Storage, Cloudinary) et cartographie (Mapbox, Geocoder).",
       "Intégration de LLM avec ruby_llm, RAG et embeddings avec pgvector, agents IA.",
       "Programmation assistée par l’IA (Claude Code, Cursor, GitHub Copilot), Git/GitHub et déploiement sur Heroku.",
     ],
     resultats: [
       {
-        texte: "Certification RNCP39261 de niveau 6 (équivalent Bac+3/4) obtenue en décembre 2026",
+        texte:
+          "Certification « Concepteur développeur d’applications web » (RNCP39261, niveau 6, équivalent Bac+3/4) obtenue en décembre 2026",
         chiffre: "niveau 6",
       },
       {
@@ -362,7 +407,7 @@ export const competences: Competence[] = [
     id: "fullstack-js",
     nom: "Full stack JavaScript (TypeScript, React, Angular, Node.js)",
     acquiseDans: "sistema",
-    reutiliseDans: ["umi"],
+    reutiliseDans: ["umi", "projets-perso"],
     plusValue:
       "Prendre une fonctionnalité de bout en bout, de l’interface à l’API et à la base de données, dans une seule stack.",
   },
@@ -376,7 +421,7 @@ export const competences: Competence[] = [
   },
   {
     id: "anglais",
-    nom: "Anglais courant",
+    nom: "Anglais technique",
     acquiseDans: "irlande-hp",
     reutiliseDans: ["sistema", "umi", "le-wagon"],
     plusValue: "Lire la documentation internationale sans intermédiaire.",
@@ -407,13 +452,13 @@ export const competences: Competence[] = [
     id: "automatisation",
     nom: "Automatisation et IoT",
     acquiseDans: "domo-pratique",
-    reutiliseDans: ["umi", "le-wagon"],
+    reutiliseDans: ["umi", "projets-perso", "le-wagon"],
     plusValue:
       "Conserver une vue d’ensemble de l’installation pour éviter les conflits entre équipements et scénarios, et rendre la maison connectée aussi autonome que possible avec un comportement cohérent et logique.",
   },
   {
     id: "archi-back",
-    nom: "Architecture back-end (Java, Spring)",
+    nom: "Architecture back-end et modélisation",
     acquiseDans: "poec",
     reutiliseDans: ["sistema"],
     plusValue: "Structurer une API et un modèle de données proprement, quel que soit le langage.",
@@ -429,7 +474,7 @@ export const competences: Competence[] = [
     id: "ia",
     nom: "Intégration d’IA (LLM, agents)",
     acquiseDans: "umi",
-    reutiliseDans: ["le-wagon", "ai-assisted"],
+    reutiliseDans: ["projets-perso", "le-wagon", "ai-assisted"],
     plusValue:
       "Passer de l’IA branchée dans un workflow à l’IA intégrée dans le code d’une application.",
   },
@@ -447,7 +492,7 @@ export const formations: Formation[] = [
     titre: "Certifications Progress OpenEdge",
     institution: "Progress Software",
     annee: "2021",
-    details: `${certificationsOpenEdge.map((c) => c.long).join(", ")}.`,
+    details: `${certificationsOpenEdge.join(", ")}.`,
   },
   { chapitre: "poec" },
   { titre: bts.titre, institution: bts.institution, annee: bts.annee, details: bts.details },

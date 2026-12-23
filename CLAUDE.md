@@ -17,6 +17,7 @@ npm run fix                 # format + lint:fix + tsc + check : à lancer avant 
 
 npm run generate-tablatures # régénère src/data/tablatures.json depuis public/tablatures
 npm run export-parcours     # écrit parcours-notebooklm.md (gitignoré) pour NotebookLM
+npm run cv-pdf              # CV PDF avec e-mail et téléphone (.env), gitignoré, à envoyer aux recruteurs
 npm run cloudinary:upload   # dry-run ; ajouter -- --upload pour envoyer réellement
 npm run cloudinary:rewrite  # dry-run ; ajouter -- --write pour réécrire le Markdown
 ```
@@ -101,7 +102,9 @@ Ne jamais lancer un envoi réel (`--upload`) sans l'accord explicite de l'utilis
 - `src/data/parcours.ts` est la source unique : `chapitres`, `competences`, `formations`, `recit`, `estEnCours`.
 - `src/data/cv.ts` en dérive le CV ; les chapitres marqués `classique: false` en sont exclus.
 - `/parcours` est un carrousel piloté par le hash de l'URL (`src/scripts/parcours-carousel.ts`) avec la vidéo de `public/videos/`.
-- Le CV PDF est généré dans le navigateur par jsPDF (`src/scripts/export-cv-pdf.ts`, bouton sur `/cv` et `/parcours`).
+- `skillGroups` (`cv.ts`) fixe l'ordre des compétences pour `/cv`, `/parcours` et le PDF ; `projetsPersonnels` (`parcours.ts`) alimente la rubrique « Projets personnels ».
+- Le CV PDF est généré dans le navigateur par jsPDF (`src/scripts/export-cv-pdf.ts`, bouton sur `/cv` et `/parcours`), sur deux pages au maximum : `buildCvPdf` réduit l'échelle par paliers si le contenu s'allonge.
+- Le PDF public ne contient ni e-mail ni téléphone, seulement un lien vers le formulaire (`/cv#contact-cv`). La version avec coordonnées se génère en local (`npm run cv-pdf`, `src/scripts/generate-cv-pdf.ts`) : ne jamais mettre ces coordonnées dans le code du site.
 - `npm run export-parcours` (`src/scripts/export-parcours-texte.ts`) produit un texte brut du parcours pour NotebookLM.
 
 ### Autres
@@ -118,6 +121,8 @@ Publiques, intégrées au build (`.env` en local, variables Vercel en production
 - `PUBLIC_CLOUDINARY_CLOUD_NAME`
 
 Locales uniquement, pour `cloudinary:upload` : `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET`. Elles ne doivent jamais apparaître dans le code Astro, une variable `PUBLIC_*`, un fichier suivi par Git, les logs ou le manifeste. Ne pas remplacer `CLOUDINARY_CLOUD_NAME` par `PUBLIC_CLOUDINARY_CLOUD_NAME`. Ne jamais afficher le contenu de `.env` ; `.env.example` ne contient que des valeurs fictives.
+
+Locales uniquement, pour `cv-pdf` : `CV_EMAIL`, `CV_TELEPHONE` (mêmes règles de confidentialité).
 
 `PUBLIC_LAST_COMMIT_DATE` est injectée par `vite.define` dans `astro.config.mjs` (date du commit `VERCEL_GIT_COMMIT_SHA`).
 

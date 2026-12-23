@@ -7,7 +7,7 @@ import Button from "../components/Button.astro";
 import Layout from "../layouts/Layout.astro";
 import ContactDialog from "../components/ContactDialog.astro";
 import CvVersionSwitch from "../components/CvVersionSwitch.astro";
-import { profile, skills } from "../data/cv";
+import { profile, skillGroups } from "../data/cv";
 import { chapitres, competences, recit, statutPlanifie } from "../data/parcours";
 import { contactLinks } from "../data/site";
 
@@ -432,13 +432,11 @@ const profileStatusHref = profile.status === "En formation" ? "#le-wagon" : "#pa
         >
           Compétences techniques
         </h2>
-        <SkillGroup title="Intelligence Artificielle" skills={skills.iaAuto} tone="success" />
-        <SkillGroup title="Outils de développement IA" skills={skills.aiDevTools} tone="muted" />
-        <SkillGroup title="Automatisation & IoT" skills={skills.automation} tone="success" />
-        <SkillGroup title="Frontend" skills={skills.frontend} tone="info" />
-        <SkillGroup title="Backend" skills={skills.backend} tone="info" />
-        <SkillGroup title="Bases de données" skills={skills.database} tone="mono" />
-        <SkillGroup title="DevOps & Outils" skills={skills.devops} tone="muted" />
+        {
+          skillGroups.map((group) => (
+            <SkillGroup title={group.title} skills={group.skills} tone={group.tone} />
+          ))
+        }
 
         <div
           class="rounded-md border border-[rgba(191,133,0,0.3)] bg-[#fff8c5] p-3 text-xs text-[#735c0f]"

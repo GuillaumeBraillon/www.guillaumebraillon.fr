@@ -1,6 +1,6 @@
 ---
 title: "Budget App Familial"
-description: "Application full-stack de gestion de budget familial basée sur la méthode des enveloppes. Elle permet de suivre en temps réel les dépenses, automatiser les charges récurrentes et visualiser l’évolution du budget du foyer via des tableaux de bord analytiques."
+description: "Application full stack de gestion de budget familial basée sur la méthode des enveloppes. Elle permet de suivre en temps réel les dépenses, automatiser les charges récurrentes et visualiser l’évolution du budget du foyer via des tableaux de bord analytiques."
 tech: ["React", "Node.js", "Astro", "Supabase", "TailwindCSS"]
 date: 2026-01-15
 githubUrl: "https://github.com/GuillaumeBraillon/family-budget"
@@ -10,7 +10,7 @@ featured: true
 
 💰 Budget App Familial
 
-Application full-stack de gestion de budget familial basée sur la méthode des enveloppes, conçue pour offrir une vision claire, temps réel et collaborative des finances du foyer.
+Application full stack de gestion de budget familial basée sur la méthode des enveloppes, conçue pour offrir une vision claire, temps réel et collaborative des finances du foyer.
 
 ⸻
 

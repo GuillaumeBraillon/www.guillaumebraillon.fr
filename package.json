@@ -11,6 +11,7 @@
     "fix": "npm run format && npm run lint:fix && npm run tsc && npm run check",
     "generate-tablatures": "node src/scripts/generate-tablatures.js",
     "export-parcours": "node src/scripts/export-parcours-texte.ts",
+    "cv-pdf": "node src/scripts/generate-cv-pdf.ts",
     "cloudinary:upload": "node src/scripts/upload-cloudinary.mjs",
     "cloudinary:rewrite": "node src/scripts/rewrite-markdown-cloudinary.mjs",
     "check": "astro check",

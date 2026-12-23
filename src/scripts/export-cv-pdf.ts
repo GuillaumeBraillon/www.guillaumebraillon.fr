@@ -1,397 +1,291 @@
 import { jsPDF } from "jspdf";
-import { profile, skills, experiences, anterieur, educations } from "../data/cv";
-import { contactLinks } from "../data/site";
+import { profile, skillGroups, experiences, projets, anterieur, educations } from "../data/cv.ts";
+import { contactLinks } from "../data/site.ts";
 
 const PAGE_WIDTH = 210;
 const PAGE_HEIGHT = 297;
-const MARGIN = 16;
+const MARGIN = 15;
 const CONTENT_WIDTH = PAGE_WIDTH - MARGIN * 2;
+const CONTENT_BOTTOM = PAGE_HEIGHT - 15;
+const MAX_PAGES = 2;
+const LINE_HEIGHT = 1.22;
+const PT_TO_MM = 0.3528;
+
+type Color = readonly [number, number, number];
 
 const COLORS = {
-  navy: [31, 55, 82] as const,
-  blue: [9, 105, 218] as const,
-  ink: [31, 35, 40] as const,
-  muted: [87, 96, 106] as const,
-  line: [208, 215, 222] as const,
-  pale: [246, 248, 250] as const,
-  paleBlue: [239, 246, 255] as const,
-  white: [255, 255, 255] as const,
-};
+  navy: [31, 55, 82],
+  blue: [9, 105, 218],
+  ink: [31, 35, 40],
+  muted: [87, 96, 106],
+  line: [208, 215, 222],
+  white: [255, 255, 255],
+  headerLabel: [177, 202, 230],
+  headerTitle: [190, 220, 255],
+} satisfies Record<string, Color>;
 
-export function buildCvPdf() {
+// Coordonnées privées : jamais dans le PDF public (ce fichier est servi au navigateur). Elles sont
+// fournies uniquement par src/scripts/generate-cv-pdf.ts, lancé en local (npm run cv-pdf).
+export type CoordonneesPrivees = { email?: string; telephone?: string };
+
+type TextStyle = { size: number; color?: Color; bold?: boolean };
+
+// `scale` réduit les corps de texte et les espacements pour tenir en deux pages.
+function renderCv(scale: number, coordonnees: CoordonneesPrivees) {
   const pdf = new jsPDF({ format: "a4", unit: "mm" });
-  let y = MARGIN;
+  pdf.setLineHeightFactor(LINE_HEIGHT);
+  pdf.setProperties({ title: `CV - ${profile.name}`, author: profile.name });
+  let y = 0;
 
-  const setTextColor = (color: readonly [number, number, number]) =>
+  const applyStyle = ({ size, color = COLORS.ink, bold = false }: TextStyle) => {
+    pdf.setFont("helvetica", bold ? "bold" : "normal");
+    pdf.setFontSize(size);
     pdf.setTextColor(color[0], color[1], color[2]);
-
-  const drawPageHeader = (firstPage = false) => {
-    pdf.setFillColor(...COLORS.white);
-    pdf.rect(0, 0, PAGE_WIDTH, PAGE_HEIGHT, "F");
-
-    if (firstPage) {
-      pdf.setFillColor(...COLORS.navy);
-      pdf.rect(0, 0, PAGE_WIDTH, 34, "F");
-      pdf.setFillColor(...COLORS.blue);
-      pdf.rect(0, 34, PAGE_WIDTH, 1.5, "F");
-
-      pdf.setFont("helvetica", "bold");
-      pdf.setFontSize(23);
-      setTextColor(COLORS.white);
-      pdf.text(profile.name, MARGIN, 16);
-
-      pdf.setFontSize(10.5);
-      setTextColor([190, 220, 255]);
-      const contactX = MARGIN + 114;
-      const contactWidth = PAGE_WIDTH - MARGIN - contactX;
-      pdf.text(profile.title, MARGIN, 23, { maxWidth: contactX - MARGIN - 5 });
-
-      pdf.setFont("helvetica", "normal");
-      pdf.setFontSize(8.5);
-      setTextColor([222, 230, 239]);
-      pdf.text(profile.subtitle, MARGIN, 31, { maxWidth: contactX - MARGIN - 5 });
-
-      contactLinks.forEach((link, index) => {
-        const labelY = 11 + index * 8.5;
-        pdf.setFont("helvetica", "bold");
-        pdf.setFontSize(6.8);
-        setTextColor([177, 202, 230]);
-        pdf.text(link.label.toLocaleUpperCase("fr-FR"), contactX, labelY);
-
-        pdf.setFont("helvetica", "normal");
-        pdf.setFontSize(6.8);
-        setTextColor(COLORS.white);
-        pdf.text(link.value, contactX, labelY + 3.5);
-        pdf.link(contactX, labelY - 2, contactWidth, 8, { url: link.href });
-      });
-
-      y = 43;
-      return;
-    }
-
-    pdf.setDrawColor(...COLORS.line);
-    pdf.setLineWidth(0.25);
-    pdf.line(MARGIN, 15, PAGE_WIDTH - MARGIN, 15);
-    pdf.setFont("helvetica", "bold");
-    pdf.setFontSize(8);
-    setTextColor(COLORS.muted);
-    pdf.text(profile.name, MARGIN, 11);
-    pdf.setFont("helvetica", "normal");
-    pdf.text("CURRICULUM VITAE", PAGE_WIDTH - MARGIN, 11, { align: "right" });
-    y = 23;
+  };
+  const lineHeight = (size: number) => size * PT_TO_MM * LINE_HEIGHT;
+  const wrap = (text: string, width: number, style: TextStyle) => {
+    applyStyle(style);
+    return pdf.splitTextToSize(text, width - 1) as string[];
   };
 
-  const addPage = () => {
-    pdf.addPage();
-    drawPageHeader();
+  // Styles du corps du document, à l’échelle demandée.
+  const body: TextStyle = { size: 8.8 * scale, color: COLORS.ink };
+  const muted: TextStyle = { ...body, color: COLORS.muted };
+  const heading: TextStyle = { size: 10 * scale, bold: true };
+  const link: TextStyle = { ...body, color: COLORS.blue };
+  const gap = (mm: number) => mm * scale;
+
+  const drawHeader = () => {
+    pdf.setFillColor(...COLORS.navy);
+    pdf.rect(0, 0, PAGE_WIDTH, 36, "F");
+    pdf.setFillColor(...COLORS.blue);
+    pdf.rect(0, 36, PAGE_WIDTH, 1.2, "F");
+
+    const contactX = MARGIN + 116;
+    applyStyle({ size: 22, color: COLORS.white, bold: true });
+    pdf.text(profile.name, MARGIN, 13);
+    applyStyle({ size: 10.5, color: COLORS.headerTitle, bold: true });
+    pdf.text(profile.title, MARGIN, 20);
+    applyStyle({ size: 8.5, color: COLORS.white });
+    pdf.text(profile.subtitle, MARGIN, 25.5);
+    applyStyle({ size: 8.5, color: COLORS.white, bold: true });
+    pdf.text(`${profile.status} · ${profile.location} · Permis B · ${profile.lang}`, MARGIN, 31);
+
+    const { email, telephone } = coordonnees;
+    const contacts: { label: string; value: string; href: string }[] = [
+      ...(email ? [{ label: "E-mail", value: email, href: `mailto:${email}` }] : []),
+      ...(telephone
+        ? [{ label: "Tél.", value: telephone, href: `tel:${telephone.replace(/[^+\d]/g, "")}` }]
+        : []),
+      ...(!email && !telephone
+        ? [
+            {
+              label: "Contact",
+              value: "Formulaire en ligne",
+              href: `https://${profile.website}/cv#contact-cv`,
+            },
+          ]
+        : []),
+      // URL affichée en clair : elle reste lisible sur un CV imprimé.
+      ...contactLinks.map(({ label, href }) => ({
+        label: label === "Site perso" ? "Site" : label,
+        value: href.replace(/^https:\/\/(www\.)?/, "").replace(/\/$/, ""),
+        href,
+      })),
+    ];
+
+    const rowHeight = 5;
+    let rowY = 18 - ((contacts.length - 1) * rowHeight) / 2 + 1;
+    for (const contact of contacts) {
+      applyStyle({ size: 7.5, color: COLORS.headerLabel, bold: true });
+      pdf.text(contact.label, contactX, rowY);
+      applyStyle({ size: 7.5, color: COLORS.white });
+      pdf.text(contact.value, contactX + 14, rowY);
+      pdf.link(contactX, rowY - 3.2, PAGE_WIDTH - MARGIN - contactX, 4.4, { url: contact.href });
+      rowY += rowHeight;
+    }
+    y = 42;
   };
 
   const ensureSpace = (height: number) => {
-    if (y + height > PAGE_HEIGHT - MARGIN - 12) addPage();
+    if (y + height <= CONTENT_BOTTOM) return;
+    pdf.addPage();
+    y = MARGIN;
   };
 
-  const measureText = (text: string, size: number, width: number, bold = false) => {
-    pdf.setFont("helvetica", bold ? "bold" : "normal");
-    pdf.setFontSize(size);
-    const lines = pdf.splitTextToSize(text, width) as string[];
-    return { lines, height: lines.length * (size * 0.48) };
+  // Écrit des lignes déjà découpées ; `y` désigne toujours le haut du bloc suivant.
+  const writeLines = (lines: string[], x: number, style: TextStyle) => {
+    applyStyle(style);
+    pdf.text(lines, x, y + style.size * PT_TO_MM * 0.95);
+    y += lines.length * lineHeight(style.size);
   };
 
-  // `keepWith` : hauteur minimale du bloc qui suit le titre. Si elle ne tient pas sur la page,
-  // le titre passe à la page suivante avec son contenu, au lieu de rester seul en bas de page.
-  const addSection = (title: string, keepWith = 30) => {
-    ensureSpace(11 + keepWith);
-    y += 3;
-    pdf.setFont("helvetica", "bold");
-    pdf.setFontSize(10);
-    setTextColor(COLORS.ink);
-    pdf.text(title.toLocaleUpperCase("fr-FR"), MARGIN, y + 3);
-    pdf.setDrawColor(...COLORS.line);
-    pdf.setLineWidth(0.3);
-    pdf.line(MARGIN, y + 5, PAGE_WIDTH - MARGIN, y + 5);
-    pdf.setFillColor(...COLORS.blue);
-    pdf.roundedRect(MARGIN, y + 4.45, 12, 1.1, 0.5, 0.5, "F");
-    y += 11;
+  // Texte aligné à droite, sur la même ligne de base que le texte de gauche de corps `lineSize`.
+  const writeRight = (text: string, style: TextStyle, lineSize = heading.size) => {
+    applyStyle(style);
+    pdf.text(text, PAGE_WIDTH - MARGIN, y + lineSize * PT_TO_MM * 0.95, { align: "right" });
+  };
+
+  // `keepWith` : hauteur minimale du contenu qui doit suivre le titre sur la même page.
+  const addSection = (title: string, keepWith: number) => {
+    ensureSpace(gap(10) + keepWith);
+    y += gap(2.5);
+    writeLines([title.toLocaleUpperCase("fr-FR")], MARGIN, { ...heading, color: COLORS.navy });
+    y += gap(0.6);
+    pdf.setDrawColor(...COLORS.blue);
+    pdf.setLineWidth(0.4);
+    pdf.line(MARGIN, y, PAGE_WIDTH - MARGIN, y);
+    y += gap(2);
+  };
+
+  const bulletIndent = 3.5;
+  const wrapBullets = (items: string[], style: TextStyle) =>
+    items.map((item) => wrap(item, CONTENT_WIDTH - bulletIndent, style));
+  const bulletsHeight = (items: string[][], style: TextStyle) =>
+    items.reduce((height, lines) => height + lines.length * lineHeight(style.size) + gap(0.4), 0);
+  const writeBullets = (items: string[][], style: TextStyle) => {
+    for (const lines of items) {
+      pdf.setFillColor(...COLORS.blue);
+      pdf.circle(MARGIN + 1.2, y + style.size * PT_TO_MM * 0.62, 0.5, "F");
+      writeLines(lines, MARGIN + bulletIndent, style);
+      y += gap(0.4);
+    }
+  };
+
+  // Titre à gauche et date à droite, sur la même ligne si le titre est court.
+  const titleWidth = CONTENT_WIDTH - 40;
+
+  const layoutExperience = (experience: (typeof experiences)[number]) => {
+    const title = wrap(experience.role, titleWidth, heading);
+    const actions = wrapBullets(experience.actions, muted);
+    const results = wrapBullets(
+      experience.results.map((r) => (r.figure ? `${r.text} (${r.figure})` : r.text)),
+      { ...body, bold: true }
+    );
+    const height =
+      title.length * lineHeight(heading.size) +
+      lineHeight(body.size) +
+      gap(0.8) +
+      bulletsHeight(actions, muted) +
+      bulletsHeight(results, body);
+    return { title, actions, results, height };
+  };
+
+  const addExperience = (experience: (typeof experiences)[number]) => {
+    const { title, actions, results, height } = layoutExperience(experience);
+    ensureSpace(height);
+    writeRight(experience.period, muted);
+    writeLines(title, MARGIN, heading);
+    writeLines([experience.company], MARGIN, link);
+    y += gap(0.8);
+    writeBullets(actions, muted);
+    writeBullets(results, { ...body, bold: true });
+    y += gap(2);
+  };
+
+  // Postes antérieurs : une ligne chacun, puis un lien vers le parcours complet.
+  const addAnterieur = () => {
+    if (anterieur.length === 0) return;
+    ensureSpace((anterieur.length + 2) * lineHeight(heading.size));
+    writeLines(["Expérience antérieure : support et terrain"], MARGIN, heading);
+    y += gap(0.5);
+    for (const exp of anterieur) {
+      writeRight(exp.period, muted, body.size);
+      writeLines([`${exp.role}, ${exp.company}`], MARGIN, body);
+    }
+    const parcoursUrl = `${profile.website}/parcours`;
+    const text = `Parcours complet : ${parcoursUrl}`;
+    applyStyle(link);
+    pdf.link(MARGIN, y, pdf.getTextWidth(text), lineHeight(link.size), {
+      url: `https://${parcoursUrl}`,
+    });
+    writeLines([text], MARGIN, link);
+    y += gap(1);
+  };
+
+  const addProjet = (projet: (typeof projets)[number]) => {
+    const description = wrap(projet.description, CONTENT_WIDTH, muted);
+    const height = lineHeight(heading.size) + description.length * lineHeight(body.size);
+    ensureSpace(height);
+    pdf.link(MARGIN, y, CONTENT_WIDTH, height, { url: projet.href });
+    writeRight(projet.technos.join(" · "), muted);
+    writeLines([projet.nom], MARGIN, { ...heading, color: COLORS.blue });
+    writeLines(description, MARGIN, muted);
+    y += gap(1.2);
+  };
+
+  const addEducation = (education: (typeof educations)[number]) => {
+    const title = wrap(education.title, titleWidth, heading);
+    const details = wrap(education.details, CONTENT_WIDTH, muted);
+    ensureSpace(
+      title.length * lineHeight(heading.size) + (details.length + 1) * lineHeight(body.size)
+    );
+    writeRight(education.year, muted);
+    writeLines(title, MARGIN, heading);
+    writeLines([education.institution], MARGIN, link);
+    writeLines(details, MARGIN, muted);
+    y += gap(1.8);
+  };
+
+  // Compétences en texte simple, une ligne par groupe : compact et lisible par les logiciels de
+  // tri de CV (ATS).
+  const addSkillGroup = ({ title, skills }: (typeof skillGroups)[number]) => {
+    const labelWidth = 47;
+    const lines = wrap(skills.join(" · "), CONTENT_WIDTH - labelWidth, body);
+    ensureSpace(lines.length * lineHeight(body.size));
+    applyStyle({ ...body, bold: true });
+    pdf.text(title, MARGIN, y + body.size * PT_TO_MM * 0.95);
+    writeLines(lines, MARGIN + labelWidth, body);
+    y += gap(0.6);
   };
 
   const addFooter = () => {
     const pageCount = pdf.getNumberOfPages();
     for (let page = 1; page <= pageCount; page += 1) {
       pdf.setPage(page);
-      pdf.setDrawColor(...COLORS.line);
-      pdf.setLineWidth(0.25);
-      pdf.line(MARGIN, PAGE_HEIGHT - 13, PAGE_WIDTH - MARGIN, PAGE_HEIGHT - 13);
-      pdf.setFont("helvetica", "normal");
-      pdf.setFontSize(7.5);
-      setTextColor(COLORS.muted);
-      pdf.text(profile.website, MARGIN, PAGE_HEIGHT - 8);
-      pdf.text(`${page} / ${pageCount}`, PAGE_WIDTH - MARGIN, PAGE_HEIGHT - 8, {
-        align: "right",
-      });
+      applyStyle({ size: 7.5, color: COLORS.muted });
+      pdf.text(`${profile.name} · ${profile.website}`, MARGIN, PAGE_HEIGHT - 8);
+      pdf.text(`${page} / ${pageCount}`, PAGE_WIDTH - MARGIN, PAGE_HEIGHT - 8, { align: "right" });
     }
   };
 
-  const measureExperience = (experience: (typeof experiences)[number]) => {
-    const cardWidth = CONTENT_WIDTH;
-    const textWidth = cardWidth - 10;
-    const role = measureText(experience.role, 10, textWidth, true);
-    // Description et résultats sont écrits avec un interligne de 1.2 : hauteur réelle d’une ligne
-    // = corps (pt) x 0.3528 (mm/pt) x 1.2, plus précise que l’estimation générique de measureText.
-    const bodyLine = 8.3 * 0.3528 * 1.2;
-    const withRealHeight = (block: ReturnType<typeof measureText>) => ({
-      ...block,
-      height: block.lines.length * bodyLine,
-    });
-    const description = withRealHeight(measureText(experience.description, 8.3, textWidth));
-    const results = experience.results.map((result) =>
-      withRealHeight(
-        measureText(
-          result.figure ? `${result.text} (${result.figure})` : result.text,
-          8.3,
-          textWidth - 3
-        )
-      )
-    );
-    const resultsHeight = results.reduce((height, result) => height + result.height + 0.8, 0);
-    return {
-      role,
-      description,
-      results,
-      cardHeight:
-        role.height + description.height + 10 + (results.length ? resultsHeight + 1.5 : 0),
-    };
-  };
+  drawHeader();
 
-  const addExperience = (experience: (typeof experiences)[number]) => {
-    const { role, description, results, cardHeight } = measureExperience(experience);
-    const cardX = MARGIN;
-    const cardWidth = CONTENT_WIDTH;
-    const textX = cardX + 5;
-
-    ensureSpace(cardHeight + 2);
-
-    pdf.setFillColor(...COLORS.pale);
-    pdf.roundedRect(cardX, y, cardWidth, cardHeight, 1.5, 1.5, "F");
-    pdf.setFillColor(...COLORS.blue);
-    pdf.roundedRect(cardX, y, 1.2, cardHeight, 0.5, 0.5, "F");
-
-    let textY = y + 4.5;
-    pdf.setFont("helvetica", "bold");
-    pdf.setFontSize(10);
-    setTextColor(COLORS.ink);
-    pdf.text(role.lines, textX, textY);
-    textY += role.height + 1.5;
-
-    pdf.setFont("helvetica", "normal");
-    pdf.setFontSize(8);
-    setTextColor(COLORS.blue);
-    pdf.text(`${experience.company} | ${experience.period}`, textX, textY);
-    textY += 3.5;
-
-    pdf.setFontSize(8.3);
-    pdf.setLineHeightFactor(1.2);
-    setTextColor(COLORS.muted);
-    pdf.text(description.lines, textX, textY);
-    textY += description.height + 1.5;
-
-    setTextColor(COLORS.ink);
-    for (const result of results) {
-      pdf.setFillColor(...COLORS.blue);
-      pdf.circle(textX + 0.8, textY - 1, 0.55, "F");
-      pdf.text(result.lines, textX + 3, textY);
-      textY += result.height + 0.8;
-    }
-    pdf.setLineHeightFactor(1.15);
-
-    y += cardHeight + 2;
-  };
-
-  // Postes antérieurs : une ligne chacun (intitulé et structure à gauche, période à droite),
-  // puis un lien vers le parcours complet sur le site.
-  const addAnterieur = () => {
-    if (anterieur.length === 0) return;
-    const parcoursUrl = `https://${profile.website}/parcours`;
-    const rowHeight = 4;
-    const cardHeight = 9 + anterieur.length * rowHeight + 5;
-
-    ensureSpace(cardHeight + 2);
-
-    pdf.setDrawColor(...COLORS.line);
-    pdf.setLineWidth(0.25);
-    pdf.roundedRect(MARGIN, y, CONTENT_WIDTH, cardHeight, 1.3, 1.3, "S");
-
-    let textY = y + 5;
-    pdf.setFont("helvetica", "bold");
-    pdf.setFontSize(9.2);
-    setTextColor(COLORS.ink);
-    pdf.text("Expérience antérieure : support et terrain", MARGIN + 5, textY);
-    textY += 4.5;
-
-    pdf.setFontSize(8.3);
-    for (const exp of anterieur) {
-      pdf.setFont("helvetica", "normal");
-      setTextColor(COLORS.ink);
-      pdf.text(exp.role, MARGIN + 5, textY);
-      const roleWidth = pdf.getTextWidth(exp.role);
-      setTextColor(COLORS.muted);
-      pdf.text(`| ${exp.company}`, MARGIN + 5 + roleWidth + 1.2, textY);
-      pdf.text(exp.period, PAGE_WIDTH - MARGIN - 5, textY, { align: "right" });
-      textY += rowHeight;
-    }
-
-    textY += 0.5;
-    pdf.setFontSize(8);
-    setTextColor(COLORS.blue);
-    const linkText = `Parcours complet : ${profile.website}/parcours`;
-    pdf.text(linkText, MARGIN + 5, textY);
-    pdf.link(MARGIN + 5, textY - 3, pdf.getTextWidth(linkText), 4, { url: parcoursUrl });
-
-    y += cardHeight + 2;
-  };
-
-  const addEducation = (education: (typeof educations)[number]) => {
-    const title = `${education.title} | ${education.year}`;
-    const titleLines = measureText(title, 9.2, CONTENT_WIDTH - 10, true);
-    const detailLines = measureText(education.details, 8.5, CONTENT_WIDTH - 10);
-    const cardHeight = titleLines.height + detailLines.height + 10;
-
-    ensureSpace(cardHeight + 2);
-
-    pdf.setDrawColor(...COLORS.line);
-    pdf.setLineWidth(0.25);
-    pdf.roundedRect(MARGIN, y, CONTENT_WIDTH, cardHeight, 1.3, 1.3, "S");
-
-    let textY = y + 4.5;
-    pdf.setFont("helvetica", "bold");
-    pdf.setFontSize(9.2);
-    setTextColor(COLORS.ink);
-    pdf.text(titleLines.lines, MARGIN + 5, textY);
-    textY += titleLines.height + 0.5;
-
-    pdf.setFont("helvetica", "normal");
-    pdf.setFontSize(8);
-    setTextColor(COLORS.blue);
-    pdf.text(education.institution, MARGIN + 5, textY);
-    textY += 3.8;
-
-    pdf.setFontSize(8.5);
-    setTextColor(COLORS.muted);
-    pdf.text(detailLines.lines, MARGIN + 5, textY);
-
-    y += cardHeight + 2;
-  };
-
-  // Une ligne par groupe : le titre à gauche, les pastilles à droite (elles passent à la ligne
-  // si besoin). Deux fois plus compact que « titre au-dessus, pastilles en dessous ».
-  const addSkillGroup = (title: string, list: string[]) => {
-    const labelWidth = 50;
-    const chipsX = MARGIN + labelWidth;
-    const chipsRight = PAGE_WIDTH - MARGIN;
-    const chipHeight = 6.2;
-    const chipGap = 2;
-    const rowGap = 1.5;
-    const chipPadding = 2.2;
-    const chipFontSize = 7.5;
-
-    const chips: { label: string; x: number; row: number; width: number }[] = [];
-    let chipX = chipsX;
-    let row = 0;
-
-    pdf.setFont("helvetica", "normal");
-    pdf.setFontSize(chipFontSize);
-
-    for (const label of list) {
-      const chipWidth = pdf.getTextWidth(label) + chipPadding * 2;
-      if (chipX + chipWidth > chipsRight && chipX > chipsX) {
-        chipX = chipsX;
-        row += 1;
-      }
-      chips.push({ label, x: chipX, row, width: chipWidth });
-      chipX += chipWidth + chipGap;
-    }
-
-    const groupHeight = (row + 1) * (chipHeight + rowGap) + 1.5;
-    ensureSpace(groupHeight);
-
-    pdf.setFont("helvetica", "bold");
-    pdf.setFontSize(8.5);
-    setTextColor(COLORS.ink);
-    pdf.text(title, MARGIN, y + 4.1);
-
-    for (const chip of chips) {
-      const chipY = y + chip.row * (chipHeight + rowGap);
-      pdf.setFillColor(...COLORS.paleBlue);
-      pdf.roundedRect(chip.x, chipY, chip.width, chipHeight, 2, 2, "F");
-      pdf.setFont("helvetica", "normal");
-      pdf.setFontSize(chipFontSize);
-      setTextColor(COLORS.blue);
-      pdf.text(chip.label, chip.x + chipPadding, chipY + 4.1);
-    }
-
-    y += groupHeight;
-  };
-
-  drawPageHeader(true);
-
-  const profileBlocks = profile.details
-    .map((paragraph) =>
-      paragraph
-        .replace(/\*\*(.*?)\*\*/g, "$1")
-        .replace(/<a\b[^>]*>(.*?)<\/a>/g, "$1")
-        .replace(/<[^>]+>/g, "")
-    )
-    .map((paragraph) => measureText(paragraph, 8.5, CONTENT_WIDTH - 10));
-  const profileHeight = profileBlocks.reduce((height, block) => height + block.height, 0) + 16;
-
-  addSection("Profil", profileHeight);
-
-  pdf.setFillColor(...COLORS.paleBlue);
-  pdf.roundedRect(MARGIN, y, CONTENT_WIDTH, profileHeight, 1.5, 1.5, "F");
-  pdf.setFont("helvetica", "normal");
-  pdf.setFontSize(8.5);
-  pdf.setLineHeightFactor(1.2);
-  setTextColor(COLORS.ink);
-
-  let profileY = y + 6;
-  for (const block of profileBlocks) {
-    pdf.text(block.lines, MARGIN + 5, profileY);
-    profileY += block.height + 1.5;
+  addSection("Profil", 20);
+  for (const paragraph of profile.details) {
+    const text = paragraph.replace(/\*\*(.*?)\*\*/g, "$1").replace(/<[^>]+>/g, "");
+    writeLines(wrap(text, CONTENT_WIDTH, body), MARGIN, body);
+    y += gap(1);
   }
-  pdf.setLineHeightFactor(1.15);
 
-  pdf.setFont("helvetica", "bold");
-  pdf.setFontSize(8);
-  setTextColor(COLORS.blue);
-  pdf.text(`Permis B | ${profile.lang}`, MARGIN + 5, y + profileHeight - 3);
-  y += profileHeight + 2;
+  addSection("Compétences techniques", 20);
+  skillGroups.forEach(addSkillGroup);
 
-  // Le titre reste avec la première expérience seulement : les suivantes peuvent passer à la page
-  // suivante, au lieu d’envoyer toute la section en page 2 et de laisser la page 1 à moitié vide.
-  addSection("Expériences professionnelles", measureExperience(experiences[0]).cardHeight + 3);
+  addSection("Expériences professionnelles", layoutExperience(experiences[0]).height);
   experiences.forEach(addExperience);
   addAnterieur();
 
-  // Plus de saut de page forcé ici : la suite s'enchaîne, et `ensureSpace` ne change de page
-  // que lorsque le bloc suivant ne tient vraiment pas.
-  addSection("Formation et certifications");
+  addSection("Projets personnels", 15);
+  projets.forEach(addProjet);
+
+  addSection("Formation et certifications", 20);
   educations.forEach(addEducation);
 
-  addSection("Compétences techniques", 20);
-
-  const skillGroups: [string, string[]][] = [
-    ["Intelligence artificielle", skills.iaAuto],
-    ["Outils de développement IA", skills.aiDevTools],
-    ["Automatisation et IoT", skills.automation],
-    ["Frontend", skills.frontend],
-    ["Backend", skills.backend],
-    ["Bases de données", skills.database],
-    ["DevOps et outils", skills.devops],
-  ];
-
-  skillGroups.forEach(([title, list]) => addSkillGroup(title, list));
-
   addFooter();
+  return pdf;
+}
 
+// Deux pages au maximum : si le contenu s’allonge, la mise en page est resserrée par paliers.
+export function buildCvPdf(coordonnees: CoordonneesPrivees = {}) {
+  const scales = [1, 0.97, 0.94, 0.91, 0.88, 0.85];
+  let pdf = renderCv(scales[0], coordonnees);
+  for (const scale of scales.slice(1)) {
+    if (pdf.getNumberOfPages() <= MAX_PAGES) return pdf;
+    pdf = renderCv(scale, coordonnees);
+  }
+  if (pdf.getNumberOfPages() > MAX_PAGES) {
+    console.warn(`CV : plus de ${MAX_PAGES} pages, raccourcir le contenu de src/data/parcours.ts.`);
+  }
   return pdf;
 }
 

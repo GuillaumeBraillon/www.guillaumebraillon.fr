@@ -29,6 +29,9 @@ note.md
 # export du parcours pour NotebookLM (npm run export-parcours)
 parcours-notebooklm.md
 
+# CV avec coordonnées privées (npm run cv-pdf)
+/Guillaume-Braillon-CV*.pdf
+
 # Images des contenus : hébergées sur Cloudinary, jamais versionnées.
 # Une nouvelle image peut être déposée ici le temps de l'envoyer :
 # npm run cloudinary:upload -- --upload, puis npm run cloudinary:rewrite -- --write
