@@ -46,6 +46,7 @@ export type Chapitre = {
   periode: string;
   titre: string; // poste ou intitulé de la formation
   structure: string;
+  debutPrevu?: string; // AAAA-MM-JJ : badge « À venir » affiché avant cette date
   finPrevue?: string; // AAAA-MM-JJ, incluse : badge « En cours » affiché jusqu’à cette date
   contexte: string;
   actions: string[];
@@ -80,8 +81,16 @@ export const recit = {
 export const aujourdhui = () =>
   new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Paris" });
 
-export const estEnCours = (chapitre: Chapitre, jour = aujourdhui()) =>
-  chapitre.finPrevue !== undefined && jour <= chapitre.finPrevue;
+export type StatutPlanifie = "À venir" | "En cours";
+
+// Statut d’un chapitre daté (formation à venir ou en cours), sinon `undefined`.
+export const statutPlanifie = (
+  chapitre: Chapitre,
+  jour = aujourdhui()
+): StatutPlanifie | undefined => {
+  if (chapitre.finPrevue === undefined || jour > chapitre.finPrevue) return undefined;
+  return chapitre.debutPrevu !== undefined && jour < chapitre.debutPrevu ? "À venir" : "En cours";
+};
 
 export const chapitres: Chapitre[] = [
   {
@@ -291,7 +300,7 @@ export const chapitres: Chapitre[] = [
     periode: "2026",
     titre: "AI Software : développement web full-stack et intégration d’IA",
     structure: "Le Wagon, Lyon (dans le cadre du CSP)",
-    finPrevue: "2026-12-17", // cours jusqu’au 11/12, épreuves de certification les 16 et 17/12
+    finPrevue: "2026-12-17", // cours jusqu’au 11/12, certification obtenue après les épreuves des 16 et 17/12
     contexte:
       "Après le licenciement économique, je mets à profit mon CSP pour passer du développement classique au développement assisté par l’IA et à l’intégration de LLM dans les applications.",
     actions: [
@@ -302,55 +311,49 @@ export const chapitres: Chapitre[] = [
       "Programmation assistée par l’IA (Claude Code, Cursor, GitHub Copilot), Git/GitHub et déploiement sur Heroku.",
     ],
     resultats: [
-      // TODO : après les résultats, remplacer par « Certification RNCP39261 de niveau 6 (équivalent Bac+3/4) ».
       {
-        texte:
-          "Préparation de la certification RNCP39261 de niveau 6 (équivalent Bac+3/4), épreuves les 16 et 17 décembre 2026",
+        texte: "Certification RNCP39261 de niveau 6 (équivalent Bac+3/4) obtenue en décembre 2026",
         chiffre: "niveau 6",
       },
-      { texte: "Projet de fin de formation livré en équipe : live_memories" },
+      {
+        texte:
+          "Projet de fin de formation en équipe de 4 : live_memories, application Rails qui réunit les fans d’un même concert",
+      },
     ],
     competences: ["rails", "ia", "automatisation", "polyvalence", "sql"],
-    pont: "La formation se conclut par un projet en équipe, où je mets Rails et l’IA au service d’une idée qui me tient à coeur : la musique live.",
+    pont: "Pour aller plus loin dans le développement assisté par l’IA, j’enchaîne avec une formation courte consacrée au travail avec des agents IA, tout en cherchant un CDI de développeur full stack JavaScript.",
+    liens: [
+      {
+        label: "live_memories (GitHub)",
+        href: "https://github.com/GuillaumeBraillon/live_memories",
+      },
+    ],
   },
   {
-    id: "live-memories",
-    court: "live_memories",
-    classique: {
-      role: "Projet de fin de formation, développement full stack Rails et IA",
-      company: "live_memories, Le Wagon Lyon",
-    },
-    type: "projet",
-    periode: "Nov. – Déc. 2026", // TODO : vérifier les dates
-    titre: "Co-développeur de live_memories",
-    structure: "Projet d’équipe de 4 développeurs, Le Wagon Lyon",
-    finPrevue: "2026-12-11", // jour de la démo publique
+    id: "ai-assisted",
+    court: "AI-Assisted Software Development",
+    classique: { company: "Le Wagon, en ligne" },
+    type: "formation",
+    periode: "Janv. 2027",
+    titre: "AI-Assisted Software Development : développement logiciel avec des agents IA",
+    structure: "Le Wagon, en ligne",
+    debutPrevu: "2027-01-25",
+    finPrevue: "2027-01-29",
     contexte:
-      "Après un concert, les souvenirs sont éparpillés dans les téléphones de centaines de fans. Nous sommes quatre à rejoindre le projet live_memories, porté par l’un d’entre nous : une communauté qui réunit les fans d’un même concert avant, pendant et après l’événement. Fort de mon expérience en entreprise, je m’attache à structurer le travail de l’équipe.",
+      "Après la certification AI Software, je veux industrialiser ma façon de travailler avec les agents IA : leur confier du code, oui, mais avec la même exigence de qualité que dans une équipe de développement.",
     actions: [
-      "Structuration de la répartition des tâches et diffusion des bonnes pratiques de développement au sein de l’équipe.",
-      "Conception et développement en équipe d’une application Ruby on Rails : concerts, salles, artistes, médias et avis.",
-      "Recherche de concert, inscription et chat dédié à chaque événement, pour organiser covoiturage et rencontres avant le concert.",
-      "Partage de photos et de vidéos pendant le concert, puis exploration des médias des autres fans présents.",
-      "Proposition d’événements, de salles et d’artistes par les utilisateurs, validés par un administrateur ou par un LLM.",
-      // TODO : ajouter une action sur les fonctionnalités que tu as codées toi-même.
-      // TODO : import des concerts via une API externe (Sowprog) si l’accès est validé.
+      "Spécification d’une fonctionnalité et cadrage du travail de l’agent IA.",
+      "Supervision des modifications proposées par l’agent et écriture des tests.",
+      "Sécurisation du code, déploiement et validation de la qualité avant le merge.",
     ],
     resultats: [
       {
-        texte: "Application déployée et présentée en démo publique le 11 décembre 2026",
-        chiffre: "équipe de 4",
-        classique: true,
+        texte: "Formation intensive à temps plein, en français, du 25 au 29 janvier 2027",
+        chiffre: "5 jours",
       },
     ],
-    competences: ["rails", "ia"],
-    pont: "Début 2027, je poursuis le développement de live_memories et de mes autres projets personnels en cours, tout en cherchant un CDI de développeur full stack JavaScript.",
-    liens: [
-      // TODO : remplacer par le nom de domaine de la démo après le 11 décembre.
-      { label: "Voir l’application", href: "https://live-memories-07be1e8937f6.herokuapp.com/" },
-      // TODO : remplacer par ton fork après la formation.
-      { label: "Code source (GitHub)", href: "https://github.com/Raphaelsanchez59/live_memories" },
-    ],
+    competences: ["ia"],
+    pont: "Je cherche un CDI de développeur full stack JavaScript, où mettre à profit le développement assisté par l’IA avec des pratiques d’équipe solides.",
   },
 ];
 
@@ -367,7 +370,7 @@ export const competences: Competence[] = [
     id: "rails",
     nom: "Ruby on Rails",
     acquiseDans: "le-wagon",
-    reutiliseDans: ["live-memories"],
+    reutiliseDans: [],
     plusValue:
       "Livrer vite une application complète en m’appuyant sur les conventions du framework, un atout de plus à côté de la stack JavaScript.",
   },
@@ -426,7 +429,7 @@ export const competences: Competence[] = [
     id: "ia",
     nom: "Intégration d’IA (LLM, agents)",
     acquiseDans: "umi",
-    reutiliseDans: ["le-wagon", "live-memories"],
+    reutiliseDans: ["le-wagon", "ai-assisted"],
     plusValue:
       "Passer de l’IA branchée dans un workflow à l’IA intégrée dans le code d’une application.",
   },
@@ -438,6 +441,7 @@ export type Formation =
 
 // Du plus récent au plus ancien, comme dans le CV classique.
 export const formations: Formation[] = [
+  { chapitre: "ai-assisted" },
   { chapitre: "le-wagon" },
   {
     titre: "Certifications Progress OpenEdge",

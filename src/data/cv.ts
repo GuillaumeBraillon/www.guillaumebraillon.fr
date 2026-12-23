@@ -3,7 +3,7 @@ import { chapitres, formations, type Chapitre } from "./parcours";
 
 export const profile = {
   name: site.name,
-  status: "En formation",
+  status: "En recherche de CDI",
   title: "Développeur Full Stack JavaScript • IA & Automatisation",
   subtitle: "TypeScript · React · Angular · Node.js · Ruby on Rails · Intégration IA",
   website: site.website,

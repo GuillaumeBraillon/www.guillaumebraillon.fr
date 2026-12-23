@@ -6,7 +6,7 @@ import { writeFileSync } from "node:fs";
 import {
   chapitres,
   competences,
-  estEnCours,
+  statutPlanifie,
   formations,
   recit,
   type Chapitre,
@@ -21,10 +21,11 @@ const typeLabel = { experience: "Expérience", formation: "Formation", projet: "
 const etape = (ch: Chapitre, index: number) => {
   const suivant = chapitres[index + 1];
   const acquises = competences.filter((c) => c.acquiseDans === ch.id);
+  const statut = statutPlanifie(ch);
   const lignes = [
     `## Étape ${index + 1} : ${ch.titre} (${ch.periode})`,
     "",
-    `- Type : ${typeLabel[ch.type]}${estEnCours(ch) ? " (en cours)" : ""}`,
+    `- Type : ${typeLabel[ch.type]}${statut ? ` (${statut.toLowerCase()})` : ""}`,
     `- Structure : ${ch.structure}`,
     `- Période : ${ch.periode}`,
     "",

@@ -8,7 +8,7 @@ import Layout from "../layouts/Layout.astro";
 import ContactDialog from "../components/ContactDialog.astro";
 import CvVersionSwitch from "../components/CvVersionSwitch.astro";
 import { profile, skills } from "../data/cv";
-import { chapitres, competences, estEnCours, recit } from "../data/parcours";
+import { chapitres, competences, recit, statutPlanifie } from "../data/parcours";
 import { contactLinks } from "../data/site";
 
 const chapitreParId = Object.fromEntries(chapitres.map((c) => [c.id, c]));
@@ -218,12 +218,13 @@ const profileStatusHref = profile.status === "En formation" ? "#le-wagon" : "#pa
                             {typeLabel[ch.type]}
                           </span>
                         )}
-                        {estEnCours(ch) && (
+                        {statutPlanifie(ch) && (
                           <span
                             class="gh-badge gh-badge--date text-[11px]"
-                            data-en-cours-jusqua={ch.finPrevue}
+                            data-statut-depuis={ch.debutPrevu}
+                            data-statut-jusqua={ch.finPrevue}
                           >
-                            En cours
+                            {statutPlanifie(ch)}
                           </span>
                         )}
                         <span class="gh-badge gh-badge--count whitespace-nowrap font-mono text-[11px]">
@@ -455,11 +456,13 @@ const profileStatusHref = profile.status === "En formation" ? "#le-wagon" : "#pa
   import "../scripts/parcours-carousel";
   import { aujourdhui } from "../data/parcours";
 
-  // La page est générée au build : on retire ici les badges « En cours » dont la date de fin
-  // est passée depuis le dernier déploiement.
+  // La page est générée au build : on met ici à jour les badges « À venir » et « En cours »
+  // selon les dates passées depuis le dernier déploiement.
   const jour = aujourdhui();
-  document.querySelectorAll<HTMLElement>("[data-en-cours-jusqua]").forEach((badge) => {
-    if (jour > (badge.dataset.enCoursJusqua ?? "")) badge.remove();
+  document.querySelectorAll<HTMLElement>("[data-statut-jusqua]").forEach((badge) => {
+    const { statutDepuis, statutJusqua } = badge.dataset;
+    if (jour > (statutJusqua ?? "")) badge.remove();
+    else badge.textContent = statutDepuis && jour < statutDepuis ? "À venir" : "En cours";
   });
 </script>
 
