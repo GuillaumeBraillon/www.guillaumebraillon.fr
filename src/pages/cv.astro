@@ -6,6 +6,7 @@ import Layout from "../layouts/Layout.astro";
 import ContactDialog from "../components/ContactDialog.astro";
 import { profile, skillGroups, experiences, projets, anterieur, educations } from "../data/cv";
 import { contactLinks } from "../data/site";
+import CvBanner from "../components/CvBanner.astro";
 import CvVersionSwitch from "../components/CvVersionSwitch.astro";
 
 const profileStatusHref =
@@ -19,14 +20,19 @@ const profileStatusHref =
 <Layout title={`CV - ${profile.name}`}>
   <div class="space-y-6">
     <CvVersionSwitch current="classique" />
+    <CvBanner />
     <header class="grid gap-4 md:grid-cols-[minmax(0,1fr)_16rem] md:items-stretch">
       <div
         class="gh-card border-l-4 border-l-[#0969da] bg-linear-to-br from-[#f6f8fa] to-white p-5 md:p-6"
       >
-        <p class="text-lg font-bold leading-tight tracking-tight text-[#0969da] md:text-xl">
+        <p
+          class="text-lg font-bold leading-tight tracking-tight text-[#0969da] md:hidden print:block"
+        >
           {profile.title}
         </p>
-        <p class="mt-2 text-xs text-[#57606a] font-mono tracking-wide">{profile.subtitle}</p>
+        <p class="mt-2 text-xs text-[#57606a] font-mono tracking-wide md:mt-0 print:mt-2">
+          {profile.subtitle}
+        </p>
         <div class="mt-5 space-y-3 text-[14px] text-[#24292f] leading-relaxed">
           {
             profile.details.map((paragraph) => (

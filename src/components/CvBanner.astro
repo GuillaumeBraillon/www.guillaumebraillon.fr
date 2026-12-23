@@ -1,0 +1,17 @@
+---
+// Bannière du profil LinkedIn, en tête de /cv et /parcours. Masquée sur mobile (texte illisible) et
+// à l’impression : le titre de l’encadré (`md:hidden print:block`) prend alors le relais.
+import { profile } from "../data/cv";
+---
+
+<img
+  src="/images/banniere-cv-1280.webp"
+  srcset="/images/banniere-cv-1280.webp 1280w, /images/banniere-cv-2048.webp 2048w"
+  sizes="(min-width: 1280px) 1206px, 100vw"
+  alt={profile.title}
+  width="2048"
+  height="512"
+  loading="lazy"
+  decoding="async"
+  class="hidden aspect-[6/1] w-full rounded-md object-cover md:block print:hidden"
+/>

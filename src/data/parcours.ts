@@ -104,7 +104,7 @@ export const recit = {
   enBref: {
     cible: "CDI Développeur Full Stack JavaScript",
     pointsCles: [
-      "Full stack JS : TypeScript, React, Angular, Node.js, plus Ruby on Rails",
+      "Full stack JS : TypeScript, React, Angular, Node.js",
       "IA et automatisation : LLM, RAG, agents, n8n, API",
       "Plus de dix ans de support et de terrain avant le développement",
     ],

@@ -6,6 +6,7 @@ import SkillGroup from "../components/SkillGroup.astro";
 import Button from "../components/Button.astro";
 import Layout from "../layouts/Layout.astro";
 import ContactDialog from "../components/ContactDialog.astro";
+import CvBanner from "../components/CvBanner.astro";
 import CvVersionSwitch from "../components/CvVersionSwitch.astro";
 import { profile, skillGroups } from "../data/cv";
 import { chapitres, competences, recit, statutPlanifie } from "../data/parcours";
@@ -26,15 +27,20 @@ const profileStatusHref = profile.status === "En formation" ? "#le-wagon" : "#pa
 <Layout title={`Parcours - ${profile.name}`} description={description}>
   <div class="space-y-6">
     <CvVersionSwitch current="recit" />
+    <CvBanner />
 
     <header class="grid gap-4 md:grid-cols-[minmax(0,1fr)_16rem] md:items-stretch">
       <div
         class="gh-card border-l-4 border-l-[#0969da] bg-linear-to-br from-[#f6f8fa] to-white p-5 md:p-6"
       >
-        <p class="text-lg font-bold leading-tight tracking-tight text-[#0969da] md:text-xl">
+        <p
+          class="text-lg font-bold leading-tight tracking-tight text-[#0969da] md:hidden print:block"
+        >
           {profile.title}
         </p>
-        <p class="mt-2 text-xs text-[#57606a] font-mono tracking-wide">{profile.subtitle}</p>
+        <p class="mt-2 text-xs text-[#57606a] font-mono tracking-wide md:mt-0 print:mt-2">
+          {profile.subtitle}
+        </p>
 
         <p class="mt-5 max-w-4xl text-[14px] leading-relaxed text-[#24292f]">{recit.accroche}</p>
 
