@@ -66,7 +66,7 @@ thumbnail: IMG_20180302_123644.jpg
 >
 > _**Attention de ne pas confondre avec la camera [YI 4K](http://amzn.to/2Feabur) vendue aussi par Xiaomi.**_
 
-<table id="bonplans"><tbody><tr><td colspan="2" height="20"><em><strong>Mijia Xiaomi Action cam 4k</strong></em></td></tr><tr><td width="240"><img decoding="async" src="./1522435820865527555.jpg" alt="https://www.gearbest.com/action cameras/pp_1175230.html?lkid=10415546" width="350"></td><td align="left" valign="top"><strong>En ce moment à : <span class="goodsIntro_price js-currency js-panelIntroPrice" data-currency="115.01">100.06</span>&nbsp;€</strong><p></p><p><strong>informations complémentaires :</strong></p><p>International Edition.</p></td></tr></tbody></table>
+<table id="bonplans"><tbody><tr><td height="20"><em><strong>Mijia Xiaomi Action cam 4k</strong></em></td></tr><tr><td align="left" valign="top"><strong>En ce moment à : <span class="goodsIntro_price js-currency js-panelIntroPrice" data-currency="115.01">100.06</span>&nbsp;€</strong><p></p><p><strong>informations complémentaires :</strong></p><p>International Edition.</p></td></tr></tbody></table>
 
 ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/articles/xiaomi-mijia-action-cam-4k-en-francais/img_20180302_123644)
 
@@ -395,4 +395,4 @@ Voila un lien direct vers les **différents accessoires compatibles** avec la ca
 
 Et pour finir, le **mode d’emploi en anglais** : [Mode d’emploi.](http://files.xiaomi-mi.com/files/Devices/Mijia_4K_Action_Camera_EN.pdf)
 
-<table id="bonplans"><tbody><tr><td colspan="2" height="20"><em><strong>Mijia Xiaomi Action cam 4k</strong></em></td></tr><tr><td width="240"><img decoding="async" src="./1522435820865527555.jpg" alt="https://www.gearbest.com/action cameras/pp_1175230.html?lkid=10415546" width="350"></td><td align="left" valign="top"><strong>En ce moment à : 100,06 €</strong><p></p><p><strong>informations complémentaires :</strong></p><p>International Edition.</p></td></tr></tbody></table>
+<table id="bonplans"><tbody><tr><td height="20"><em><strong>Mijia Xiaomi Action cam 4k</strong></em></td></tr><tr><td align="left" valign="top"><strong>En ce moment à : 100,06 €</strong><p></p><p><strong>informations complémentaires :</strong></p><p>International Edition.</p></td></tr></tbody></table>
