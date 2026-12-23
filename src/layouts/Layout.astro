@@ -13,7 +13,7 @@ interface Props {
 
 const {
   title = site.defaultTitle,
-  description = site.home.description.join(" "),
+  description = site.defaultDescription,
   image = "/og-default.png",
 } = Astro.props;
 const canonical = new URL(

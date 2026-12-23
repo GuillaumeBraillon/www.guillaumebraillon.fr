@@ -35,4 +35,4 @@ thumbnail: lumiereON.jpg
 
 ## Banque d’images de widgets et designs
 
-[Télécharger](../../../../public/partages/Images_Widgets_Design.zip)
+[Télécharger](/partages/Images_Widgets_Design.zip)

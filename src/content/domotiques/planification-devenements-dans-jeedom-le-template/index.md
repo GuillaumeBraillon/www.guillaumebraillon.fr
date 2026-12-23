@@ -17,7 +17,7 @@ thumbnail: Scenario-programmation-20.png
 > - [Planification d’événements dans Jeedom \[virtuel et widget\]](/articles/planification-devenements-jeedom-virtuel-widgets)
 > - [Planification d’événements dans Jeedom \[Scénarios\]](/articles/planification-devenements-dans-jeedom-scenarios)
 
-[Télécharger](<../../../../public/partages/Scenarios_importer/PLANIFICATION D’ÉVÉNEMENTS DANS JEEDOM LE TEMPLATE.rar>)
+[Télécharger](</partages/Scenarios_importer/PLANIFICATION D’ÉVÉNEMENTS DANS JEEDOM LE TEMPLATE.rar>)
 **Rappel des événements :** 
 
 - **Mode matin** : *Ce scénario à la structure la plus simple.* Le changement du mode nuit au mode matin est effectué automatiquement en fonction de l’heure configuré.

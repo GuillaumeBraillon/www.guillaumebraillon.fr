@@ -27,4 +27,4 @@ thumbnail: design-jeedom-32.png
 
 ## Cliquez sur le fichier pour télécharger les packs Widgets.
 
-[Télécharger](../../../../public/partages/Codes_Widgets.zip)
+[Télécharger](/partages/Codes_Widgets.zip)

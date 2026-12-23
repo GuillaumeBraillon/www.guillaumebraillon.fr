@@ -36,4 +36,4 @@ thumbnail: mirobot-widget-1.png
 
 ## Les fichiers sources de widgets et designs
 
-[Télécharger](../../../../public/partages/Psd_widgets_Design.zip)
+[Télécharger](/partages/Psd_widgets_Design.zip)

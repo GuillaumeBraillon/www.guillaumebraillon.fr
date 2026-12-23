@@ -13,7 +13,7 @@ thumbnail: Volet-somfy-1-1.png
 
 > ~Bonjour, en tant que contributeurs vous avez accès à des bonus et pour vous évitez de créer le scénario je vous partage le Template à importer~
 
-[Télécharger](<../../../../public/partages/Scenarios_importer/Volets Somfy RTS.rar>)
+[Télécharger](</partages/Scenarios_importer/Volets Somfy RTS.rar>)
 
 **Rappel :** 
 

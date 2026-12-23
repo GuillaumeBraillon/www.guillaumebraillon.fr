@@ -7,7 +7,8 @@ Site personnel de Guillaume Braillon (https://guillaumebraillon.fr) : portfolio,
 ## Commandes
 
 ```bash
-npm run dev                 # serveur de dev (nvm use puis astro dev --host), port 4321
+npm run dev                 # serveur de dev local (nvm use puis astro dev), port 4321
+npm run dev:host            # idem, exposé au réseau pour tester sur mobile (réseau de confiance uniquement)
 npm run build               # build Vercel (.vercel/output)
 npm run check               # astro check (types des .astro et du contenu)
 npm run tsc                 # tsc --noEmit

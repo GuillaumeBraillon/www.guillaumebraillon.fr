@@ -3,6 +3,9 @@ export const site = {
   website: "www.guillaumebraillon.fr",
   tagline: "Bienvenue dans mon univers personnel",
   defaultTitle: "Guillaume Braillon - Développement, domotique, musique et découvertes",
+  // Texte brut (sans Markdown) : balises meta des pages sans description propre.
+  defaultDescription:
+    "Site de Guillaume Braillon, développeur full stack JavaScript à Lyon : projets web, IA et automatisation, domotique, tablatures de guitare et récits de voyage.",
   home: {
     badge: "Mes passions, mes projets, mes découvertes",
     description: [

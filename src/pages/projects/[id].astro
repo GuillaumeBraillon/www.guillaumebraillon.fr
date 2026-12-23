@@ -26,7 +26,7 @@ const rawRepoBaseUrl = githubUrl?.replace("github.com", "raw.githubusercontent.c
 const rawReadmeUrl = rawRepoBaseUrl && `${rawRepoBaseUrl}/main/README.md`;
 ---
 
-<Layout title={project.data.title}>
+<Layout title={project.data.title} description={project.data.description}>
   <article class="space-y-6">
     <header
       class="pb-5 border-b border-[#d0d7de] flex flex-col sm:flex-row sm:items-center justify-between gap-4"

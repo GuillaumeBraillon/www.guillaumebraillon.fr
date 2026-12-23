@@ -43,7 +43,7 @@ Dans un premier temps, il va falloir télécharger des fichiers qu’il faudra c
 
 Pour commencer, téléchargez le fichier qui contient tout le nécessaire à la mise en place du design. C’est une archive qu’il faudra ensuite décompresser sur votre ordinateur.
 
-[Télécharger le fichier](../../../../public/partages/Design_Jeedom_Tests_Avis_&_Compagnie.rar)
+[Télécharger le fichier](/partages/Design_Jeedom_Tests_Avis_&_Compagnie.rar)
 
 A présent, il faut copier le dossier **design_TAC** à la racine de Jeedom, c’est-à-dire sur le carte SD ou le disque dur de Jeedom.
 

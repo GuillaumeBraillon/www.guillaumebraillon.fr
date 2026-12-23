@@ -26,4 +26,4 @@ thumbnail: design-jeedom-30.png
 
 ## Cliquez sur les fichiers \*.rar pour télécharger les feuilles de style se trouvant avant les photos d'exemples.
 
-[Télécharger](../../../../public/partages/CSS_Design.zip)
+[Télécharger](/partages/CSS_Design.zip)

@@ -15,7 +15,10 @@ const voyagesWithImages = await Promise.all(
 );
 ---
 
-<Layout title="Voyages">
+<Layout
+  title="Voyages"
+  description="Récits et photos de voyage : Irlande, Australie, côte est des États-Unis et Miami."
+>
   <PageHeader title="Voyages" count={voyages.length} />
 
   <div class="divide-y divide-[#d0d7de]">

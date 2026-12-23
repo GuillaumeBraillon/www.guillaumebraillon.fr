@@ -19,7 +19,10 @@ const articlesWithImages = await Promise.all(
 );
 ---
 
-<Layout title="Articles">
+<Layout
+  title="Articles"
+  description="Articles de Guillaume Braillon : tests de matériel, multiroom audio et vidéo, auto-hébergement, musique et montage vidéo."
+>
   <PageHeader title="Articles" count={articles.length} />
 
   <div class="divide-y divide-[#d0d7de]">
