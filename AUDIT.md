@@ -2,7 +2,7 @@
 
 Audit du 23 décembre 2026, sur le commit `7d857b5`. Aucun fichier d'audit antérieur n'existait : tous les constats sont nouveaux.
 
-Mis à jour le même jour : C1 (faille Vite), I2 (téléchargements) et I3 (descriptions) sont corrigés et retirés. Les numéros des autres constats sont conservés, les numéros de ligne sont ceux du commit audité.
+Mis à jour le même jour : C1 (faille Vite), I2 (téléchargements), I3 (descriptions), I6 (formulaire de contact) et M8 (tutoiement) sont corrigés et retirés. Les numéros des autres constats sont conservés, les numéros de ligne sont ceux du commit audité.
 
 Effort : **S** = petit correctif localisé, **M** = plusieurs fichiers ou contenus à revoir, **L** = chantier.
 
@@ -10,7 +10,7 @@ Effort : **S** = petit correctif localisé, **M** = plusieurs fichiers ou conten
 
 Le site est en ligne, le build, les types et le lint passent, et aucun secret n'a été trouvé dans le code ni dans l'historique Git.
 **Prêt pour la production : oui, avec réserves.** Aucun constat ne bloque le site ni n'expose de données de visiteurs.
-Les réserves : 203 liens internes cassés, un formulaire de contact fragile après un refus, et des scripts Google chargés sans gestion du consentement dans le code.
+Les réserves : 203 liens internes cassés, des tablatures PDF qui risquent de ne pas s'ouvrir sur mobile, et des scripts Google chargés sans gestion du consentement dans le code.
 
 ### Résultats des vérifications
 
@@ -84,14 +84,6 @@ Les réserves : 203 liens internes cassés, un formulaire de contact fragile apr
 - **Correction** : au chargement, utiliser `window.location.replace(encodePath(tabPath))` pour ce cas, ou ouvrir la modale avec son bouton « Ouvrir ».
 - **Effort** : S
 
-#### I6. Un envoi refusé bloque le formulaire de contact
-
-- **Emplacement** : `src/components/ContactForm.astro:215-219`.
-- **Problème** : après un refus, le widget reCAPTCHA n'est pas réinitialisé, alors qu'un jeton ne sert qu'une fois. De plus, le message affiché parle de « la configuration de la clé personnalisée dans Formspree », une consigne destinée au propriétaire du site.
-- **Conséquence** : un recruteur dont le premier envoi est refusé peut échouer à chaque nouvelle tentative, avec un message incompréhensible.
-- **Correction** : appeler `grecaptcha.enterprise.reset()` sur le widget concerné après chaque échec, et afficher un message destiné au visiteur : « L'envoi a échoué. Cochez de nouveau la case anti-spam, puis réessayez. » La page `/cv` contient deux widgets : réinitialiser le bon.
-- **Effort** : S
-
 ### Mineur
 
 #### Contenus et interface
@@ -105,7 +97,6 @@ Les réserves : 203 liens internes cassés, un formulaire de contact fragile apr
 | M5  | `src/scripts/tablatures.ts:403-410`                                                                                                                                                                                       | Deux clics rapides sur « Partager » laissent le bouton bloqué sur « Copié ! ✓ ».                                                                               | Mémoriser le libellé d'origine une seule fois, hors du gestionnaire.                                              | S      |
 | M6  | `src/scripts/tablatures.ts:307-311`                                                                                                                                                                                       | `res.ok` n'est pas vérifié (une 404 s'affiche comme une tablature), et une réponse lente peut remplacer celle ouverte ensuite.                                 | Vérifier `res.ok`, et ignorer la réponse si `currentTabPath !== path`.                                            | S      |
 | M7  | `src/data/site.ts:10`                                                                                                                                                                                                     | Sur l'accueil, « Articles domotiques » mène à `/articles` au lieu de `/domotique`.                                                                             | Corriger le lien.                                                                                                 | S      |
-| M8  | `src/pages/404.astro:67-69`, `src/components/ContactForm.astro:217` et `:236`                                                                                                                                             | Tutoiement et vouvoiement mélangés, parfois sur la même page.                                                                                                  | Vouvoyer partout.                                                                                                 | S      |
 | M9  | `src/pages/projects/index.astro:38-40`, `src/content/projects/home-assistant.md:6`                                                                                                                                        | Le projet Home Assistant n'a pas de `status` : il s'affiche « Privé » alors qu'il renvoie vers un dépôt GitHub.                                                | Renseigner `status`, et le rendre obligatoire dans `src/content.config.ts:26`.                                    | S      |
 | M10 | `src/pages/cv.astro:264`                                                                                                                                                                                                  | Classe invalide `border-[#rgba(...)]` : la bordure prévue n'est pas appliquée.                                                                                 | Reprendre `border-[rgba(191,133,0,0.3)]`, comme dans `src/pages/parcours.astro:449`.                              | S      |
 | M11 | `src/data/parcours.ts:436-485`                                                                                                                                                                                            | Les liens entre compétences et étapes divergent dans 9 cas. Exemple : « Pédagogie » est dite réutilisée chez CEGID et Free, mais ces étapes ne la listent pas. | Déduire `reutiliseDans` des `competences` de chaque chapitre, pour n'avoir qu'une source.                         | S      |
@@ -152,10 +143,9 @@ Les réserves : 203 liens internes cassés, un formulaire de contact fragile apr
 
 ## 6. Plan d'action
 
-1. **Fiabiliser le formulaire de contact** (I6, M8), S.
-2. **Réparer l'ouverture des PDF sur mobile** (I5), S.
-3. **Corriger les 161 liens `/articles` vers `/domotique`**, puis les 42 autres (I1), M.
-4. **Trancher sur AdSense**, différer reCAPTCHA et publier les mentions légales (I4, V1), M.
-5. **Mettre à jour l'index des tablatures et la recherche avec accents** (M3, M4), S.
-6. **Prérendre les listes et charger jsPDF au clic** (M21, M22), S.
-7. **Ajouter une CI avec contrôle des liens et de vraies règles ESLint** (M14, M15), M.
+1. **Réparer l'ouverture des PDF sur mobile** (I5), S.
+2. **Corriger les 161 liens `/articles` vers `/domotique`**, puis les 42 autres (I1), M.
+3. **Trancher sur AdSense**, différer reCAPTCHA et publier les mentions légales (I4, V1), M.
+4. **Mettre à jour l'index des tablatures et la recherche avec accents** (M3, M4), S.
+5. **Prérendre les listes et charger jsPDF au clic** (M21, M22), S.
+6. **Ajouter une CI avec contrôle des liens et de vraies règles ESLint** (M14, M15), M.

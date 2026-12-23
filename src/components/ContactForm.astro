@@ -55,102 +55,102 @@ const recaptchaLabelId = `${headingId}-recaptcha-label`;
           method="POST"
           class="space-y-4"
         >
-        <input
-          type="hidden"
-          name="_subject"
-          value={isCvContact ? "Contact à propos du CV" : "Message via le site"}
-        />
-
-        <div>
-          <label for={nameId} class="mb-1 block text-sm font-medium text-[#1f2328]">
-            Votre nom
-          </label>
           <input
-            id={nameId}
-            name="name"
-            type="text"
-            autocomplete="name"
-            required
-            maxlength="120"
-            class="w-full rounded-md border border-[#d0d7de] bg-white px-3 py-2 text-sm text-[#1f2328] focus:border-[#0969da] focus:outline-none focus:ring-2 focus:ring-[#0969da]/20"
+            type="hidden"
+            name="_subject"
+            value={isCvContact ? "Contact à propos du CV" : "Message via le site"}
           />
-        </div>
 
-        <div>
-          <label for={emailId} class="mb-1 block text-sm font-medium text-[#1f2328]">
-            Votre adresse e-mail
-          </label>
-          <input
-            id={emailId}
-            name="email"
-            type="email"
-            autocomplete="email"
-            required
-            maxlength="254"
-            class="w-full rounded-md border border-[#d0d7de] bg-white px-3 py-2 text-sm text-[#1f2328] focus:border-[#0969da] focus:outline-none focus:ring-2 focus:ring-[#0969da]/20"
-          />
-        </div>
-
-        {isCvContact && (
           <div>
-            <label for={companyId} class="mb-1 block text-sm font-medium text-[#1f2328]">
-              Entreprise ou organisation (facultatif)
+            <label for={nameId} class="mb-1 block text-sm font-medium text-[#1f2328]">
+              Votre nom
             </label>
             <input
-              id={companyId}
-              name="company"
+              id={nameId}
+              name="name"
               type="text"
-              autocomplete="organization"
-              maxlength="160"
+              autocomplete="name"
+              required
+              maxlength="120"
               class="w-full rounded-md border border-[#d0d7de] bg-white px-3 py-2 text-sm text-[#1f2328] focus:border-[#0969da] focus:outline-none focus:ring-2 focus:ring-[#0969da]/20"
             />
           </div>
-        )}
 
-        <div>
-          <label for={messageId} class="mb-1 block text-sm font-medium text-[#1f2328]">
-            {isCvContact ? "Votre message (poste, mission, opportunité…)" : "Message"}
-          </label>
-          <textarea
-            id={messageId}
-            name="message"
-            rows="7"
-            required
-            maxlength="5000"
-            class="w-full resize-y rounded-md border border-[#d0d7de] bg-white px-3 py-2 text-sm text-[#1f2328] focus:border-[#0969da] focus:outline-none focus:ring-2 focus:ring-[#0969da]/20"
+          <div>
+            <label for={emailId} class="mb-1 block text-sm font-medium text-[#1f2328]">
+              Votre adresse e-mail
+            </label>
+            <input
+              id={emailId}
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+              maxlength="254"
+              class="w-full rounded-md border border-[#d0d7de] bg-white px-3 py-2 text-sm text-[#1f2328] focus:border-[#0969da] focus:outline-none focus:ring-2 focus:ring-[#0969da]/20"
+            />
+          </div>
+
+          {isCvContact && (
+            <div>
+              <label for={companyId} class="mb-1 block text-sm font-medium text-[#1f2328]">
+                Entreprise ou organisation (facultatif)
+              </label>
+              <input
+                id={companyId}
+                name="company"
+                type="text"
+                autocomplete="organization"
+                maxlength="160"
+                class="w-full rounded-md border border-[#d0d7de] bg-white px-3 py-2 text-sm text-[#1f2328] focus:border-[#0969da] focus:outline-none focus:ring-2 focus:ring-[#0969da]/20"
+              />
+            </div>
+          )}
+
+          <div>
+            <label for={messageId} class="mb-1 block text-sm font-medium text-[#1f2328]">
+              {isCvContact ? "Votre message (poste, mission, opportunité…)" : "Message"}
+            </label>
+            <textarea
+              id={messageId}
+              name="message"
+              rows="7"
+              required
+              maxlength="5000"
+              class="w-full resize-y rounded-md border border-[#d0d7de] bg-white px-3 py-2 text-sm text-[#1f2328] focus:border-[#0969da] focus:outline-none focus:ring-2 focus:ring-[#0969da]/20"
+            />
+          </div>
+
+          <div class="hidden" aria-hidden="true">
+            <label for={gotchaId}>Ne pas remplir ce champ</label>
+            <input id={gotchaId} name="_gotcha" type="text" tabindex="-1" autocomplete="off" />
+          </div>
+
+          <div class="space-y-2">
+            <p id={recaptchaLabelId} class="text-sm font-medium text-[#1f2328]">
+              Vérification anti-spam
+            </p>
+            <div
+              class="g-recaptcha"
+              data-sitekey={recaptchaSiteKey}
+              aria-labelledby={recaptchaLabelId}
+            />
+          </div>
+
+          <button
+            type="submit"
+            class="inline-flex items-center rounded-md border border-[#0969da] bg-[#0969da] px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-[#0550ae] focus:outline-none focus:ring-2 focus:ring-[#0969da]/40"
+          >
+            Envoyer le message
+          </button>
+          <p
+            id={`${headingId}-status`}
+            data-contact-status
+            role="status"
+            aria-live="polite"
+            hidden
+            class="rounded-md border border-[#d0d7de] bg-[#f6f8fa] p-3 text-sm text-[#57606a]"
           />
-        </div>
-
-        <div class="hidden" aria-hidden="true">
-          <label for={gotchaId}>Ne pas remplir ce champ</label>
-          <input id={gotchaId} name="_gotcha" type="text" tabindex="-1" autocomplete="off" />
-        </div>
-
-        <div class="space-y-2">
-          <p id={recaptchaLabelId} class="text-sm font-medium text-[#1f2328]">
-            Vérification anti-spam
-          </p>
-          <div
-            class="g-recaptcha"
-            data-sitekey={recaptchaSiteKey}
-            aria-labelledby={recaptchaLabelId}
-          />
-        </div>
-
-        <button
-          type="submit"
-          class="inline-flex items-center rounded-md border border-[#0969da] bg-[#0969da] px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-[#0550ae] focus:outline-none focus:ring-2 focus:ring-[#0969da]/40"
-        >
-          Envoyer le message
-        </button>
-        <p
-          id={`${headingId}-status`}
-          data-contact-status
-          role="status"
-          aria-live="polite"
-          hidden
-          class="rounded-md border border-[#d0d7de] bg-[#f6f8fa] p-3 text-sm text-[#57606a]"
-        />
         </form>
         <div class="space-y-4" data-contact-success hidden>
           <p
@@ -178,43 +178,66 @@ const recaptchaLabelId = `${headingId}-recaptcha-label`;
         role="status"
         class="rounded-md border border-[#d0d7de] bg-[#f6f8fa] p-4 text-sm text-[#57606a]"
       >
-        {
-          formspreeEndpoint
-            ? "Le formulaire est temporairement indisponible : la protection reCAPTCHA n’est pas encore configurée."
-            : "Le formulaire de contact n’est pas encore configuré. Merci de réessayer ultérieurement."
-        }
+        {formspreeEndpoint
+          ? "Le formulaire est temporairement indisponible : la protection reCAPTCHA n’est pas encore configurée."
+          : "Le formulaire de contact n’est pas encore configuré. Merci de réessayer ultérieurement."}
       </p>
     )
   }
 </section>
 
 <script>
+  type Recaptcha = { reset: (widgetId?: number) => void };
+
+  // Un jeton reCAPTCHA ne sert qu'une fois : sans réinitialisation, un nouvel essai serait refusé.
+  // Les widgets rendus automatiquement sont numérotés dans l'ordre de la page (/cv en contient deux).
+  const resetRecaptcha = (form: HTMLFormElement) => {
+    const widget = form.querySelector(".g-recaptcha");
+    if (!widget) return;
+
+    const widgetId = Array.from(document.querySelectorAll(".g-recaptcha")).indexOf(widget);
+    const { grecaptcha } = window as Window & { grecaptcha?: { enterprise?: Recaptcha } };
+    try {
+      grecaptcha?.enterprise?.reset(widgetId);
+    } catch (error) {
+      console.warn("Réinitialisation de reCAPTCHA impossible :", error);
+    }
+  };
+
   document.querySelectorAll<HTMLFormElement>("form[data-contact-form]").forEach((contactForm) => {
     const statusMessage = contactForm.querySelector<HTMLParagraphElement>("[data-contact-status]");
     const submitButton = contactForm.querySelector<HTMLButtonElement>('button[type="submit"]');
     const formSection = contactForm.closest("section");
     const intro = formSection?.querySelector<HTMLElement>("[data-contact-intro]");
-    const successMessage =
-      formSection?.querySelector<HTMLElement>("[data-contact-success]");
+    const successMessage = formSection?.querySelector<HTMLElement>("[data-contact-success]");
 
     if (!statusMessage || !submitButton || !successMessage) return;
 
     contactForm.addEventListener("submit", async (event) => {
       event.preventDefault();
-      submitButton.disabled = true;
+      const formData = new FormData(contactForm);
       statusMessage.hidden = false;
+
+      if (!formData.get("g-recaptcha-response")) {
+        statusMessage.textContent =
+          "Cochez la case de vérification anti-spam avant d’envoyer votre message.";
+        return;
+      }
+
+      submitButton.disabled = true;
       statusMessage.textContent = "Envoi en cours…";
 
       try {
         const response = await fetch(contactForm.action, {
           method: "POST",
-          body: new FormData(contactForm),
+          body: formData,
           headers: { Accept: "application/json" },
         });
 
         if (!response.ok || !response.headers.get("content-type")?.includes("application/json")) {
           statusMessage.textContent =
-            "L’envoi a été refusé. Vérifie la case reCAPTCHA et la configuration de la clé personnalisée dans Formspree, puis réessaie.";
+            "L’envoi a échoué. Vérifiez votre adresse e-mail, cochez de nouveau la case anti-spam, puis réessayez.";
+          resetRecaptcha(contactForm);
           return;
         }
 
@@ -233,7 +256,8 @@ const recaptchaLabelId = `${headingId}-recaptcha-label`;
         successText?.focus();
       } catch {
         statusMessage.textContent =
-          "Une erreur de connexion a empêché l’envoi. Vérifie ta connexion et réessaie.";
+          "Une erreur de connexion a empêché l’envoi. Vérifiez votre connexion, cochez de nouveau la case anti-spam, puis réessayez.";
+        resetRecaptcha(contactForm);
       } finally {
         submitButton.disabled = false;
       }
