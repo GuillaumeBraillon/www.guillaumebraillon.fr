@@ -16,6 +16,10 @@ export function initTablatures() {
   const textEl = document.getElementById("tab-text-content") as HTMLElement | null;
   const pdfContainerEl = document.getElementById("tab-pdf-container") as HTMLElement | null;
 
+  const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(
+    navigator.userAgent
+  );
+
   let mode: "hide" | "highlight" = "hide";
   let currentMatches: HTMLElement[] = [];
   let currentIndex = -1;
@@ -228,13 +232,11 @@ export function initTablatures() {
       if (targetLink) {
         const name = targetLink.dataset.originalName ?? targetLink.textContent ?? "";
         const extension = targetLink.dataset.extension ?? "";
-        const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(
-          navigator.userAgent
-        );
 
-        // Si c'est un PDF et qu'on est sur mobile, on ouvre directement l'onglet au lieu de la modal
+        // PDF sur mobile : on remplace la page par le document. Un window.open serait bloqué ici,
+        // car il n'est pas déclenché par un geste de l'utilisateur.
         if (extension === "pdf" && isMobile) {
-          window.open(encodePath(tabPath), "_blank");
+          window.location.replace(encodePath(tabPath));
         } else {
           openTabModal(name, tabPath, extension);
           targetLink.scrollIntoView({ behavior: "smooth", block: "center" });
@@ -358,9 +360,6 @@ export function initTablatures() {
     const name = link.dataset.originalName ?? link.textContent ?? "";
     const path = link.dataset.path ?? "";
     const extension = link.dataset.extension ?? "";
-    const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(
-      navigator.userAgent
-    );
 
     // Comportement direct pour le PDF sur mobile
     if (extension === "pdf" && isMobile) {

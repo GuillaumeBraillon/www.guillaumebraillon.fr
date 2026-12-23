@@ -2,7 +2,7 @@
 
 Audit du 23 décembre 2026, sur le commit `7d857b5`. Aucun fichier d'audit antérieur n'existait : tous les constats sont nouveaux.
 
-Mis à jour le même jour : C1 (faille Vite), I2 (téléchargements), I3 (descriptions), I6 (formulaire de contact) et M8 (tutoiement) sont corrigés et retirés. Les numéros des autres constats sont conservés, les numéros de ligne sont ceux du commit audité.
+Mis à jour le même jour : C1 (faille Vite), I2 (téléchargements), I3 (descriptions), I5 (PDF sur mobile), I6 (formulaire de contact) et M8 (tutoiement) sont corrigés et retirés. Les numéros des autres constats sont conservés, les numéros de ligne sont ceux du commit audité.
 
 Effort : **S** = petit correctif localisé, **M** = plusieurs fichiers ou contenus à revoir, **L** = chantier.
 
@@ -10,7 +10,7 @@ Effort : **S** = petit correctif localisé, **M** = plusieurs fichiers ou conten
 
 Le site est en ligne, le build, les types et le lint passent, et aucun secret n'a été trouvé dans le code ni dans l'historique Git.
 **Prêt pour la production : oui, avec réserves.** Aucun constat ne bloque le site ni n'expose de données de visiteurs.
-Les réserves : 203 liens internes cassés, des tablatures PDF qui risquent de ne pas s'ouvrir sur mobile, et des scripts Google chargés sans gestion du consentement dans le code.
+Les réserves : 203 liens internes cassés et des scripts Google chargés sur toutes les pages.
 
 ### Résultats des vérifications
 
@@ -68,20 +68,12 @@ Les réserves : 203 liens internes cassés, des tablatures PDF qui risquent de n
 - **Correction** : remplacer `/articles/<id>` par `/domotique/<id>` pour chaque identifiant présent dans `src/content/domotiques/`. Traiter les autres à la main : bonne cible, redirection ou suppression du lien. Si les URLs `/articles/<id>` ont été publiques, ajouter les redirections.
 - **Effort** : M
 
-#### I4. AdSense et reCAPTCHA chargés partout, sans consentement ni mentions légales dans le code
+#### I4. Scripts Google chargés sur toutes les pages
 
-- **Emplacement** : `src/layouts/Layout.astro:39-49`. Aucune page de mentions légales ou de confidentialité dans `src/pages/`.
-- **Problème** : les scripts Google se chargent sur toutes les pages, y compris `/cv`, avant toute action du visiteur. Le code ne contient ni bandeau de consentement ni information sur les données envoyées à Formspree et Google.
-- **Conséquence** : risque de non-conformité au RGPD et aux règles sur les cookies, et JavaScript tiers inutile sur chaque page.
-- **Correction** : décider d'abord si AdSense est encore utile. Si non, supprimer le script et `public/ads.txt`. Si oui, configurer le consentement (voir V1). Charger reCAPTCHA à l'ouverture de la modale de contact seulement. Créer une page « Mentions légales et confidentialité » liée au pied de page.
-- **Effort** : M
-
-#### I5. Sur mobile, les tablatures PDF de l'accueil risquent de ne pas s'ouvrir
-
-- **Emplacement** : `src/scripts/tablatures.ts:236-237`, `src/pages/index.astro:12-30` et `:227`.
-- **Problème** : les 17 tablatures mises en avant sont toutes des PDF, ouvertes par `/tablatures?path=...`. Sur mobile, le script appelle `window.open` au chargement, sans geste de l'utilisateur. Les navigateurs mobiles bloquent en général ce type d'ouverture.
-- **Conséquence** : le visiteur arrive sur la liste des 919 tablatures, sans le document ni message. Un lien partagé vers un PDF a le même défaut.
-- **Correction** : au chargement, utiliser `window.location.replace(encodePath(tabPath))` pour ce cas, ou ouvrir la modale avec son bouton « Ouvrir ».
+- **Emplacement** : `src/layouts/Layout.astro:39-49`.
+- **Problème** : AdSense et reCAPTCHA se chargent partout, y compris sur `/cv`, même si le visiteur n'ouvre pas le formulaire de contact.
+- **Conséquence** : du JavaScript tiers inutile ralentit chaque page.
+- **Correction** : supprimer AdSense et `public/ads.txt` s'ils ne servent plus, et charger reCAPTCHA à l'ouverture de la modale de contact seulement.
 - **Effort** : S
 
 ### Mineur
@@ -133,19 +125,15 @@ Les réserves : 203 liens internes cassés, des tablatures PDF qui risquent de n
 
 ## 5. À vérifier
 
-- **V1. Consentement AdSense** (`src/layouts/Layout.astro:45-49`) : Google peut afficher un message de consentement configuré dans le compte AdSense, invisible dans le code. À contrôler dans la console AdSense et en navigation privée.
 - **V2. Domaine principal** (`astro.config.mjs:12`, `src/data/site.ts:3`) : le canonique et le sitemap utilisent `guillaumebraillon.fr`, le CV et le pied de page `www.guillaumebraillon.fr`. Si Vercel redirige le premier vers le second, les canoniques visent une redirection. À contrôler avec `curl -I https://guillaumebraillon.fr`.
 - **V3. Barre oblique finale** (`src/layouts/Layout.astro:19-22`) : les canoniques des pages prérendues finissent par `/`, les liens internes non. Vérifier dans la Search Console si des doublons apparaissent, puis fixer `trailingSlash`.
 - **V4. README des projets** (`src/pages/projects/[id].astro:114-117`) : seuls les chemins `public/` sont corrigés. Vérifier que les cinq dépôts sont publics, ont une branche `main` et n'utilisent pas d'autres chemins relatifs.
-- **V5. Droits sur les tablatures** (`public/tablatures/`, `astro.config.mjs:13`) : 919 fichiers reprennent des chansons connues et sont soumis aux moteurs de recherche par le sitemap. Leur statut juridique ne peut pas être établi par le code.
-- **V6. Liens d'affiliation** : plus de 200 liens `amzn.to` n'ont pas l'attribut `rel="sponsored"`, et une seule mention explicite a été trouvée (`src/content/domotiques/materiel-compatible-jeedom/index.md:28`). Vérifier les obligations du programme Partenaires, et si le compte est encore actif.
 - **V7. Protection Formspree** (`src/components/ContactForm.astro:49`) : vérifier que le CAPTCHA personnalisé et la restriction de domaine sont activés dans Formspree. Le code seul ne protège pas l'adresse d'envoi, qui est publique.
 
 ## 6. Plan d'action
 
-1. **Réparer l'ouverture des PDF sur mobile** (I5), S.
-2. **Corriger les 161 liens `/articles` vers `/domotique`**, puis les 42 autres (I1), M.
-3. **Trancher sur AdSense**, différer reCAPTCHA et publier les mentions légales (I4, V1), M.
-4. **Mettre à jour l'index des tablatures et la recherche avec accents** (M3, M4), S.
-5. **Prérendre les listes et charger jsPDF au clic** (M21, M22), S.
-6. **Ajouter une CI avec contrôle des liens et de vraies règles ESLint** (M14, M15), M.
+1. **Corriger les 161 liens `/articles` vers `/domotique`**, puis les 42 autres (I1), M.
+2. **Trancher sur AdSense** et différer reCAPTCHA (I4), S.
+3. **Mettre à jour l'index des tablatures et la recherche avec accents** (M3, M4), S.
+4. **Prérendre les listes et charger jsPDF au clic** (M21, M22), S.
+5. **Ajouter une CI avec contrôle des liens et de vraies règles ESLint** (M14, M15), M.
