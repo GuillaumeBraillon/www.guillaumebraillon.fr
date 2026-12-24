@@ -20,6 +20,83 @@
   ],
   "redirects": [
     {
+      "source": "/contact/",
+      "destination": "https://guillaumebraillon.fr/cv",
+      "permanent": true,
+      "has": [
+        {
+          "type": "host",
+          "value": "domotique.guillaumebraillon.fr"
+        }
+      ]
+    },
+    {
+      "source": "/contact",
+      "destination": "https://guillaumebraillon.fr/cv",
+      "permanent": true,
+      "has": [
+        {
+          "type": "host",
+          "value": "domotique.guillaumebraillon.fr"
+        }
+      ]
+    },
+    {
+      "source": "/configuration-jeedom/",
+      "destination": "https://guillaumebraillon.fr/domotique/jeedom-installation-et-configuration-de-jeedom-paw-interface",
+      "permanent": true,
+      "has": [
+        {
+          "type": "host",
+          "value": "domotique.guillaumebraillon.fr"
+        }
+      ]
+    },
+    {
+      "source": "/configuration-jeedom",
+      "destination": "https://guillaumebraillon.fr/domotique/jeedom-installation-et-configuration-de-jeedom-paw-interface",
+      "permanent": true,
+      "has": [
+        {
+          "type": "host",
+          "value": "domotique.guillaumebraillon.fr"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "destination": "https://guillaumebraillon.fr/domotique",
+      "permanent": true,
+      "has": [
+        {
+          "type": "host",
+          "value": "domotique.guillaumebraillon.fr"
+        }
+      ]
+    },
+    {
+      "source": "/sujet/tutoriels/",
+      "destination": "https://guillaumebraillon.fr/domotique",
+      "permanent": true,
+      "has": [
+        {
+          "type": "host",
+          "value": "domotique.guillaumebraillon.fr"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "destination": "https://guillaumebraillon.fr/$1",
+      "permanent": true,
+      "has": [
+        {
+          "type": "host",
+          "value": "domotique.guillaumebraillon.fr"
+        }
+      ]
+    },
+    {
       "source": "/musique/",
       "destination": "/articles",
       "permanent": true
@@ -1040,50 +1117,6 @@
       "permanent": true
     },
     {
-      "source": "/contact/",
-      "destination": "https://guillaumebraillon.fr/cv",
-      "permanent": true,
-      "has": [
-        {
-          "type": "host",
-          "value": "domotique.guillaumebraillon.fr"
-        }
-      ]
-    },
-    {
-      "source": "/contact",
-      "destination": "https://guillaumebraillon.fr/cv",
-      "permanent": true,
-      "has": [
-        {
-          "type": "host",
-          "value": "domotique.guillaumebraillon.fr"
-        }
-      ]
-    },
-    {
-      "source": "/configuration-jeedom/",
-      "destination": "https://guillaumebraillon.fr/domotique/jeedom-installation-et-configuration-de-jeedom-paw-interface",
-      "permanent": true,
-      "has": [
-        {
-          "type": "host",
-          "value": "domotique.guillaumebraillon.fr"
-        }
-      ]
-    },
-    {
-      "source": "/configuration-jeedom",
-      "destination": "https://guillaumebraillon.fr/domotique/jeedom-installation-et-configuration-de-jeedom-paw-interface",
-      "permanent": true,
-      "has": [
-        {
-          "type": "host",
-          "value": "domotique.guillaumebraillon.fr"
-        }
-      ]
-    },
-    {
       "source": "/zone-aspirateur-robot-dans-jeedom/",
       "destination": "/domotique/zone-aspirateur-robot-dans-jeedom",
       "permanent": true
@@ -1092,28 +1125,6 @@
       "source": "/zone-aspirateur-robot-dans-jeedom",
       "destination": "/domotique/zone-aspirateur-robot-dans-jeedom",
       "permanent": true
-    },
-    {
-      "source": "/",
-      "destination": "https://guillaumebraillon.fr/domotique",
-      "permanent": true,
-      "has": [
-        {
-          "type": "host",
-          "value": "domotique.guillaumebraillon.fr"
-        }
-      ]
-    },
-    {
-      "source": "/sujet/tutoriels/",
-      "destination": "https://guillaumebraillon.fr/domotique",
-      "permanent": true,
-      "has": [
-        {
-          "type": "host",
-          "value": "domotique.guillaumebraillon.fr"
-        }
-      ]
     }
   ]
 }

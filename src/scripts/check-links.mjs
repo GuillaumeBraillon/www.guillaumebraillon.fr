@@ -35,7 +35,8 @@ const onDemandRoutes = routes
   .map(({ src }) => new RegExp(src));
 
 const { redirects } = JSON.parse(fs.readFileSync(path.join(root, "vercel.json"), "utf8"));
-const redirectSources = new Set(redirects.map(({ source }) => source));
+// Les règles avec `has` ne valent que pour l’ancien sous-domaine, pas pour les liens du site.
+const redirectSources = new Set(redirects.filter(({ has }) => !has).map(({ source }) => source));
 
 const pageExists = (pathname) =>
   files.has(pathname) ||
@@ -84,7 +85,9 @@ for (const page of pages) {
   }
 }
 
+// Une destination avec `$1` reprend le chemin demandé : elle n’est pas vérifiable ici.
 const deadRedirects = redirects
+  .filter(({ destination }) => !destination.includes("$"))
   .map(({ source, destination }) => ({
     source,
     target: internalPath(destination, "https://guillaumebraillon.fr/"),
