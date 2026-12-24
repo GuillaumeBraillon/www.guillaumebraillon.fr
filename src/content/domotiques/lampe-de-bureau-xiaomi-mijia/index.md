@@ -114,7 +114,7 @@ Au niveau des **valeurs** de la **luminosité**, je mets un **minimum** de **«�
 
 Pour le **widget**, je crée un **widget On /Off** avec les images suivantes.
 
-Et pour le même prix, je vous **partage** le fichier **PSD** pour **Photoshop** : Widget Yeelight Bureau.
+Et pour le même prix, je vous **partage** le fichier **PSD** pour **Photoshop** : [Widget Yeelight Bureau](/partages/Widget-Yeelight-Bureau.psd).
 
 ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-bureau-xiaomi-mijia/lampe-bureau-4) ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/lampe-de-bureau-xiaomi-mijia/lampe-bureau-3)
 

@@ -47,7 +47,7 @@ Il y a un délai entre deux détections qui n’est pas de quelques secondes, ma
 
 Si par exemple vous mettez en place un allumage de 15 secondes sur détection de mouvement, vous allez vous retrouvez dans le noir pendant 45 secondes. La minute est comptée à partir de l’allumage et non après les 15 secondes.
 
-Voila une petite vidéo pour vous montrer la réactivité et le délai du détecteur de mouvements. Les 2 lampes s’allument en même temps. Celle du haut reste allumée 2 secondes et celle du bas 12 secondes. Pourtant, elles se rallument en même temps au bout d’une minute…
+J’ai fait le test avec 2 lampes qui s’allument en même temps. La première reste allumée 2 secondes et la seconde 12 secondes. Pourtant, elles se rallument en même temps au bout d’une minute…
 
 ### Configuration dans l’application Mi-Home
 

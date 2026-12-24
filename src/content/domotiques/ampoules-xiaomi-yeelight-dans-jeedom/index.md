@@ -121,7 +121,7 @@ Au niveau des **valeurs** de la **luminosité**, je mets un **minimum** de **«�
 
 Pour le **widget**, je crée un **widget On /Off** avec les images suivantes. Je ne **gère** que l’état On /off et **pas** la **couleur** de l’ampoule :
 
-Et pour le même prix, je vous **partage** le fichier **PSD** pour **Photoshop** : Widget Yeelight RGB.
+Et pour le même prix, je vous **partage** le fichier **PSD** pour **Photoshop** : [Widget Yeelight RGB](/partages/Widget-Yeelight-RGB.psd).
 
 ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/ampoules-xiaomi-yeelight-dans-jeedom/yeelight-7) ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/ampoules-xiaomi-yeelight-dans-jeedom/yeelight-6)
 
