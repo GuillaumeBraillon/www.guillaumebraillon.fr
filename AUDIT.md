@@ -91,12 +91,10 @@ Il ne reste que des constats mineurs.
 
 #### Performance et sécurité
 
-| #   | Emplacement                                               | Problème et conséquence                                                                                      | Correction                                                                                                                    | Effort |
-| --- | --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------- | ------ |
-| M23 | `public/og-default.png`, `src/layouts/Layout.astro:59-60` | Image de partage de 808 Ko, déclarée en 1200 × 630 alors qu'elle fait 1424 × 752.                            | Recadrer et compresser l'image.                                                                                               | S      |
-| M24 | `vercel.json`                                             | Aucun en-tête de sécurité n'est configuré : le site peut être affiché dans une `iframe` tierce.              | Ajouter `X-Content-Type-Options`, `Referrer-Policy` et `Content-Security-Policy: frame-ancestors 'self'`.                     | S      |
-| M25 | `package-lock.json`                                       | Après `npm audit fix`, il reste 11 vulnérabilités (6 élevées, 5 modérées), surtout dans des outils de build. | Suivre les versions, et évaluer `@astrojs/vercel` 12 à part. Ne pas utiliser `--force`, qui propose un retour à la version 8. | M      |
-| M26 | `public/partages/`                                        | 68 Mo déployés, presque entièrement sans lien depuis le site.                                                | Trier : lier ce qui est utile, retirer le reste.                                                                              | M      |
+| #   | Emplacement         | Problème et conséquence                                                                                      | Correction                                                                                                                    | Effort |
+| --- | ------------------- | ------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------- | ------ |
+| M25 | `package-lock.json` | Après `npm audit fix`, il reste 11 vulnérabilités (6 élevées, 5 modérées), surtout dans des outils de build. | Suivre les versions, et évaluer `@astrojs/vercel` 12 à part. Ne pas utiliser `--force`, qui propose un retour à la version 8. | M      |
+| M26 | `public/partages/`  | 68 Mo déployés, presque entièrement sans lien depuis le site.                                                | Trier : lier ce qui est utile, retirer le reste.                                                                              | M      |
 
 ## 5. À vérifier
 

@@ -134,7 +134,7 @@ Locales uniquement, pour `cv-pdf` : `CV_EMAIL`, `CV_TELEPHONE` (mêmes règles d
 ## Déploiement (Vercel)
 
 - Tout push sur `main` déploie la production : demander l'accord avant chaque `git push`.
-- `vercel.json` contient les redirections permanentes des anciennes URLs WordPress ; en ajouter une si une URL publique change.
+- `vercel.json` contient les redirections permanentes des anciennes URLs WordPress ; en ajouter une si une URL publique change. Il définit aussi les en-têtes de sécurité : `frame-ancestors 'self'` empêche l'affichage du site dans une `iframe` tierce.
 
 ## Git
 
