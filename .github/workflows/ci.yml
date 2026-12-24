@@ -28,7 +28,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@v7
         with:
-          node-version-file: .nvmrc
+          node-version: 22
           cache: npm
       - run: npm ci
       # `check` passe en premier : il génère les types d’Astro dont `tsc` et `lint` ont besoin.
