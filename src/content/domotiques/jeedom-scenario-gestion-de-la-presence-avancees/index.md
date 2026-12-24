@@ -129,15 +129,15 @@ Ils peuvent être plus ou moins long en fonction de ce que vous voulez automatis
 
 _Certains scénarios sont spécifique à un membre et d’autres sont commun à toute la famille._
 
-- [**\[Présent Membre\]**](#présent-membre) : C’est le scénario qui détermine la **présence ou non d’un membre** de la famille.
+- [**\[Présent Membre\]**](#scénario--présent-membre) : C’est le scénario qui détermine la **présence ou non d’un membre** de la famille.
   - _Il est déclenché par un appareil bluetooth (Bracelet, NUT, iTag…)._
-- [**\[Absent Membre\]**](#absent-membre) :  C’est le scénario qui **valide l’absence d’un membre** de la famille. Il va faire la **triple vérification d’absence** (Bluetooth, Wifi et Géolocalisation).
-  - _Il est déclenché par le scénario [**\[Présent Membre\]**](#présent-membre)._
-- [**\[Géolocalisation Membre\]**](#géolocalisation-membre) : Ce scénario permet d’informer Jeedom qu’un **membre** est en **approche**, mais pas encore présent et donc d’automatiser des scènes.
+- [**\[Absent Membre\]**](#scénario--absent-membre) :  C’est le scénario qui **valide l’absence d’un membre** de la famille. Il va faire la **triple vérification d’absence** (Bluetooth, Wifi et Géolocalisation).
+  - _Il est déclenché par le scénario [**\[Présent Membre\]**](#scénario--présent-membre)._
+- [**\[Géolocalisation Membre\]**](#scénario-géolocalisationmembre) : Ce scénario permet d’informer Jeedom qu’un **membre** est en **approche**, mais pas encore présent et donc d’automatiser des scènes.
   - _Ouvrir la porte du garage, allumer les lumières extérieures, prévenir par TTS de l’arrivé d’une personne s’il y a déjà quelqu’un à la maison…_
-- **[\[Scène Membre\]](#scène-membre)** : C’est le scénario qui va permettre l’automatisation de **scènes spécifiques pour un membre**.
+- **[\[Scène Membre\]](#scénario-scène-membre)** : C’est le scénario qui va permettre l’automatisation de **scènes spécifiques pour un membre**.
   - _Allumer la lumière du bureau, seulement lorsque c’est Membre X qui rentre…_
-- [**\[Scène Famille\]**](#scène-famille) : Ce scénario à la même fonction d’automatisation de scènes que le scénario précédent, mais il est **commun à tous les membres**.
+- [**\[Scène Famille\]**](#scénario--scènefamille) : Ce scénario à la même fonction d’automatisation de scènes que le scénario précédent, mais il est **commun à tous les membres**.
   - _Activer et désactiver l’alarme, éteindre les lumières et la musique, lorsqu’il n’y a plus personne à la maison…_
 
 Tout au long de l’article, il faudra remplacer **« Membre »**, **« Membre1 »**, **« Membre2 »** par le nom des membre de votre famille, animaux y compris 🙂
@@ -154,7 +154,7 @@ Le scénario est **déclenché** par la **présence** ou **l’absence** d’un 
 
 **L’état** des appareils bluetooth étant **vérifié** à **intervalles** réguliers, il faut bien **cocher** l’option de **« Non exécution pour cause de répétition »** sur le **premier** **SI** du scénario, cercle rouge à gauche de la commande, afin de **lancer** le scénario, **seulement** sur le **changement** d’état.
 
-_Ce scénario est volontairement court pour qu’il s’exécute rapidement afin de déterminer au plus vite la présence d’une personne via un virtuel, ou de lancer le scénario de vérification d’absence [**\[Absent Membre\]**](#absent-membre) qui lui, est plus long, mais qui demande moins de réactivité._
+_Ce scénario est volontairement court pour qu’il s’exécute rapidement afin de déterminer au plus vite la présence d’une personne via un virtuel, ou de lancer le scénario de vérification d’absence [**\[Absent Membre\]**](#scénario--absent-membre) qui lui, est plus long, mais qui demande moins de réactivité._
 
 **SI #\[Membres\]\[Mi-Band Membre\]\[Present\]# == 1 ALORS**
 
@@ -172,15 +172,15 @@ Si l’appareil **bluetooth** est détecté comme **présent**, alors on rentr
 
 **message : Membre présent à formattime(#time#). (#\[Membres\]\[Géolocalisation Membre\]\[Distance Maison\]# m).**
 
-Le virtuel binaire **« Etat / présent(1) / absent(0) «**   appelé **[\[Virtuel Présence Membre\]](#virtuel-virtuel-presence-membre)** permet de connaitre l’état de présence du membre.
+Le virtuel binaire **« Etat / présent(1) / absent(0) «**   appelé **[\[Virtuel Présence Membre\]](#virtuel--virtuel-présence-membre)** permet de connaitre l’état de présence du membre.
 
-Si le virtuel  **[\[Virtuel Présence Membre\]](#virtuel-virtuel-presence-membre)** est à 0 (absent), alors on modifie l’état du virtuel pour indiquer que le membre est à nouveau présent (1).
+Si le virtuel  **[\[Virtuel Présence Membre\]](#virtuel--virtuel-présence-membre)** est à 0 (absent), alors on modifie l’état du virtuel pour indiquer que le membre est à nouveau présent (1).
 
-Le changement d’état du virtuel **[\[Virtuel Présence Membre\]](#virtuel-virtuel-presence-membre)** va déclencher le scénarios **[\[Scène Membre\]](#scène-membre)**.
+Le changement d’état du virtuel **[\[Virtuel Présence Membre\]](#virtuel--virtuel-présence-membre)** va déclencher le scénarios **[\[Scène Membre\]](#scénario-scène-membre)**.
 
 Ce test permet d’éviter les erreurs en cas de perte momentanée du signal du bracelet, malgré que le membre soit toujours dans le logement, mais hors de porté de l’antenne bluetooth.
 
-On enregistre l’heure dans une variable qui sera visible dans le virtuel **[\[Virtuel Présence Membre\]](#virtuel-virtuel-presence-membre)** et on envoi un message dans le centre de message de Jeedom (**Membre présent à 18h58. (20 m).**), c’est utile pour le débogage.
+On enregistre l’heure dans une variable qui sera visible dans le virtuel **[\[Virtuel Présence Membre\]](#virtuel--virtuel-présence-membre)** et on envoi un message dans le centre de message de Jeedom (**Membre présent à 18h58. (20 m).**), c’est utile pour le débogage.
 
 **SINON**
 
@@ -196,7 +196,7 @@ Le virtuel indique que le membre est déjà présent, il y a donc eu une perte d
 
 **scenario : #\[Membres\]\[Géolocalisation & Présence\]\[Absent Membre\]# Action : start**
 
-Si le scénario est déclenché par l’absence du bracelet Mi band (0), alors on lance le scénario [**\[Absent Membre\]**](#absent-membre) qui va faire la triple vérification avant de passer le virtuel à absent.
+Si le scénario est déclenché par l’absence du bracelet Mi band (0), alors on lance le scénario [**\[Absent Membre\]**](#scénario--absent-membre) qui va faire la triple vérification avant de passer le virtuel à absent.
 
 La variable **« NbAbsMembre »** est mise à 0, elle sera utile dans le scénario d’absence.
 
@@ -206,21 +206,21 @@ La variable **« NbAbsMembre »** est mise à 0, elle sera utile dans le scén
 
 Le scénario sur l’image et un peu différent de celui de l’article.
 
-Le scénario est **déclenché** par le **scénario** précédent **[\[Présent Membre\]](#présent-membre),** ou par **lui même.** On ne met rien dans l’événement déclencheur.
+Le scénario est **déclenché** par le **scénario** précédent **[\[Présent Membre\]](#scénario--présent-membre),** ou par **lui même.** On ne met rien dans l’événement déclencheur.
 
-Ce scénario va faire les différentes **vérifications** nécessaires pour **valider** **l’absence** d’un membre et une fois cette absence **confirmée**, le virtuel **[\[Virtuel Présence Membre\]](#virtuel-virtuel-presence-membre)** passera à absent.
+Ce scénario va faire les différentes **vérifications** nécessaires pour **valider** **l’absence** d’un membre et une fois cette absence **confirmée**, le virtuel **[\[Virtuel Présence Membre\]](#virtuel--virtuel-présence-membre)** passera à absent.
 
 **SI #\[Membres\]\[Virtuel Présence Membre\]\[Etat\]# == 1 ALORS**
 
 **log : Membre est identifié comme présent.**
 
-Le but de ce scénario est de passer l’état du virtuel **[\[Virtuel Présence Membre\]](#virtuel-virtuel-presence-membre)** de présent, à absent. Donc, on vérifie si le membre est absent ou présent.
+Le but de ce scénario est de passer l’état du virtuel **[\[Virtuel Présence Membre\]](#virtuel--virtuel-présence-membre)** de présent, à absent. Donc, on vérifie si le membre est absent ou présent.
 
 **SI #\[Membres\]\[Mi-Band Membre\]\[Present\]# == 0 ALORS**
 
 **log : Absence confirmé par Miband.**
 
-Même si la vérification de l’absence du bracelet à déjà été faite dans le scénario [**\[Présent Membre\]**](#présent-membre), on refait le test, car le scénario peut s’auto-provoquer.
+Même si la vérification de l’absence du bracelet à déjà été faite dans le scénario [**\[Présent Membre\]**](#scénario--présent-membre), on refait le test, car le scénario peut s’auto-provoquer.
 
 **SI #\[Hardware\]\[Téléphone Membre\]\[Statut\]# == 0 ALORS**
 
@@ -240,11 +240,11 @@ Voila le deuxième test de présence, le wifi du téléphone. Mais Il arrive que
 
 **Action : remove_inat**
 
-Pour finir,nous avons le troisième test de présence, la géolocalisation. On ne fait pas directement un test sur la distance, on utilise simplement l’état du virtuel **[\[Virtuel Présence Membre\]](#virtuel-virtuel-presence-membre)\*\***,** mais cette fois, avec l’état **\[EtatGeo\]** qui est mise à jour grâce au scénario [**\[Géolocalisation Membre\]**](#géolocalisation-membre)**.\*\* L’état de la géolocalisation est réglé sur 150 mètres pour passer d’un état Proche (1) à un état Loin (0).
+Pour finir,nous avons le troisième test de présence, la géolocalisation. On ne fait pas directement un test sur la distance, on utilise simplement l’état du virtuel **[\[Virtuel Présence Membre\]](#virtuel--virtuel-présence-membre)\*\***,** mais cette fois, avec l’état **\[EtatGeo\]** qui est mise à jour grâce au scénario [**\[Géolocalisation Membre\]**](#scénario-géolocalisationmembre)**.\*\* L’état de la géolocalisation est réglé sur 150 mètres pour passer d’un état Proche (1) à un état Loin (0).
 
-Si l’état de la géolocalisation est à 0, alors le membre est vraiment absent. On passe donc le virtuel **[\[Virtuel Présence Membre\]](#virtuel-virtuel-presence-membre)** à absent.
+Si l’état de la géolocalisation est à 0, alors le membre est vraiment absent. On passe donc le virtuel **[\[Virtuel Présence Membre\]](#virtuel--virtuel-présence-membre)** à absent.
 
-Comme précédemment, on enregistre l’heure dans une variable qui sera visible dans le virtuel **[\[Virtuel Présence Membre\]](#virtuel-virtuel-presence-membre)** et on envoie un message dans le centre de message de Jeedom (**Membre absent à 18h27. (310 m).**) pour le débogage.
+Comme précédemment, on enregistre l’heure dans une variable qui sera visible dans le virtuel **[\[Virtuel Présence Membre\]](#virtuel--virtuel-présence-membre)** et on envoie un message dans le centre de message de Jeedom (**Membre absent à 18h27. (310 m).**) pour le débogage.
 
 Le remove_inat permet de supprimer les taches programmées du scénario.
 
@@ -260,7 +260,7 @@ Il peut arriver parfois qu’on reste à moins de 150 mètres de la maison et do
 
 **SI variable(NbAbsMembre) < 5 ALORS**
 
-C’est la variable que nous avions mise à 0 dans le scénario [**\[Présent Membre\]**](#présent-membre) qui va nous permettre de savoir combien de fois on a vérifié la géolocalisation. Si c’est moins de 5 fois, on continue.
+C’est la variable que nous avions mise à 0 dans le scénario [**\[Présent Membre\]**](#scénario--présent-membre) qui va nous permettre de savoir combien de fois on a vérifié la géolocalisation. Si c’est moins de 5 fois, on continue.
 
 **DANS 1 (MIN)**
 
@@ -316,7 +316,7 @@ Dans le cas ou le bluetooth indique présent, on arrête les vérifications, car
 
 **log : Membre déjà identifié comme absent.**
 
-Théoriquement, on ne devrait jamais arriver ici, car le scénario déclencheur [**\[Présent Membre\]**](#présent-membre) vérifie aussi l’état du virtuel **[\[Virtuel Présence Membre\]](#virtuel-virtuel-presence-membre),** avant de provoquer ce scénario.
+Théoriquement, on ne devrait jamais arriver ici, car le scénario déclencheur [**\[Présent Membre\]**](#scénario--présent-membre) vérifie aussi l’état du virtuel **[\[Virtuel Présence Membre\]](#virtuel--virtuel-présence-membre),** avant de provoquer ce scénario.
 
 ### Scénario : **\[\*\***Géolocalisation\*\* **Membre\]**
 
@@ -336,7 +336,7 @@ Ce scénario peut être assez court si on veut seulement changer l’état d’u
 
 **Action : #\[Membres\]\[Virtuel Présence Membre\]\[Proche\]#**
 
-Si le membre est à une distance d’au moins 150 mètres, alors on modifie l’état **\[EtatGeo\]** du virtuel **[\[Virtuel Présence Membre\]](#virtuel-virtuel-presence-membre)** à **\[Proche\].** Cette action ne provoquera pas de scénario dans notre exemple, car les actions à effectuer lors de l’approche d’un membre seront directement exécutées dans ce même scénario. Mais il est possible de déporter ces actions dans un scénario spécifique.
+Si le membre est à une distance d’au moins 150 mètres, alors on modifie l’état **\[EtatGeo\]** du virtuel **[\[Virtuel Présence Membre\]](#virtuel--virtuel-présence-membre)** à **\[Proche\].** Cette action ne provoquera pas de scénario dans notre exemple, car les actions à effectuer lors de l’approche d’un membre seront directement exécutées dans ce même scénario. Mais il est possible de déporter ces actions dans un scénario spécifique.
 
 **SI #\[Appartement\]\[Modes Maison\]\[Mode\]# == « Alarme » ALORS**
 
@@ -358,7 +358,7 @@ Le but est que l’alarme ne sonne pas, si elle ne se désactive pas automatique
 Si le membre X est absent et que le membre Y est présent, alors on fait une annonce TTS pour annoncer l’arrivée du membre X.
 ```
 
-On peut ajouter plusieurs actions ou fonctions au scénario suivent ses besoins. Dans le cas d’un grand nombre d’actions, je vous conseille d’utiliser un scénario dédié, provoqué par le changement d’état **\[EtatGeo\]** du virtuel **[\[Virtuel Présence Membre\]](#virtuel-virtuel-presence-membre)**.
+On peut ajouter plusieurs actions ou fonctions au scénario suivent ses besoins. Dans le cas d’un grand nombre d’actions, je vous conseille d’utiliser un scénario dédié, provoqué par le changement d’état **\[EtatGeo\]** du virtuel **[\[Virtuel Présence Membre\]](#virtuel--virtuel-présence-membre)**.
 
 **SINON**
 
@@ -366,15 +366,15 @@ On peut ajouter plusieurs actions ou fonctions au scénario suivent ses besoins.
 
 **Action : #\[Membres\]\[Virtuel Présence Membre\]\[Loin\]#**
 
-Si le membre est à une distance de plus de 150 mètres, alors on modifie l’état **\[EtatGeo\]** du virtuel **[\[Virtuel Présence Membre\]](#virtuel-virtuel-presence-membre)** à **\[Loin\]\*\***.\*\* Cette action ne provoquera pas de scénario, mais sera utilisable dans différents autres scénarios.
+Si le membre est à une distance de plus de 150 mètres, alors on modifie l’état **\[EtatGeo\]** du virtuel **[\[Virtuel Présence Membre\]](#virtuel--virtuel-présence-membre)** à **\[Loin\]\*\***.\*\* Cette action ne provoquera pas de scénario, mais sera utilisable dans différents autres scénarios.
 
 ### Scénario : **\[\*\***Scène Membre\]\*\*
 
 ![Gestion de la présence avancées](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-gestion-de-la-presence-avancees/scenario-presence-5)
 
-Ce scénario permet de lancer des actions personnalisées lors de la présence, ou de l’absence, d’un membre. Pour les actions communes à tout les membres, on utilisera le scénario [**\[Scène Famille\]**](#scène-famille).
+Ce scénario permet de lancer des actions personnalisées lors de la présence, ou de l’absence, d’un membre. Pour les actions communes à tout les membres, on utilisera le scénario [**\[Scène Famille\]**](#scénario--scènefamille).
 
-Le scénario est déclenché par le changement d’état, présent ou absent, du virtuel **[\[Virtuel Présence Membre\]](#virtuel-virtuel-presence-membre)\*\***.\*\*
+Le scénario est déclenché par le changement d’état, présent ou absent, du virtuel **[\[Virtuel Présence Membre\]](#virtuel--virtuel-présence-membre)\*\***.\*\*
 
 **SI #\[Membres\]\[Virtuel Présence Membre\]\[Etat\]# == 0 ALORS**
 
@@ -394,7 +394,7 @@ Si le membre est absent, alors on Log son état, avant de lancer les actions à 
 
 **log : Membre Y est toujours présent.**
 
-Dans un premier temps, on vérifie la présence, ou non, d’un autre membre dans le logement. Dans cet exemple, s’il n’y a personne, on lance le scénario [**\[Scène Famille\].**](#scène-famille) Sinon on ne fait rien**.** Libre à vous d’ajouter les actions en fonction de vos besoins.
+Dans un premier temps, on vérifie la présence, ou non, d’un autre membre dans le logement. Dans cet exemple, s’il n’y a personne, on lance le scénario [**\[Scène Famille\].**](#scénario--scènefamille) Sinon on ne fait rien**.** Libre à vous d’ajouter les actions en fonction de vos besoins.
 
 **SINON**
 
@@ -416,7 +416,7 @@ Si le membre est présent, alors on Log son état, avant de lancer les actions �
 
 **log : Membre Y est déjà présent.**
 
-Comme lors de l’absence, on vérifie la présence, ou non, d’un autre membre dans le logement. Dans cet exemple, s’il n’y a personne, on lance le scénario [**\[Scène Famille\]**](#scène-famille) en mode synchrone, pour que la, ou les actions suivantes, ne soient lancées que lorsque le scénario [**\[Scène Famille\]**](#scène-famille) aura été complètement exécuté. Ensuite, on lance l’action, en l’occurrence la musique sur Google Home. Par contre, s’il y a un autre membre dans le logement, on ne fait rien**.** Libre à vous d’ajouter les actions en fonction de vos besoins.
+Comme lors de l’absence, on vérifie la présence, ou non, d’un autre membre dans le logement. Dans cet exemple, s’il n’y a personne, on lance le scénario [**\[Scène Famille\]**](#scénario--scènefamille) en mode synchrone, pour que la, ou les actions suivantes, ne soient lancées que lorsque le scénario [**\[Scène Famille\]**](#scénario--scènefamille) aura été complètement exécuté. Ensuite, on lance l’action, en l’occurrence la musique sur Google Home. Par contre, s’il y a un autre membre dans le logement, on ne fait rien**.** Libre à vous d’ajouter les actions en fonction de vos besoins.
 
 **SI #\[Appartement\]\[Virtuel Lampe de Bureau\]\[Etat\]# == 0 ALORS**
 
@@ -432,7 +432,7 @@ Pour ce dernier exemple, on ne vérifie pas la présence d’un autre membre. L�
 
 Ce scénario permet de lancer des actions en fonction de la présence, ou de l’absence, de tous les membres.
 
-_Pour les actions spécifiques à un membre, on utilisera les scénarios **[\[Scène Membre\]](#scène-membre)** qui déclencheront ce scénario**.**_
+_Pour les actions spécifiques à un membre, on utilisera les scénarios **[\[Scène Membre\]](#scénario-scène-membre)** qui déclencheront ce scénario**.**_
 
 **SI #\[Membres\]\[Virtuel Présence Membre X\]\[Etat\]# == 0 ET #\[Membres\]\[Virtuel Présence Membre Y\]\[Etat\]# == 0 ALORS**
 
@@ -607,11 +607,11 @@ Vous avez vu tout au long des scénarios que le virtuel **\[Virtuel Présence Me
   - **Valeur :** #\[Membres\]\[Géolocalisation Membre\]\[Distance Maison\]#.
   - **Unité :** m.
   - **Paramètres :** Afficher.
-- **Présent à :** Cette commande est utile pour **l’affichage de l’heure de présence du membre**. La valeur est fournie par une **variable** mise à jour dans le **scénario** [**\[Présent Membre\]**](#présent-membre) .
+- **Présent à :** Cette commande est utile pour **l’affichage de l’heure de présence du membre**. La valeur est fournie par une **variable** mise à jour dans le **scénario** [**\[Présent Membre\]**](#scénario--présent-membre) .
   - **Sous-type :** Info / Autre.
   - **Valeur :** variable(PresentMembre).
   - **Paramètres :** Afficher.
-- **Absent à :** Cette commande est utile pour **l’affichage de l’heure d’absence du membre**. La valeur est fournie par une **variable** mise à jour dans le **scénario** [**\[Absent Membre\]**](#absent-membre).
+- **Absent à :** Cette commande est utile pour **l’affichage de l’heure d’absence du membre**. La valeur est fournie par une **variable** mise à jour dans le **scénario** [**\[Absent Membre\]**](#scénario--absent-membre).
   - **Sous-type :** Info / Autre.
   - **Valeur :** variable(AbsentMembre).
   - **Paramètres :** Afficher.
@@ -624,7 +624,7 @@ Vous avez vu tout au long des scénarios que le virtuel **\[Virtuel Présence Me
   - **Valeur :** #\[Membres\]\[Adresses Membre\]\[Ville\]#.
   - **Paramètres :** Afficher.
 
-Je **n’affiche** pas ce **virtuel** en permanence sur mon **Design**, mais seulement lorsque je **survole** avec la **souris** le virtuel [**\[Virtuel Famille\]**](#virtuel-virtuel-famille) grâce à la **fonction Zone** du mode design :
+Je **n’affiche** pas ce **virtuel** en permanence sur mon **Design**, mais seulement lorsque je **survole** avec la **souris** le virtuel [**\[Virtuel Famille\]**](#virtuel--virtuel-famille) grâce à la **fonction Zone** du mode design :
 
 - **Clique droit.**
 - **Ajouter un zone**.

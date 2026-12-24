@@ -28,7 +28,7 @@ Il n'y a aucun test automatisé : la vérification passe par `npm run fix`, `npm
 
 La CI (`.github/workflows/ci.yml`) lance `check`, `tsc`, `lint`, `build` et `check-links` à chaque push sur `main`. Elle ne bloque pas le déploiement Vercel, qui part en parallèle.
 
-- Node ≥ 22.12 (`.nvmrc` local : 22). Node 22 retire nativement les types TypeScript : les scripts `.ts` de `src/scripts/` se lancent avec `node` et leurs imports locaux doivent garder l'extension `.ts`.
+- Node ≥ 22.12 (`.nvmrc` : 22). Node 22 retire nativement les types TypeScript : les scripts `.ts` de `src/scripts/` se lancent avec `node` et leurs imports locaux doivent garder l'extension `.ts`.
 - `npm run preview` ne fonctionne pas avec l'adaptateur Vercel (le serveur s'arrête au démarrage).
 - L'utilisateur lance lui-même son serveur de dev. Astro 7 n'accepte qu'un seul serveur de dev par projet et le détache en démon hors terminal interactif : utiliser `npx astro dev status|logs|stop` au lieu d'en lancer un second.
 - Après une modification de schéma ou de frontmatter non prise en compte, redémarrer le serveur : le cache de contenu de `.astro/` est partagé avec `check` et `build`.

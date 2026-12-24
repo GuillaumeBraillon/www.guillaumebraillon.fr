@@ -47,7 +47,7 @@ Pour commencer, téléchargez le fichier qui contient tout le nécessaire à la 
 
 A présent, il faut copier le dossier **design_TAC** à la racine de Jeedom, c’est-à-dire sur le carte SD ou le disque dur de Jeedom.
 
-Vous pouvez le faire en SSH ou en SFTP comme nous l’avions vu dans de **[précédents articles](/domotique/widget-personnalise#sftp)** mais dans le but de toujours simplifier les manipulations et d’apprendre à utiliser de nouveaux outils, nous allons utiliser le plugin « **Outils de développement »**.
+Vous pouvez le faire en SSH ou en SFTP comme nous l’avions vu dans de **[précédents articles](/domotique/widget-personnalise#copier-les-images-dans-jeedom)** mais dans le but de toujours simplifier les manipulations et d’apprendre à utiliser de nouveaux outils, nous allons utiliser le plugin « **Outils de développement »**.
 
 Pour commencer il faut installer le plugin « **Outils de développement** » (gratuit) et copier les fichiers au bon endroit sans avoir besoin de faire des manipulations en SSH. Connectez vous à Jeedom et suivez les étapes suivantes :
 

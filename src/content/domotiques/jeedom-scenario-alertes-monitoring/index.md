@@ -19,7 +19,7 @@ thumbnail: Jeedom-scenarios-Monitoring-1.png
 
 ## Mode du scénario = Provoqué.
 
-Le scénario sera provoqué [directement par les commandes du plugin](#configuration-des-commandes-pour-le-declenchement), on ne choisit donc pas de déclencheur.
+Le scénario sera provoqué [directement par les commandes du plugin](#configuration-des-commandes-pour-le-déclenchement), on ne choisit donc pas de déclencheur.
 
 ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-alertes-monitoring/jeedom-scenarios-monitoring-1)
 

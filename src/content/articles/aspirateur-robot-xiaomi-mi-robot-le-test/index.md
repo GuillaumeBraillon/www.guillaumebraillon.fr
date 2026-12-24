@@ -120,7 +120,7 @@ _![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_16
 
 ## Démarrage de l’Aspirateur Robot Xiaomi Mi-Robot
 
-Pour la partie [Description,](/articles/aspirateur-robot-xiaomi-mi-robot) [Caractéristiques,](/articles/aspirateur-robot-xiaomi-mi-robot) [Déballage,](/articles/aspirateur-robot-xiaomi-mi-robot) je vous invite à **relire** l’article de [Présentation – Xiaomi Mi-Robot – Aspirateur Robot.](/articles/aspirateur-robot-xiaomi-mi-robot) L’aspirateur **fonctionne** avec l’application **Mi-Home** que l’on connait bien, car c’est elle qu’on utilise pour **contrôler** la **Gateway** Xiaomi. N’hésitez pas à lire [cet article](/domotique/installation-et-configuration-de-la-gateway-xiaomi#Installation_de_lapplication_Mi-Home) si vous n’avez pas encore installé l’application.
+Pour la partie [Description,](/articles/aspirateur-robot-xiaomi-mi-robot) [Caractéristiques,](/articles/aspirateur-robot-xiaomi-mi-robot) [Déballage,](/articles/aspirateur-robot-xiaomi-mi-robot) je vous invite à **relire** l’article de [Présentation – Xiaomi Mi-Robot – Aspirateur Robot.](/articles/aspirateur-robot-xiaomi-mi-robot) L’aspirateur **fonctionne** avec l’application **Mi-Home** que l’on connait bien, car c’est elle qu’on utilise pour **contrôler** la **Gateway** Xiaomi. N’hésitez pas à lire [cet article](/domotique/installation-et-configuration-de-la-gateway-xiaomi#installation-de-lapplication-mi-home) si vous n’avez pas encore installé l’application.
 
 1.  1.  **Ouvrir** l’application **Mi-home**.
     2.  **Cliquez** sur le « **+** » en haut à droite et sélectionner « **Add device**« .

@@ -24,10 +24,6 @@
   --color-gh-warning-text: #735c0f;
 }
 
-.gh-surface {
-  background: var(--color-gh-bg);
-}
-
 .gh-surface-muted {
   background: var(--color-gh-bg-muted);
 }
@@ -36,20 +32,12 @@
   border-color: var(--color-gh-border);
 }
 
-.gh-border-strong {
-  border-color: var(--color-gh-border-strong);
-}
-
 .gh-text {
   color: var(--color-gh-text);
 }
 
 .gh-text-muted {
   color: var(--color-gh-text-muted);
-}
-
-.gh-text-subtle {
-  color: var(--color-gh-text-subtle);
 }
 
 .gh-link {

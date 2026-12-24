@@ -1,8 +1,7 @@
 ---
 title: "guillaumebraillon.fr"
-description: "Développement d'un portfolio statique ultra-rapide sous Astro, optimisé pour les performances mobiles et la manipulation de données textuelles brutes."
+description: "Développement d'un portfolio sous Astro, prérendu en grande partie, optimisé pour les performances mobiles et la manipulation de données textuelles brutes."
 date: 2026-07-02
-heroImage: "/images/projects/portfolio.png"
 tech: ["Astro", "Tailwind CSS", "TypeScript", "HTML5 Semantics"]
 githubUrl: "https://github.com/GuillaumeBraillon/www.guillaumebraillon.fr"
 status: Public
@@ -16,7 +15,7 @@ Le site intègre notamment un module complet de gestion et de consultation de ta
 
 ### Objectifs techniques & Architecture
 
-- **Performance brute :** Choix d'Astro pour générer un site 100% statique (SSG), garantissant un Time to First Byte (TTFB) minimal et un score Lighthouse optimal.
+- **Performance brute :** Choix d'Astro pour prérendre la plupart des pages au build ; seuls l'accueil, le CV et la page 404 sont rendus à la demande.
 - **Zéro Dépendance Client :** Écriture de scripts Vanilla en TypeScript strict pour la manipulation directe du DOM, limitant le poids de la page et maximisant la vitesse d'exécution.
 - **Approche Data-Driven :** Centralisation des métadonnées dans des structures JSON locales couplées à un filtrage algorithmique côté client.
 

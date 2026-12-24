@@ -8,7 +8,6 @@
 
 - [Présentation](#-présentation)
 - [Fonctionnalités](#-fonctionnalités)
-- [AI Readiness Score](#-ai-readiness-score--92100)
 - [Stack technique & Choix d'ingénierie](#-stack-technique--choix-dingénierie)
 - [Architecture du projet](#-architecture-du-projet)
 - [Images (Cloudinary)](#-images-cloudinary)
@@ -72,31 +71,11 @@ Le site regroupe des projets, des articles, des guides domotique, des récits de
 
 ---
 
-## 📈 AI Readiness Score : 92/100
-
-Ce dépôt applique des standards stricts facilitant son analyse, sa maintenance et son évolution par des agents d'intelligence artificielle ou des LLM (Large Language Models). Le fichier [`CLAUDE.md`](CLAUDE.md) documente l'architecture et les conventions à destination des agents de code.
-
-```
-[Structure Sémantique] ██████████████████████████ 25/25
-[Encapsulation & Scope] ████████████████████████  23/25
-[Contrats de Typage]   ████████████████████████  22/25
-[State Management]     ████████████████████████  22/25
-```
-
-### Critères d'évaluation :
-
-1. **Sémantique HTML5 & Accessibilité (25/25) :** Structure de document hautement prévisible. L'utilisation systématique de rôles ARIA explicites (`role="dialog"`, `aria-modal="true"`, `aria-label`) fournit un graphe d'accessibilité limpide pour les parseurs automatiques.
-2. **Encapsulation des composants (23/25) :** L'architecture d'Astro isole les scripts clients dans des scopes locaux. L'absence d'états globaux partagés ou cachés permet à une IA de modifier la logique interne d'une page sans risque d'effet de bord sur le reste de l'application.
-3. **Contrats de Typage Stricts (22/25) :** Définition explicite des structures de données (`type TabFile`, schémas Zod des collections) garantissant une complétion parfaite et limitant drastiquement le taux d'hallucination lors des refactorings de code.
-4. **Gestion d'état unifiée par le DOM (22/25) :** Utilisation des attributs de données natifs (`data-*`) comme source de vérité partagée entre le template HTML compilé sur le serveur et le script d'interaction exécuté sur le client.
-
----
-
 ## 🧱 Stack technique & Choix d'ingénierie
 
 ### Frontend & Framework
 
-- **Astro 7 :** Zéro JS envoyé au client par défaut. Le site tourne en mode `server` sur Vercel (`@astrojs/vercel`) : les pages de contenu (articles, domotique, voyages, projets, parcours) sont prérendues au build, les autres sont rendues à la demande.
+- **Astro 7 :** Zéro JS envoyé au client par défaut. Le site tourne en mode `server` sur Vercel (`@astrojs/vercel`) : les pages de contenu, les listes, les tablatures et le parcours sont prérendus au build ; l'accueil, le CV et la page 404 sont rendus à la demande.
 - **Vercel :** hébergement, Web Analytics et Speed Insights ; redirections permanentes des anciennes URLs WordPress dans `vercel.json`.
 
 ### Design & Styles
@@ -106,7 +85,7 @@ Ce dépôt applique des standards stricts facilitant son analyse, sa maintenance
 ### Langage & Logique
 
 - **TypeScript strict & Vanilla JS :** Typage à la compilation pour sécuriser les manipulations de données. Écriture de scripts Vanilla optimisés (utilisation de `requestAnimationFrame` pour les défilements fluides, mise en cache des sélecteurs DOM dans des tableaux typés pour éviter les requêtes redondantes).
-- **Qualité :** ESLint (typescript-eslint, eslint-plugin-astro), Prettier, `astro check`.
+- **Qualité :** ESLint (typescript-eslint, eslint-plugin-astro), Prettier, `astro check`, contrôle des liens ; le tout vérifié par GitHub Actions à chaque push.
 
 ### Médias
 
@@ -209,12 +188,13 @@ Le serveur local s'initialise à l'adresse suivante : `http://localhost:4321/`
 
 ### Variables d'environnement
 
-| Variable                                                               | Usage                                                     |
-| ---------------------------------------------------------------------- | --------------------------------------------------------- |
-| `PUBLIC_FORMSPREE_ENDPOINT`                                            | URL du formulaire Formspree (publique)                    |
-| `PUBLIC_RECAPTCHA_SITE_KEY`                                            | Clé de site reCAPTCHA (publique)                          |
-| `PUBLIC_CLOUDINARY_CLOUD_NAME`                                         | Nom du cloud Cloudinary pour construire les URLs d'images |
-| `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET` | Envoi des images, en local uniquement                     |
+| Variable                                                               | Usage                                                                  |
+| ---------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| `PUBLIC_FORMSPREE_ENDPOINT`                                            | URL du formulaire Formspree (publique)                                 |
+| `PUBLIC_RECAPTCHA_SITE_KEY`                                            | Clé de site reCAPTCHA (publique)                                       |
+| `PUBLIC_CLOUDINARY_CLOUD_NAME`                                         | Nom du cloud Cloudinary pour construire les URLs d'images              |
+| `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET` | Envoi des images, en local uniquement                                  |
+| `CV_EMAIL`, `CV_TELEPHONE`                                             | Coordonnées du CV PDF généré par `npm run cv-pdf`, en local uniquement |
 
 Les variables `PUBLIC_*` sont intégrées au build : après une modification dans Vercel, il faut redéployer.
 
@@ -248,8 +228,10 @@ contextuel, sans quitter la page.
 ```bash
 npm run build                # Build de production pour Vercel (.vercel/output)
 npm run fix                  # Prettier + ESLint --fix + tsc + astro check
+npm run check-links          # Contrôle des liens internes et des redirections, après un build
 npm run generate-tablatures  # Régénère l'index des tablatures après ajout ou suppression de fichiers
 npm run export-parcours      # Exporte le parcours en texte brut pour NotebookLM
+npm run cv-pdf               # CV PDF avec e-mail et téléphone, à ne pas versionner
 npm run cloudinary:upload    # Envoi des images vers Cloudinary (dry-run par défaut)
 npm run cloudinary:rewrite   # Réécriture des images Markdown vers Cloudinary (dry-run par défaut)
 ```
@@ -264,6 +246,7 @@ Le site est déployé sur [Vercel](https://vercel.com/) : chaque push sur `main`
 
 ### Normes de code
 
+- Le fichier [`CLAUDE.md`](CLAUDE.md) documente l'architecture et les conventions à destination des agents de code.
 - Aucun type implicite `any` toléré dans les blocs applicatifs de scripts.
 - Manipulation du DOM : Validation systématique des retours de sélecteurs via des assertions de type optionnelles (`as HTMLElement | null`) pour sécuriser l'exécution.
 - Lancer `npm run fix` avant chaque commit.

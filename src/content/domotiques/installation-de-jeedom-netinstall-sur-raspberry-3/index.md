@@ -123,5 +123,5 @@ Il faut juste :
 
 1.  Un Raspberry Pi 3.
 2.  Une carte MicroSD de 16 Go, vous pouvez prendre 4 Go, mais à ce prix là, c’est dommage de s’en priver.
-3.  L’image de [Jeedom Netinstall](#recuperer-limage-de-jeedom-sur-lamazon-drive-de-jeedom).
-4.  Le logiciel  [WIN32DISKIMAGER](#pour-copier-limage-sur-la-carte-sd-telechargez-win32diskimager)
+3.  L’image de [Jeedom Netinstall](#récupérer-limage-de-jeedom-sur-lamazon-drive-de-jeedom).
+4.  Le logiciel  [WIN32DISKIMAGER](#pour-copier-limage-sur-la-carte-sd-téléchargez-win32diskimager)

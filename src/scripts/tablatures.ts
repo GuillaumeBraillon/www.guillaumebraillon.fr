@@ -332,12 +332,15 @@ export function initTablatures() {
         const res = await fetch(encodePath(path));
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const text = await res.text();
+        // Une autre tablature a été ouverte pendant le chargement.
+        if (currentTabPath !== path) return;
         if (textEl) {
           textEl.classList.remove("hidden");
           textEl.textContent = text;
           applyTextFontSize();
         }
       } catch {
+        if (currentTabPath !== path) return;
         handled = false;
       }
     } else if (IMAGE_EXTENSIONS.has(extension)) {
@@ -352,6 +355,7 @@ export function initTablatures() {
         pdfContainerEl.innerHTML = `
           <iframe src="${encodePath(path)}?v=${Date.now()}" class="w-full h-[80vh] border-0"></iframe>
         `;
+        pdfContainerEl.querySelector("iframe")?.setAttribute("title", `Tablature ${name}`);
       }
     } else {
       handled = false;
@@ -409,6 +413,9 @@ export function initTablatures() {
     }
   });
 
+  const shareLabel = shareBtn?.textContent ?? "";
+  let shareResetTimer: number | undefined;
+
   shareBtn?.addEventListener("click", async () => {
     if (!currentTabPath) return;
 
@@ -425,12 +432,13 @@ export function initTablatures() {
     } else {
       try {
         await navigator.clipboard.writeText(shareUrl);
-        const originalText = shareBtn.innerHTML;
-        shareBtn.innerHTML = "Copié ! ✓";
+        shareBtn.textContent = "Copié ! ✓";
         shareBtn.classList.replace("text-[#0969da]", "text-green-600");
 
-        setTimeout(() => {
-          shareBtn.innerHTML = originalText;
+        // Un second clic relance le délai au lieu de mémoriser « Copié ! » comme libellé.
+        window.clearTimeout(shareResetTimer);
+        shareResetTimer = window.setTimeout(() => {
+          shareBtn.textContent = shareLabel;
           shareBtn.classList.replace("text-green-600", "text-[#0969da]");
         }, 2000);
       } catch (err) {

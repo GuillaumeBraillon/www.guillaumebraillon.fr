@@ -10,7 +10,7 @@ export const site = {
     badge: "Mes passions, mes projets, mes découvertes",
     description: [
       "Développeur **Full Stack JavaScript**, je construis des applications web et j’explore les technologies qui m’intéressent, de **l’IA et l’automatisation** à la domotique et aux objets connectés.",
-      "Ce site présente mes **[Projets & créations](/projects)**, mais aussi ce qui existe en dehors du code : **[Tablatures](/tablatures)** de guitare, **[Articles domotiques](/articles)** et **[Voyages](/voyages)**.",
+      "Ce site présente mes **[Projets & créations](/projects)**, mais aussi ce qui existe en dehors du code : **[Tablatures](/tablatures)** de guitare, **[Articles domotiques](/domotique)** et **[Voyages](/voyages)**.",
       "Un espace pour **montrer ce que je fais, documenter ce que j’apprends et expérimenter de nouvelles idées**.",
       "Pour découvrir mon parcours professionnel, retrouvez **[Mon parcours](/parcours)**, également disponible en **[version CV classique](/cv)**.",
       "Je lance également le **[World Jam Project](/world-jam-project)** : un projet musical collaboratif où des musiciens du monde entier peuvent contribuer à un même morceau.",

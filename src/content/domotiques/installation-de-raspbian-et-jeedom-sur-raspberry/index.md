@@ -61,7 +61,7 @@ Une fois l’installation terminée, vous pourriez insérer la carte SD dans vot
 
 ### Activer le SSH
 
-Le **SSH** permet de se **connecter** à votre **Raspberry Pi** depuis un autre **ordinateur**. Je vous ai déjà parlé du SSH dans l’article [Installation de Jeedom Netinstall sur Raspberry 3.](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3#Connexion_en_SSH_sous_Jeedom)
+Le **SSH** permet de se **connecter** à votre **Raspberry Pi** depuis un autre **ordinateur**. Je vous ai déjà parlé du SSH dans l’article [Installation de Jeedom Netinstall sur Raspberry 3.](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3#connexion-en-ssh-sous-jeedom)
 Vous pouvez vous **passez du SSH** en branchant un **écran** et un **clavier** sur le [**Raspberry**](http://amzn.to/2eEGYAO) .
 Pour des raisons de **sécurité**, le **SSH** est **désactivé**. Il faut donc **l’activer** et pour cela, il suffit de **créer** un **fichier** vide appelé **SSH** à la **racine** de la **carte SD**.
 **Attention !!!** il ne doit **pas** y avoir **d’extension** à ce **fichier**.
@@ -72,7 +72,7 @@ Vous n’avez rien a faire de particulier pour **démarrer** **Raspbian** sur vo
 
 ### Trouver l’adresse IP de votre Raspberry Pi sur Livebox.
 
-Avant j’étais chez **free**, donc si vous cherchez **l’IP** avec une Freebox Revolution (V6) c’est par [la](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3#Trouver_Ladresse_IP_de_votre_Raspberry_Pi_sur_Freebox_Revolution).
+Avant j’étais chez **free**, donc si vous cherchez **l’IP** avec une Freebox Revolution (V6) c’est par [la](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3#trouver-ladresse-ip-de-votre-raspberry-pi-sur-freebox-revolution).
 Sur **Livebox** il faut :
 
 - Aller sur [http://livebox/](http://livebox/)
@@ -86,7 +86,7 @@ Sur **Livebox** il faut :
 ### Connexion en SSH
 
 Comme nous avons [autorisé le SSH](#activer-le-ssh), on peut maintenant se **connecter.** Mais pour cela il faut **installer** un **client** sur votre **ordinateur**, comme par exemple **Putty** ou **WinSCP.**
-Dans l’article [Installation de Jeedom Netinstall sur Raspberry 3](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3#Connexion_en_SSH_sous_Jeedom) on avait utilisé **WinSCP**, alors pour changer un peu, on va utiliser **Putty** qui est téléchargeable gratuitement ici : [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html).
+Dans l’article [Installation de Jeedom Netinstall sur Raspberry 3](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3#connexion-en-ssh-sous-jeedom) on avait utilisé **WinSCP**, alors pour changer un peu, on va utiliser **Putty** qui est téléchargeable gratuitement ici : [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html).
 Si vous avez WinSCP, il est **conseillé** d’utiliser **Putty** pour les 2 prochains exemples, car il y a certaines **restrictions** avec la console de commande fournie avec **WinSCP**.
 
 - Installer et ouvrir **Putty**.
@@ -208,7 +208,7 @@ Par défaut le **port** http est **80**, si vous voulez le **changer**, par exem
 - **Taper** : `sudo /etc/init.d/apache2 restart`
 
 **Pour info:** Là, on a **ouvert** le **fichier** de configuration « `ports.conf`« , on a **interdit** le port **80** grâce au # et on a **autorisé** le port **8080**, on a **enregistré** notre **fichier** avant de **relancer** le **service** web (apache) pour que la nouvelle **configuration** soit **prise** **en compte**.
-Par contre, si vous n’êtes **pas à l’aise** avec les **lignes de commandes** via **Putty,** vous pouvez toujours faire la **modification** à l’aide de **WinSCP,** comme nous l’avons vu dans l’article [Installation de Jeedom Netinstall sur Raspberry 3](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3#Connexion_en_SSH_sous_Jeedom).
+Par contre, si vous n’êtes **pas à l’aise** avec les **lignes de commandes** via **Putty,** vous pouvez toujours faire la **modification** à l’aide de **WinSCP,** comme nous l’avons vu dans l’article [Installation de Jeedom Netinstall sur Raspberry 3](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3#connexion-en-ssh-sous-jeedom).
 
 ### Trop grand nombre de systèmes Jeedom déclaré
 

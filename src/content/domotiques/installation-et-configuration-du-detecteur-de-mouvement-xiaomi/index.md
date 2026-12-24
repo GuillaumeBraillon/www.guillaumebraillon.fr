@@ -27,7 +27,7 @@ Le détecteur de mouvements ainsi que tous les autres composants qui sont ven
 
 ### Comment associer un composant au Gateway ?
 
-[(Voir l’article sur le capteur d’ouverture de porte)](/domotique/installation-et-configuration-du-detecteur-douverture-de-porte-xiaomi#associer) 
+[(Voir l’article sur le capteur d’ouverture de porte)](/domotique/installation-et-configuration-du-detecteur-douverture-de-porte-xiaomi#comment-associer-un-composant-au-gateway-) 
 
 ### Placement du capteur de mouvements.
 
@@ -51,7 +51,7 @@ J’ai fait le test avec 2 lampes qui s’allument en même temps. La première 
 
 ### Configuration dans l’application Mi-Home
 
-[(Voir l’article sur le capteur d’ouverture de porte)](/domotique/installation-et-configuration-du-detecteur-douverture-de-porte-xiaomi#application) 
+[(Voir l’article sur le capteur d’ouverture de porte)](/domotique/installation-et-configuration-du-detecteur-douverture-de-porte-xiaomi#configuration-dans-lapplication-mi-home) 
 
 ### Création d’un scénario sur détection de mouvements.
 
@@ -69,7 +69,7 @@ Pour le scénario d’allumage sur mouvement entre 22:00 et 20:30 on a donc :
   - **Début** = 22:00.
   - **Fin** = 20:30. _Malheureusement la graduation étant d’une heure, je ne peux pas choisir 20:30, mais 20:00 ou 21:00. Ce sera donc 20:00._
 
-_Pour le [problème de décalage horaire](#decalage-horaire) ne pas oublier qu’il faut sélectionner les heures françaises, par contre, il y aura un décalage de 7:00 sur l’affichage._
+_Pour le [problème de décalage horaire](#décalage-horaire) ne pas oublier qu’il faut sélectionner les heures françaises, par contre, il y aura un décalage de 7:00 sur l’affichage._
 
 ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-du-detecteur-de-mouvement-xiaomi/screenshot-32-576x1024)
 
@@ -116,7 +116,7 @@ Exemple : je règle l’activation du scénario de 8h à 18h et l’heure enregi
 
 _**Les plus gros inconvénients sont :**_
 
-- Le manque de choix et d’options dans les scénarios. Voir [Création d’un scénario](#creation-dun-scenario-sur-detection-de-mouvements).
+- Le manque de choix et d’options dans les scénarios. Voir [Création d’un scénario](#création-dun-scénario-sur-détection-de-mouvements).
 - Le délai d’une minute entre chaque détection.
 - Pas d’application officielle en français et une version anglaise parsemée de mots et phrases encore en chinois.
 - Un décalage horaire de 7 heures avec le gateway.

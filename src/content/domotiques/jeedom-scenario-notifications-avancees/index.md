@@ -156,7 +156,7 @@ Si on est en journée, entre 6:30 et 21:00, on joue la notification avec le volu
 
 ## SINON
 
-**Rappel** : On arrive ici, s’il n’y a pas de connexion internet suite au test « [SI #InformationsGoogleStatut#== 1_ALORS](#siinformationsgooglestatut-1-alors)« .
+**Rappel** : On arrive ici, s’il n’y a pas de connexion internet suite au test « [SI #InformationsGoogleStatut#== 1_ALORS](#siinformationsgooglestatut--1-alors)« .
 
 ![Jeedom Gestion des Notifications avancées](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-scenario-notifications-avancees/jeedom-scenarios-notification-5)
 
@@ -224,8 +224,8 @@ Pour finir, on lance le scénario avec la fonction scénario start.
 
 ## Conclusion
 
-Voilà un scénario un peu complexe, mais qui permet à long terme une meilleure gestion et utilisation des notifications dans Jeedom. Il peut être utile de le dupliquer et de faire une autre version qui ne lance que le média correspondant à la priorité et non tous ceux qui ont une priorité inférieure à celle choisie, comme c’est le cas dans l’article. Pour cela il faut remplacer les « **<=** » par des « **\==**« , je vous [l’explique ici](#si-variablenotifpriorite-lt-2-alors).
+Voilà un scénario un peu complexe, mais qui permet à long terme une meilleure gestion et utilisation des notifications dans Jeedom. Il peut être utile de le dupliquer et de faire une autre version qui ne lance que le média correspondant à la priorité et non tous ceux qui ont une priorité inférieure à celle choisie, comme c’est le cas dans l’article. Pour cela il faut remplacer les « **<=** » par des « **\==**« , je vous [l’explique ici](#si-variablenotifpriorite--2-alors).
 
-On peut aussi ajouter des options, comme nous l’avons fait pour l’[accès à internet](#siinformationsgooglestatut-1-alors), les [créneaux horaires](#sitime-gt630-et-timelt2100-alors).
+On peut aussi ajouter des options, comme nous l’avons fait pour l’[accès à internet](#siinformationsgooglestatut--1-alors), les [créneaux horaires](#sitime-630-et-time2100-alors).
 
 Retrouvez la liste des plugins, les scénarios, les images et le matériel compatible Jeedom sur la page: [Matériel, Plugin et plus.](/articles)

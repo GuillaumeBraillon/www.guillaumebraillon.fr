@@ -28,7 +28,7 @@ const { Content } = await render(voyage);
 
 <Layout title={data.title} description={data.description}>
   <article class="space-y-6">
-    <ContentHeader href="/voyages" label="Voyages" current={voyage.id} title={data.title}>
+    <ContentHeader href="/voyages" label="Voyages" title={data.title}>
       <span slot="meta" class="text-sm text-[#57606a]">{data.country} · {data.period}</span>
       {
         data.tags &&

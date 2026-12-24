@@ -30,10 +30,10 @@ Une fois l’achat effectué, vous avez un message de confirmation qui s’affic
 
 ### Configurer le Gateway en mode développeur
 
-Pour pouvoir utiliser le gateway ainsi que les composants dans Jeedom il faut passer ce dernier en mode développeur. Ce réglage se fait depuis l’application Mi-home que nous avions installé [précédemment](/domotique/installation-et-configuration-de-la-gateway-xiaomi#Installation_de_lapplication_Mi-Home).
+Pour pouvoir utiliser le gateway ainsi que les composants dans Jeedom il faut passer ce dernier en mode développeur. Ce réglage se fait depuis l’application Mi-home que nous avions installé [précédemment](/domotique/installation-et-configuration-de-la-gateway-xiaomi#installation-de-lapplication-mi-home).
 Il faut :
 
-1.  Se rendre dans les [réglages du gateway](/domotique/installation-et-configuration-de-la-gateway-xiaomi#Reglage_du_gateway).
+1.  Se rendre dans les [réglages du gateway](/domotique/installation-et-configuration-de-la-gateway-xiaomi#réglage-de-la-gateway-xiaomi).
 2.  Cliquer sur les « **…** » et « **A propos**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-du-plugin-xiaomi/screenshot_20190103-110225)
 3.  Cliquer plusieurs fois sur « Plug-in **Version : 2.67.12** » jusqu’à l’apparition d’un texte en chinois. (Le numéro de version peut être différent.)![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-du-plugin-xiaomi/screenshot_20190103-110250)
 4.  Cliquer sur le menus « **Wireless communication protocol**« .
@@ -66,7 +66,7 @@ Je vous conseille vivement de les renommer, pour faciliter leur utilisation dan
 
 ### Mot de passe du Gateway
 
-Pour saisir le [mot de passe récupéré](#configurer-le-gateway-en-mode-developpeur) dans l’application Mi-Home, il faut cliquer sur « **Gateway** » et aller dans « **Password** » puis « **Sauvegarder**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-du-plugin-xiaomi/jeedom-plugin-8-xiaomi)
+Pour saisir le [mot de passe récupéré](#configurer-le-gateway-en-mode-développeur) dans l’application Mi-Home, il faut cliquer sur « **Gateway** » et aller dans « **Password** » puis « **Sauvegarder**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-du-plugin-xiaomi/jeedom-plugin-8-xiaomi)
 Afin que les commandes soient bien prises en compte, il faut actionner le Gateway, en allumant la led par exemple, depuis l’application. Vous pouvez vérifier la bonne association en allant dans le menu « **Commandes**« , il doit y avoir 4 commandes disponibles.
 
 ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/installation-et-configuration-du-plugin-xiaomi/jeedom-plugin-9-xiaomi)

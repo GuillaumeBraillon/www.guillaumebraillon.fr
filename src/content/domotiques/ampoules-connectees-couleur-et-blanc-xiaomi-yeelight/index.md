@@ -131,7 +131,7 @@ Dans le cas où **l’ampoule** à été **éteinte** **via** le **Wifi,** il su
 
 #### Menu configuration
 
-Le menu **configuration** est (presque) le **même** que celui de la **lampe** **de chevet.** Donc je vous invite à [(re)lire cet article pour plus de détail](/domotique/lampe-de-chevet-xiaomi-yeelight#Le_menu_de_configuration).
+Le menu **configuration** est (presque) le **même** que celui de la **lampe** **de chevet.** Donc je vous invite à [(re)lire cet article pour plus de détail](/domotique/lampe-de-chevet-xiaomi-yeelight#le-menu-de-configuration).
 Ci-dessous, les réglages qui les différencient.
 
 - **Default State Upon Power** : Lorsque cette option est activée, vous pouvez allumer la lampe localement (hors wifi) en faisant ON et Off deux fois de suite.

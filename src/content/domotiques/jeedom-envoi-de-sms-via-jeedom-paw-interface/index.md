@@ -50,7 +50,7 @@ Dans mon exemple je veux recevoir un SMS dès qu’il y a un mouvement, ou une p
   - Type : **Action** & **Message**.
   - Requête : **Coller l’URL** de JPI.
   - Timeout : **5 voir 10 pour être sur**. Si je ne fais pas cela je reçois 3 fois le SMS. Apparemment, c’est le temps que la requête reçoive la réponse.
-- Dans « **Requête**« , il faut modifier la fin de l’URL et remplacer le message de test que vous aviez saisi par la variable **#message#.** Celle-ci recevra le texte du champ « **message** » du scenario. [Voir plus bas ci besoin](#creation-du-scenario).
+- Dans « **Requête**« , il faut modifier la fin de l’URL et remplacer le message de test que vous aviez saisi par la variable **#message#.** Celle-ci recevra le texte du champ « **message** » du scenario. [Voir plus bas ci besoin](#création-du-scenario).
 - Pensez à sauvegarder.
 
 ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jeedom-envoi-de-sms-via-jeedom-paw-interface/jpi-sms-7)

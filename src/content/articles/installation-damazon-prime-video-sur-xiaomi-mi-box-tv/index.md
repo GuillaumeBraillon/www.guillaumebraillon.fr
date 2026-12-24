@@ -30,7 +30,7 @@ J'ai testé la Xiaomi Mi-BOX S sous Android TV
 
 L’installation fonctionne aussi bien sur les Mi-Box 3 et Mi-Box S, qu’elles soient sous Android 6 Marshmallow ou Android 8 Oreo. 
 
-Pour vous aider à bien visualiser les **42** étapes de ce tutoriel, vous pouvez suivre la vidéo en parallèle au fur est à mesure de l’avancement. Vous pouvez retrouver la vidéo complète dans la [conclusion du tutoriel](#conclusion).
+Pour vous aider à bien visualiser les **42** étapes de ce tutoriel, vous pouvez suivre la vidéo en parallèle au fur est à mesure de l’avancement. Vous pouvez retrouver la vidéo complète dans la conclusion du tutoriel.
 
 - Si vous ne l’avez pas déjà fait, nous allons installer un explorateur de fichier sur la Mi-Box (ES Explorateur de fichier​), pour pouvoir naviguer dans les dossiers comme sur un PC.
 - Dans un second temps nous installerons Aptoide TV qui est un store alternatif au Google Store. Il permet d’installer des applications qui ne sont pas encore disponible pour la Mi box, comme [Amazon Prime Vidéo](https://www.primevideo.com/?tag=guilbraimespa-21).
@@ -67,7 +67,7 @@ Pour le moment pas de difficultés majeures, on reste sur le pc.
 10\. Un fichier **APK** se télécharge sur votre PC.
 11\. Copier ce fichier sur une **clé USB** formatée en **Fat32**.
 
-[Vidéo suivante](#depuis-la-mi-box)
+[Vidéo suivante](#depuis-la-mi-box-)
 
 #### Depuis la Mi-Box :
 

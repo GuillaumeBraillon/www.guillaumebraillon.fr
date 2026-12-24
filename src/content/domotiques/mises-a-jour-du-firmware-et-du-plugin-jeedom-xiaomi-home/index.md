@@ -76,7 +76,7 @@ Apres avoir supprimer la commande il faut cliquer sur les roues crantées puis s
 
 #### Gestion des sons
 
-_**Nouveauté** : il est maintenant possible de jouer les sons présents dans la Gateway. Les sons par défaut, mais aussi l[es sons personnels que vous pouvez ajouter](/domotique/installation-et-configuration-de-la-gateway-xiaomi#Changer_les_sonneries_du_Gateway) depuis l’application Mi-home._
+_**Nouveauté** : il est maintenant possible de jouer les sons présents dans la Gateway. Les sons par défaut, mais aussi l[es sons personnels que vous pouvez ajouter](/domotique/installation-et-configuration-de-la-gateway-xiaomi#changer-les-sonneries-de-la-gateway-xiaomi) depuis l’application Mi-home._
 
 ![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/mises-a-jour-du-firmware-et-du-plugin-jeedom-xiaomi-home/gateway-new2)Depuis un scénario, sélectionner une commande et choisir l’équipement « **Gateway** » et la commande « **Jouer un son**« .
 
@@ -162,7 +162,7 @@ L’unité de mesure qui est normalement en Lux, est pour le moment inconnue, ch
 
 **Info** : Suite à la mise à jour du 09/04/2017 il n’est plus possible d’utiliser les prises avec un interrupteur virtuel. Pour régler le problème il faut modifier des valeurs dans le fichier Plug.json mais attention vous touchez au plugin directement, **je décline toute responsabilités en cas de problème.**
 
-1.  Se connecter à [Jeedom en SSH](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3#Connexion_en_SSH_sous_Jeedom).
+1.  Se connecter à [Jeedom en SSH](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3#connexion-en-ssh-sous-jeedom).
 2.  Aller dans /var/www/html/plugins/xiaomihome/core/config/devices/plug/plug.json
 3.  Modifier les majuscules des valeurs : *« value »: « **s**tatus »* par *« value »: « **S**tatus »*.
 4.  Enregistrer et c’est bon.

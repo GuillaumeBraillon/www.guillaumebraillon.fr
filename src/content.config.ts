@@ -23,7 +23,7 @@ const projects = defineCollection({
     githubUrl: z.url({ message: "L'URL GitHub doit être valide" }).optional(),
     siteUrl: z.url({ message: "L'URL de l'application doit être valide" }).optional(),
     featured: z.boolean().optional(),
-    status: z.enum(["Public", "Private"]).optional(),
+    status: z.enum(["Public", "Private"]),
     cloudinaryThumbnail,
   }),
 });

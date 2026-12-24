@@ -47,7 +47,8 @@ export type Chapitre = {
   contexte: string;
   actions: string[];
   resultats: Resultat[];
-  competences: string[]; // ids de `competences` travaillées dans ce chapitre
+  // ids de `competences` travaillées dans ce chapitre : seule source de « acquise » et « réutilisée »
+  competences: string[];
   pont?: string; // transition vers le chapitre suivant
   liens?: { label: string; href: string }[];
 };
@@ -55,8 +56,8 @@ export type Chapitre = {
 export type Competence = {
   id: string;
   nom: string;
-  acquiseDans: string; // id de chapitre
-  reutiliseDans: string[]; // ids de chapitres
+  acquiseDans?: string; // id du premier chapitre qui la liste
+  reutiliseDans: string[]; // ids des chapitres suivants qui la listent
   plusValue: string;
 };
 
@@ -178,7 +179,7 @@ export const chapitres: Chapitre[] = [
           "Deux ans d’incidents résolus sur des logiciels métier critiques (paie, comptabilité)",
       },
     ],
-    competences: ["sql", "diagnostic"],
+    competences: ["sql", "diagnostic", "pedagogie"],
     pont: "Au support, je vois les problèmes de loin, par téléphone. Je veux les résoudre sur place, chez le client.",
   },
   {
@@ -194,7 +195,7 @@ export const chapitres: Chapitre[] = [
     actions: [
       "Dépannage des abonnés Freebox à leur domicile.",
       "Expertises de lignes en collaboration avec France Télécom.",
-      "Formations internes, dont la fibre optique.",
+      "Formations internes suivies, dont la fibre optique.",
     ],
     resultats: [
       {
@@ -240,7 +241,7 @@ export const chapitres: Chapitre[] = [
         chiffre: "près de 100 articles",
       },
     ],
-    competences: ["automatisation", "pedagogie", "anglais"],
+    competences: ["automatisation", "pedagogie", "diagnostic"],
     pont: "Le site ne devient pas une source de revenu suffisante : je le garde comme loisir, y compris pendant mon poste en ESN. Mais scripts, intégrations et API, c’est déjà du développement, et je veux le faire en professionnel, avec une vraie formation.",
     liens: [{ label: "Tutoriels domotique", href: "https://guillaumebraillon.fr/domotique" }],
   },
@@ -319,7 +320,7 @@ export const chapitres: Chapitre[] = [
           "Parc Apple géré de bout en bout, jusqu’à la réinitialisation et la revente du matériel",
       },
     ],
-    competences: ["fullstack-js", "automatisation", "diagnostic", "ia", "sql"],
+    competences: ["fullstack-js", "automatisation", "diagnostic", "ia", "polyvalence"],
     pont: "Après le licenciement économique, je transforme la période qui s’ouvre en montée en compétences : je code mes propres projets, et l’IA, que j’intégrais déjà dans mes workflows, y prend une place centrale.",
   },
   {
@@ -416,83 +417,71 @@ export const chapitres: Chapitre[] = [
   },
 ];
 
-export const competences: Competence[] = [
+const definitionsCompetences: Omit<Competence, "acquiseDans" | "reutiliseDans">[] = [
   {
     id: "fullstack-js",
     nom: "Full stack JavaScript (TypeScript, React, Angular, Node.js)",
-    acquiseDans: "sistema",
-    reutiliseDans: ["umi", "projets-perso"],
     plusValue:
       "Prendre une fonctionnalité de bout en bout, de l’interface à l’API et à la base de données, dans une seule stack.",
   },
   {
     id: "rails",
     nom: "Ruby on Rails",
-    acquiseDans: "le-wagon",
-    reutiliseDans: [],
     plusValue:
       "Livrer vite une application complète en m’appuyant sur les conventions du framework, un atout de plus à côté de la stack JavaScript.",
   },
   {
     id: "anglais",
     nom: "Anglais technique",
-    acquiseDans: "irlande-hp",
-    reutiliseDans: ["sistema", "umi", "le-wagon"],
     plusValue: "Lire la documentation internationale sans intermédiaire.",
   },
   {
     id: "pedagogie",
     nom: "Pédagogie et transmission",
-    acquiseDans: "irlande-hp",
-    reutiliseDans: ["cegid", "free", "domo-pratique"],
     plusValue: "Expliquer clairement un sujet technique : formations, tutoriels.",
   },
   {
     id: "sql",
     nom: "SQL et bases de données",
-    acquiseDans: "cegid",
-    reutiliseDans: ["sistema", "umi", "le-wagon"],
     plusValue: "Penser les données avant l’application, et savoir intervenir dessus en urgence.",
   },
   {
     id: "diagnostic",
     nom: "Diagnostic méthodique",
-    acquiseDans: "free",
-    reutiliseDans: ["domo-pratique", "umi"],
     plusValue:
       "Isoler la cause d’une panne dans une chaîne complexe, le réflexe qui sert au débogage comme au support de niveau 1 à 3.",
   },
   {
     id: "automatisation",
     nom: "Automatisation et IoT",
-    acquiseDans: "domo-pratique",
-    reutiliseDans: ["umi", "projets-perso", "le-wagon"],
     plusValue:
       "Conserver une vue d’ensemble de l’installation pour éviter les conflits entre équipements et scénarios, et rendre la maison connectée aussi autonome que possible avec un comportement cohérent et logique.",
   },
   {
     id: "archi-back",
     nom: "Architecture back-end et modélisation",
-    acquiseDans: "poec",
-    reutiliseDans: ["sistema"],
     plusValue: "Structurer une API et un modèle de données proprement, quel que soit le langage.",
   },
   {
     id: "polyvalence",
     nom: "Montée en compétence rapide",
-    acquiseDans: "sistema",
-    reutiliseDans: ["umi", "le-wagon"],
     plusValue: "M’adapter rapidement aux technologies et aux contraintes d’un projet donné.",
   },
   {
     id: "ia",
     nom: "Intégration d’IA (LLM, agents)",
-    acquiseDans: "umi",
-    reutiliseDans: ["projets-perso", "le-wagon", "ai-assisted"],
     plusValue:
       "Passer de l’IA branchée dans un workflow à l’IA intégrée dans le code d’une application.",
   },
 ];
+
+// Déduit des `competences` des chapitres (du plus ancien au plus récent), pour ne rien saisir deux fois.
+export const competences: Competence[] = definitionsCompetences.map((competence) => {
+  const [acquiseDans, ...reutiliseDans] = chapitres
+    .filter((chapitre) => chapitre.competences.includes(competence.id))
+    .map((chapitre) => chapitre.id);
+  return { ...competence, acquiseDans, reutiliseDans };
+});
 
 export type Formation =
   | { chapitre: string } // titre, établissement, année et détails dérivés du chapitre

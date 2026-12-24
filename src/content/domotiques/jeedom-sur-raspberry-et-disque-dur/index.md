@@ -211,7 +211,7 @@ Pour se **connecter** en **SSH**, il faut **installer** un **client** sur votre 
 On va utiliser **Putty** qui est téléchargeable gratuitement ici : [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html).
 
 - Installer et ouvrir **Putty**.
-- Saisir l’adresse **IP** du **Raspberry Pi**. _Pour trouver l’adresse IP de votre Raspberry Pi sur **Freebox Revolution** (V6) c’est par [la](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3#Trouver_Ladresse_IP_de_votre_Raspberry_Pi_sur_Freebox_Revolution) et sur **Livebox** c’est par [la](/domotique/installation-de-raspbian-et-jeedom-sur-raspberry)._
+- Saisir l’adresse **IP** du **Raspberry Pi**. _Pour trouver l’adresse IP de votre Raspberry Pi sur **Freebox Revolution** (V6) c’est par [la](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3#trouver-ladresse-ip-de-votre-raspberry-pi-sur-freebox-revolution) et sur **Livebox** c’est par [la](/domotique/installation-de-raspbian-et-jeedom-sur-raspberry)._
 - Sélectionner **SSH** et port **22**.
 - Cliquer sur « **Open**« .
 

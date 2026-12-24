@@ -39,7 +39,7 @@ _Pour simplifier le tutoriel, vous pouvez [télécharger les images](#modeles)�
 
 ### Récupération des images
 
-*Si vous avez déjà des images remplissant les critères vus plus haut, vous pouvez aller directement à la partie [Création du Widget pour Jeedom](#creation-du-widget-pour-jeedom).* 
+*Si vous avez déjà des images remplissant les critères vus plus haut, vous pouvez aller directement à la partie [Création du Widget pour Jeedom](#création-du-widget-pour-jeedom).* 
 
 - **Rechercher une images**, exemple : [https://xiaomi-mi.com](https://xiaomi-mi.com/smart-lighting/xiaomi-yeelight-bedside-lamp/).
 - **Sélectionner** une **première** image représentant la **lampe allumée**.
@@ -92,7 +92,7 @@ Afin d’avoir **2 images** parfaitement **superposables**, j’utilise des fonc
   - **Saisir** une **taille** appropriée pour Jeedom, exemple : **« 96 px \* 96 px »**.
   - **Enregistrer** les fichiers.
 
-Vous pouvez télécharger les modèles en faisant un **« Clique droit »** sur les images et **« Enregistrer l’image sous… »**.
+<span id="modeles"></span>Vous pouvez télécharger les modèles en faisant un **« Clique droit »** sur les images et **« Enregistrer l’image sous… »**.
 
 ## Création du Widget pour Jeedom
 
@@ -117,7 +117,7 @@ _Si ce n’est pas le cas, dans Jeedom allez dans : **« Plugins / Gestions des
     - **Ma méthode** : Elle consiste à **copier manuellement** et à **regrouper toutes les images** dans un **même répertoire,** ce qui est beaucoup plus simple à gérer lorsqu’on commence à avoir beaucoup de widgets et en plus, **les chemins** vers les images sont **toujours les mêmes**.
       - Pour cela j’utilise « **WinSCP** » qui permet d’avoir un **explorateur de fichiers** pour Jeedom, je trouve cette méthode simple et efficace et ça, j’aime bien. 🙂
 
-_Si vous voulez utiliser la méthode officielle allez directement au paragraphe suivant, [Ajouter un Widget personnalisé à Jeedom](#ajouter-un-widget-personnalise-a-jeedom)._
+_Si vous voulez utiliser la méthode officielle allez directement au paragraphe suivant, [Ajouter un Widget personnalisé à Jeedom](#ajouter-un-widget-personnalisé-à-jeedom)._
 
 - - - **Télécharger, installer, ouvrir WinSCP** :
       - [https://winscp.net/eng/download.php](https://winscp.net/eng/download.php)

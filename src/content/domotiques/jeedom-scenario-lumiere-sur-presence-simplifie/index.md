@@ -72,7 +72,7 @@ On éteint la lumière.
 - **Condition** : #\[Couloir chambre\]\[Mouvement\]\[Calme depuis : \]#>=3
 - **Time Out** : 1800
 
-Cette action attend que la commande « **Calme depuis :** » soit supérieur ou égale à **3 minutes**. Pour plus d’information, voir la configuration du « [Détecteur de mouvement](#detecteur-de-mouvement)« . Le « **Time Out** » est à **1800** secondes, donc, dans tous les cas, la lumière s’éteindra au bout de **30 minutes**. C’est une sécurité, mais de toute façon, la lumière se rallumera dès qu’il y aura un mouvement détecté.
+Cette action attend que la commande « **Calme depuis :** » soit supérieur ou égale à **3 minutes**. Pour plus d’information, voir la configuration du « [Détecteur de mouvement](#détecteur-de-mouvement)« . Le « **Time Out** » est à **1800** secondes, donc, dans tous les cas, la lumière s’éteindra au bout de **30 minutes**. C’est une sécurité, mais de toute façon, la lumière se rallumera dès qu’il y aura un mouvement détecté.
 
 #### Action 3 : #\[Couloir chambre\]\[lumière du couloir\]\[Off\]#
 

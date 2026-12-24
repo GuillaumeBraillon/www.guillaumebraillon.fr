@@ -1310,9 +1310,9 @@ Un guitariste professionnel m'a rejoint. Son style principal est le jazz manouch
 
 Le lendemain, repos dominical et guitare. La mère d'Ochina a beaucoup aimé un de mes morceaux — une composition que j'ai faite en Irlande — et m'a demandé de lui apprendre. À chaque fois que je rencontre quelqu'un qui joue de la guitare, il me demande de lui apprendre ce morceau. J'essaie de le transmettre au plus de personnes possible — peut-être qu'un jour je rencontrerai quelqu'un qui le joue sans savoir que c'est le mien. Adam l'a appris à Airlie Beach. Dès que j'aurai pu en faire un bon enregistrement, je le mettrai en ligne sur le site. Il s'appellera **Rainbow**.
 
-<iframe id="ytplayer" type="text/html" width="480" height="270" src="https://www.youtube.com/embed/SqI9cLTqla8" frameborder="0" allowfullscreen></iframe>
+<iframe title="Vidéo YouTube : Road-Trip en Australie 2005-2006 (1)" id="ytplayer" type="text/html" width="480" height="270" src="https://www.youtube.com/embed/SqI9cLTqla8" frameborder="0" allowfullscreen></iframe>
 
-<iframe 
+<iframe title="Vidéo YouTube : Road-Trip en Australie 2005-2006 (2)" 
   width="100%" 
   height="166" 
   scrolling="no" 
@@ -1721,7 +1721,7 @@ Le morceau : _Fell in Love with a Boy_ de Joss Stone, genre soul, seulement troi
 
 L'expérience a été intéressante mais frustrante — je n'étais pas assez à l'aise sur scène. Bien que nos amis nous aient dit que c'était bien, je n'étais pas content de moi. Le stress fait que ça ne sonne jamais aussi bien qu'en répétition. C'est en forgeant qu'on devient forgeron — à la prochaine occasion, je n'hésiterai pas.
 
-<iframe id="ytplayer" type="text/html" width="480" height="270" src="https://www.youtube.com/embed/1mO0P-AxALE?si=aAcrUz1aT40TEd5q" frameborder="0" allowfullscreen></iframe>
+<iframe title="Vidéo YouTube : Road-Trip en Australie 2005-2006 (3)" id="ytplayer" type="text/html" width="480" height="270" src="https://www.youtube.com/embed/1mO0P-AxALE?si=aAcrUz1aT40TEd5q" frameborder="0" allowfullscreen></iframe>
 
 En résumé, l'Arts Factory a été une excellente expérience, grâce au lieu un peu magique et aux personnes rencontrées. Si vous y allez, optez plutôt pour le camping que le dortoir — la vraie ambiance est de ce côté-là, beaucoup moins tournée vers l'alcool, et bien plus vers les choses qui comptent vraiment.
 

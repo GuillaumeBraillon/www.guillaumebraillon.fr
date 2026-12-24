@@ -124,7 +124,7 @@ Vous pouvez aussi installer l’application sur votre Mi-Box TV, en passant par 
 - Cliquer sur « **Démarrer**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/mibox-3)
 - Votre Mi-Box TV est désormais un serveur FTP. Il ne vous reste plus qu’à vous connecter **depuis** votre **PC,** avec **l’adresse** et le **port** affichés à l’écran.
 - Attention le port FTP n’est pas « **21** » mais « **3721**« .![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/mibox-4)
-- Vous pouvez utiliser n’importe quel logiciel FTP, comme **FileZila,** ou le logiciel **WinSCP** que nous avons déjà utilisé pour accéder au [Raspberry PI.](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3#Connexion_en_SSH_sous_Jeedom)  Pas besoin de **nom d’utilisateur** ni de **mot de passe**.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/mibox-5)
+- Vous pouvez utiliser n’importe quel logiciel FTP, comme **FileZila,** ou le logiciel **WinSCP** que nous avons déjà utilisé pour accéder au [Raspberry PI.](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3#connexion-en-ssh-sous-jeedom)  Pas besoin de **nom d’utilisateur** ni de **mot de passe**.![](https://res.cloudinary.com/v52fqn2j/image/upload/f_auto,q_auto,c_limit,w_1600/domotique/jpi-sur-mi-box-xiaomi-android-tv/mibox-5)
 
 **Es Explorer** permet aussi d’accéder au **disque dur** de votre **PC** **depuis** la **Mi-Box TV,** mais il est beaucoup plus simple de faire l’inverse.
 

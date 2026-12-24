@@ -24,7 +24,6 @@ pnpm-debug.log*
 # jetbrains setting folder
 .idea/
 note.md
-.nvmrc
 
 # export du parcours pour NotebookLM (npm run export-parcours)
 parcours-notebooklm.md

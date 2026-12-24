@@ -107,7 +107,7 @@ Rien de plus simple et maintenant votre **aspirateur** vous **préviendra** en *
 
 ## Associer l’aspirateur Robot Xiaomi Roborock S50 à Mi-Home
 
-L’aspirateur **fonctionne** avec l’application **Mi-Home**. N’hésitez pas à lire [cet article](/domotique/installation-et-configuration-de-la-gateway-xiaomi#Installation_de_lapplication_Mi-Home) si vous n’avez pas encore installé l’application.
+L’aspirateur **fonctionne** avec l’application **Mi-Home**. N’hésitez pas à lire [cet article](/domotique/installation-et-configuration-de-la-gateway-xiaomi#installation-de-lapplication-mi-home) si vous n’avez pas encore installé l’application.
 
 - **Ouvrir** l’application **Mi-home**.
 - **Cliquez** sur le « **+** » en haut à droite et sélectionner « **Add device**« .

@@ -87,7 +87,7 @@ Il n’en font pas mention sur l’image, mais le bouton central c’est aussi l
 
 ### Smartphone
 
-Pour contrôler la lampe depuis un smartphone, vous pouvez utiliser l’application Mi-Home que nous avons installé pour utiliser [les produit Xiaomi Home](/domotique/installation-et-configuration-de-la-gateway-xiaomi#Installation_de_lapplication_Mi-Home).
+Pour contrôler la lampe depuis un smartphone, vous pouvez utiliser l’application Mi-Home que nous avons installé pour utiliser [les produit Xiaomi Home](/domotique/installation-et-configuration-de-la-gateway-xiaomi#installation-de-lapplication-mi-home).
 
 Si vous n’avez pas de produits Xiaomi Home, il est possible d’utiliser une application dédiée aux lampes Yeelight qui est une version simplifié de Mi-Home pour la partie lumière.
 

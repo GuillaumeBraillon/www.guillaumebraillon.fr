@@ -33,7 +33,7 @@ Vous aurez besoin d’une clé USB qui ne sera pas récupérable, car elle reste
 
 - Formater la **clé en FAT32**.
 - Télécharger l’image du **logiciel [XPEnoboot](http://download.xpenology.me/xpenoboot/5.2-5644.5/XPEnoboot_DS3615xs_5.2-5644.5.img)**.
-- Installer l’image sur la clé, avec [Win32DiskImager](https://sourceforge.net/projects/win32diskimager/) . [Même technique que pour installer Jeedom sur une carte SD.](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3#Pour_copier_limage_sur_la_carte_SD_telechargez_win32diskimager)
+- Installer l’image sur la clé, avec [Win32DiskImager](https://sourceforge.net/projects/win32diskimager/) . [Même technique que pour installer Jeedom sur une carte SD.](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3#pour-copier-limage-sur-la-carte-sd-téléchargez-win32diskimager)
 - **Brancher** la clé sur un port usb du PC et **démarrer**.
 - Aller dans le **BIOS du PC** pour lui demander qu’il boot sur la clé à chaque démarrage. [Technique différente en fonction des marques.](http://www.commentcamarche.net/faq/389-bios-acceder-au-setup-du-bios#quelle-est-la-touche-qui-donne-acces-au-setup)
 - Redémarrer et choisir « **Xpenology DSM 5.2-5644 Install/Upgrade**« .

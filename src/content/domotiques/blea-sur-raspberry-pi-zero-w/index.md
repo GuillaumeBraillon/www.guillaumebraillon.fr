@@ -101,7 +101,7 @@ Apres quelques secondes, vous devriez voir votre **Raspberry W** se **connecter*
 
 ### Trouver l’adresse IP de votre Raspberry Pi
 
-- Avec une **Freebox Revolution** (V6) c’est par [là](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3#Trouver_Ladresse_IP_de_votre_Raspberry_Pi_sur_Freebox_Revolution).
+- Avec une **Freebox Revolution** (V6) c’est par [là](/domotique/installation-de-jeedom-netinstall-sur-raspberry-3#trouver-ladresse-ip-de-votre-raspberry-pi-sur-freebox-revolution).
 - Avec une **Livebox** c’est par [là](/domotique/installation-de-raspbian-et-jeedom-sur-raspberry).
 
 ### Changer le mot de passe de l’utilisateur Pi
